@@ -1,5 +1,3 @@
-name: Sync Latest Changes
-
 on:
   push:
     branches:
@@ -8,10 +6,6 @@ on:
     inputs:
       ref_name:
         type: string
-        required: true
-      target_branch:
-        type: string
-        default: ''
       base_url:
         type: string
         default: ''
@@ -20,8 +14,11 @@ on:
         default: false
 
 concurrency:
-  group: sync-${{ inputs.target_branch || inputs.ref_name || vars.FORK_REF_NAME }}
-  cancel-in-progress: true
+  group: ${{ github.workflow }}-${{ inputs.ref_name || vars.FORK_REF_NAME }}
+  cancel-in-progress: >-
+    ${{ github.run_attempt == 1 &&
+        (github.event_name == 'push' ||
+         (github.event_name == 'workflow_dispatch' && github.event.sender.type == 'User')) }}
 
 env:
   REF_NAME: ${{ inputs.ref_name || vars.FORK_REF_NAME }}
@@ -34,6 +31,9 @@ jobs:
     if: inputs.ref_name || vars.FORK_REF_NAME
     runs-on: ubuntu-latest
     timeout-minutes: 4
+    outputs:
+      commit_sha: ${{ steps.checkout.outputs.commit }}
+      head_sha: ${{ steps.head.outputs.sha }}
     env:
       TURBO_LOG_VERBOSITY: ${{ vars.TURBO_LOG_VERBOSITY || 'warn' }}
       TURBO_ENV_MODE: ${{ vars.TURBO_ENV_MODE || 'strict' }}
@@ -57,23 +57,12 @@ jobs:
           git config --global user.name ${{ steps.get_token.outputs.app-slug }}[bot]
           git config --global user.email ${{ steps.get_user_id.outputs.user-id }}+${{ steps.get_token.outputs.app-slug }}[bot]@users.noreply.github.com
       - name: Check out code
+        id: checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
           token: ${{ steps.get_token.outputs.token }}
-          ref: ${{ env.REF_NAME }}
-      - name: Prepare target branch
-        if: inputs.target_branch
-        env:
-          TARGET_BRANCH: ${{ inputs.target_branch }}
-        run: |
-          git check-ref-format "refs/heads/$TARGET_BRANCH"
-          target_ref=$(git ls-remote --heads origin "refs/heads/$TARGET_BRANCH")
-          if [[ -n "$target_ref" ]]; then
-            echo "::error::The target branch already exists: $TARGET_BRANCH"
-            exit 1
-          fi
-          git switch -c "$TARGET_BRANCH"
+          ref: ${{ format('refs/heads/{0}', env.REF_NAME) }}
       - name: Set Yarn global folder
         env:
           YARN_GLOBAL_FOLDER: ${{ runner.temp }}/.yarn/berry
@@ -88,72 +77,95 @@ jobs:
         uses: rharkor/caching-for-turbo@74fd4fd6e8e7771af315fea79708a924fa9107f5 # v2.5.4
         with:
           cache-prefix: ${{ vars.TURBO_CACHE_PREFIX }}
-      - name: Sync and update ${{ inputs.target_branch || env.REF_NAME }} branch
+      - name: Configure base
         env:
-          TARGET_BRANCH: ${{ inputs.target_branch }}
           BASE_URL: ${{ inputs.base_url || format('{0}/{1}', github.server_url, github.repository) }}
+        run: git remote add base "$BASE_URL"
+      - name: Fetch upstream
+        run: git fetch base main
+      - name: Merge upstream
+        id: merge
+        shell: bash
         run: |
-          git remote add base "$BASE_URL"
-          push_options=()
-          if [[ -n "$TARGET_BRANCH" ]]; then
-            push_options+=("--force-with-lease=refs/heads/$TARGET_BRANCH:")
+          if git merge-base HEAD base/main > /dev/null; then
+            merge_args=(--no-commit --ff)
+          else
+            status=$?
+            [[ "$status" -eq 1 ]] || exit "$status"
+            merge_args=(--allow-unrelated-histories --squash)
           fi
-          for attempt in 1 2; do
-            branch_start=$(git rev-parse HEAD)
-            git fetch base main
-            merge_status=0
-            if git merge-base HEAD base/main >/dev/null 2>&1; then
-              git merge base/main --no-commit --ff || merge_status=$?
-            else
-              git merge base/main --allow-unrelated-histories --squash || merge_status=$?
-            fi
-            deleted_paths=$(git status | awk '/deleted by us/ {print $4}')
-            if [[ -n "$deleted_paths" ]]; then
-              printf '%s\n' "$deleted_paths" | xargs -r git rm --
-            fi
-            conflicts=$(git diff --name-only --diff-filter=U)
-            if [[ -n "$conflicts" ]]; then
-              echo "::error::The sync merge left unresolved conflicts:"
-              printf '%s\n' "$conflicts"
-              exit 1
-            fi
-            if [[ "$merge_status" -ne 0 && -z "$deleted_paths" ]]; then
-              unexpected_deleted_paths=$(git status --short | awk 'substr($0, 1, 2) ~ /D/ {print substr($0, 4)}')
-              echo "::error::The sync merge failed (status $merge_status)."
-              if [[ -n "$unexpected_deleted_paths" ]]; then
-                echo "::error::Unexpected deleted files requiring review:"
-                printf '%s\n' "$unexpected_deleted_paths"
-              else
-                echo "::error::Inspect the merge output above for the cause."
-              fi
-              exit "$merge_status"
-            fi
-            yarn install
-            if ! git diff-index --quiet HEAD; then
-              git add .
-              git commit --no-edit
-            fi
-            push_status=0
-            push_output=$(git push --porcelain "${push_options[@]}" origin "HEAD:refs/heads/${TARGET_BRANCH:-$REF_NAME}" 2>&1) || push_status=$?
-            printf '%s\n' "$push_output"
-            if [[ "$push_status" -eq 0 ]]; then
-              break
-            fi
-            if [[ -n "$TARGET_BRANCH" || "$attempt" -eq 2 ]] || ! grep -Eq '\[rejected\].*\((fetch first|non-fast-forward)\)' <<< "$push_output"; then
-              exit "$push_status"
-            fi
-            git fetch origin "+refs/heads/$REF_NAME:refs/remotes/origin/$REF_NAME"
-            if [[ "$(git rev-parse "origin/$REF_NAME")" == "$branch_start" ]]; then
-              exit "$push_status"
-            fi
-            # Rebuild the sync from the new branch tip instead of force-pushing stale results.
-            echo "::notice::The remote branch changed during sync; retrying once immediately."
-            git checkout -B "$REF_NAME" "origin/$REF_NAME"
-          done
+          git merge base/main "${merge_args[@]}" ||
+            printf 'status=%s\n' "$?" >> "$GITHUB_OUTPUT"
+      - name: Resolve merge conflicts
+        if: steps.merge.outputs.status != ''
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          script: |
+            const childProcess = require('node:child_process');
+
+            function git(args, options = { stdio: 'inherit' }) {
+              const { error, status, stdout } = childProcess.spawnSync('git', args, options);
+              if (error) throw error;
+              if (status !== 0) process.exit(status ?? 1);
+              return stdout;
+            }
+
+            const deleted = git(['status', '--porcelain=v1', '--no-renames', '-z'], {
+              encoding: 'utf8',
+              stdio: ['ignore', 'pipe', 'inherit']
+            })
+              .split('\0')
+              .flatMap(entry => (entry.startsWith('DU ') ? [entry.slice(3)] : []));
+
+            if (deleted.length > 0) {
+              git(['--literal-pathspecs', 'rm', '--', ...deleted]);
+            }
+
+            git(['diff', '--exit-code', '--name-only', '--diff-filter=U']);
+            if (deleted.length === 0) process.exitCode = 1;
+      - name: Install dependencies
+        run: yarn install
+      - name: Commit changes
+        shell: bash
+        run: |
+          if git diff-index --quiet HEAD; then
+            git rev-parse --verify --quiet MERGE_HEAD || exit 0
+          else
+            test "$?" -eq 1
+          fi
+          git add .
+          git commit --no-edit
+      - name: Push branch
+        run: git push origin "refs/heads/$REF_NAME"
+      - name: Check HEAD
+        id: head
+        if: failure() && github.event_name == 'push' && steps.checkout.outputs.commit != ''
+        shell: bash
+        run: |
+          ref="refs/heads/$REF_NAME"
+          sha=$(git ls-remote --branches origin "$ref" |
+            awk -v ref="$ref" '$2 == ref { print $1 }')
+          printf 'sha=%s\n' "$sha" >> "$GITHUB_OUTPUT"
+
+  rerun:
+    needs: sync
+    if: >-
+      failure() &&
+      needs.sync.outputs.head_sha != '' &&
+      needs.sync.outputs.head_sha != needs.sync.outputs.commit_sha
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      actions: write
+    steps:
+      - name: Dispatch Sync
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run sync.yml --repo "$GITHUB_REPOSITORY" --ref main -f mirror=true
 
   mirror:
     needs: sync
-    if: ${{ !inputs.target_branch && (inputs.mirror || (github.event_name == 'push' && vars.FORK_REF_NAME)) }}
+    if: inputs.mirror || (github.event_name == 'push' && vars.FORK_REF_NAME)
     runs-on: ubuntu-latest
     timeout-minutes: 2
     permissions: {}
@@ -205,8 +217,8 @@ jobs:
       - name: Fetch upstream
         run: git fetch mirror main
       - name: Switch to main
-        run: git checkout -B mirror-main mirror/main
+        run: git checkout -B main mirror/main
       - name: Merge synchronized branch into main
-        run: git merge "origin/$REF_NAME"
+        run: git merge "refs/remotes/origin/$REF_NAME"
       - name: Push to upstream
-        run: git push -u mirror mirror-main:main
+        run: git push mirror refs/heads/main

@@ -14,15 +14,16 @@ coverage/
 test-reports/
 *.tsbuildinfo
 vite.config.*.timestamp-*
-telemetry.json
 bitbucket-report.json
 bitbucket-annotations.json
 mcp.json
 .mcp.json
 
-# Generated shared agent config
+# Deployed agent primatives
 .agents/skills/
+.codex/agents/
 .codex/config.toml
+.claude/agents/
 .claude/skills/
 .claude/rules/
 .cursor/rules/
@@ -33,6 +34,7 @@ mcp.json
 .github/agents/
 .github/prompts/
 .github/hooks/
+.opencode/agents/
 
 # environment
 .env*

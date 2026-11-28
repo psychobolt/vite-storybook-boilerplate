@@ -1,5 +1,3 @@
-name: Apps
-
 on:
   workflow_call:
     inputs:

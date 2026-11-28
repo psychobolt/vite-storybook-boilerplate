@@ -1,5 +1,3 @@
-name: Launch
-
 on:
   workflow_dispatch:
     inputs:
@@ -84,4 +82,4 @@ jobs:
         run: |
           git check-ref-format "refs/heads/$REF_NAME"
           git checkout -b "$REF_NAME"
-          git push --set-upstream origin "HEAD:refs/heads/$REF_NAME"
+          git push --set-upstream origin "refs/heads/$REF_NAME"
