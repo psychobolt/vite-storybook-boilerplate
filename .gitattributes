@@ -1,5 +1,7 @@
-/.yarn/** linguist-vendored
-/.yarn/releases/** binary
-/.yarn/plugins/*/* binary
-/.pnp.* binary linguist-generated
+.github/workflows/*.lock.yml linguist-generated=true
+.yarn/** linguist-vendored
+.yarn/releases/** binary
+.yarn/plugins/*/* binary
+.yarn/sdks/** linguist-generated=true
+.pnp.* binary linguist-generated=true
 * text=auto eol=lf

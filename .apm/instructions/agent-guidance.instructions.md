@@ -24,5 +24,26 @@ applyTo: '**/AGENTS.md,**/CLAUDE.md,.github/copilot-instructions.md,.apm/skills/
 5. **Review every change.** Search changed behaviors and cross-links for redundancy or conflict. Inspect each changed diff hunk, remove restatements, migrate rules to their canonical owner, and update links so ownership is clear. Keep each remaining paragraph's purpose distinct.
 6. **Trace the procedure flow.** Check changed rules against earlier gates and later execution. Remove options or examples that duplicate steps, bypass stop conditions, or create another authorization path; consolidate a gate with execution details unless they serve distinct purposes.
 7. **Repeat refinement.** Before each removal or consolidation, verify that the remaining guidance is complete, unambiguous, and retains necessary context. Re-run steps 3–6 after each edit and continue until no further safe condensation is possible. Every remaining rule must have a clear owner and distinct purpose.
-8. **Check links and deployment.** Use relative links for repository-local guidance and same-skill references; verify cross-bundle links against both authored and configured deployed layouts. Do not link to generated targets. Follow APM's [package-relative link rules](https://microsoft.github.io/apm/producer/package-relative-links/).
+8. **Check links and deployment.** Follow APM's [package-relative link rules](https://microsoft.github.io/apm/producer/package-relative-links/) and verify that links resolve after installation.
 9. **Validate the result.** Keep validation in an execution procedure rather than adding a duplicate checklist. Make extra checks conditional on the artifact that exists, such as a variant or composition.
+
+## Skill structure
+
+Authored skills live at `.apm/skills/<name>/SKILL.md` and follow the layout at https://agentskills.io/home so they stay consistent across whichever agent/tool consumes them:
+
+```
+.apm/skills/<name>/
+├── SKILL.md          # Required: metadata + instructions
+├── scripts/          # Optional: executable code
+├── references/       # Optional: documentation
+├── assets/           # Optional: templates, resources
+└── ...               # Any additional files or directories
+```
+
+Only add `scripts/`, `references/`, or `assets/` when a skill actually needs them; a single `SKILL.md` is sufficient otherwise. Do not add product-specific metadata directories for repository-local skills. If a skill creation tool generates product-specific metadata files or directories, remove them before completing the skill.
+
+Authored file-scoped instructions live at `.apm/instructions/` and are deployed to supported agent targets by APM. Do not author or maintain duplicate instruction files in generated target directories.
+
+## Instruction size and loading
+
+Keep always-loaded guidance focused on essential boundaries and task routing. Before expanding it, review its byte size together with applicable nested instructions against the active harness's documented or configured loading budget; do not assume one limit across harnesses. Move task-specific detail to skills or focused references with explicit read conditions, and verify that routing remains discoverable. Recover required guidance in full before dependent work; report any unresolved loading limitation rather than proceeding with partial instructions.

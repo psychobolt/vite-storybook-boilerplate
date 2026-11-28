@@ -5,6 +5,7 @@ targets:
   - codex
   - copilot
   - cursor
+  - opencode
 includes: auto
 dependencies:
   require_pinned_constraint: true

@@ -10,13 +10,12 @@ Maintain the references for deferred repository guidance, setup work, and other 
 ## Procedure
 
 1. **Read the canonical register.** Read the relevant register under `.apm/skills/todo/references/` before adding or changing an item. If the Todo skill was loaded from a deployed target, resolve the repository's `.apm/skills/todo/` source instead of reading or writing the deployed copy.
-2. **Record the work.** Add only work that is explicitly requested, discovered as a concrete gap, or already represented by a placeholder file. Keep each register description concise: record the scope, current state, and representative evidence required to consider it stable, but do not copy the skill's procedure or references into the register.
-3. **Track incomplete workflows.** Keep placeholder skills and incomplete workflows listed until their procedure, boundaries, references, and validation expectations are defined.
-4. **Reset testing status.** Whenever a skill's `SKILL.md`, bundled reference, or declared or repository-local dependency changes in a way that can affect its workflow, immediately add or update its testing entry with a tally of `0`. Dependencies include scripts, packages, configuration, tools, and linked guidance that the skill relies on.
-5. **Count representative runs.** After the agent completes an end-to-end representative workflow, increment that skill's tally. Formatting, static validation, and partial workflow runs do not count.
-6. **Mark stable skills.** When a skill is ready for normal development, move it to the stable skills section and remove its testing tally. Do not silently delete the record.
-7. **Keep the scope narrow.** Do not implement deferred work while maintaining the register unless the user separately requests implementation.
-8. **Verify the register.** Confirm that the canonical register was read and updated, the item has a clear scope and establishment criteria, existing placeholder files and unrelated work were preserved, stable items have an explicit status and reference, and the deployed copies were synchronized.
+2. **Record deferred work.** Add only work that is explicitly requested or discovered as a concrete gap. Record the scope, current state, and what is needed to complete it.
+3. **Track unestablished skills.** List each skill by name only in the register. Keep its establishment criteria in its own `SKILL.md`; move it to testing once its procedure, boundaries, references, and validation expectations are defined.
+4. **Flag skills for retesting.** When a change affects a stable skill's workflow, move its name from Stable skills to Skills in testing. Leave skills already in testing or still unestablished in their current lists.
+5. **Mark stable skills.** Move a skill from testing to stable once representative end-to-end runs verify that it is ready for normal development. Formatting, static validation, and partial runs are not sufficient.
+6. **Keep the scope narrow.** Do not implement deferred work while maintaining the register unless the user separately requests implementation.
+7. **Verify the register.** Confirm that each skill appears only in its current status list, unrelated entries and placeholder files were preserved, and any changes were synchronized to the deployed copies.
 
 ## Registers
 
