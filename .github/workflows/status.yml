@@ -34,22 +34,6 @@ jobs:
           CI_RESULT: ${{ needs.ci.result }}
         run: test "$CI_RESULT" = success
 
-  doctor:
-    needs: ci
-    if: >-
-      failure() && github.run_attempt == 1 && vars.CI_AGENT_ENABLED == 'true' &&
-      github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository &&
-      github.event.pull_request.user.type == 'Bot' && startsWith(github.head_ref, 'renovate/')
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    permissions:
-      actions: write
-    steps:
-      - uses: benc-uk/workflow-dispatch@d004979be141727c7a17c28f603e2facc40d0855 # v1.3.3
-        with:
-          workflow: doctor.yml
-          ref: ${{ github.head_ref }}
-
   auto-approve:
     needs: finish
     if: github.event.pull_request.head.repo.full_name == github.repository && !startsWith(github.head_ref, 'fix/renovate/')
