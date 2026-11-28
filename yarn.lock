@@ -6435,40 +6435,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@yarnpkg/core@npm:4.9.1":
-  version: 4.9.1
-  resolution: "@yarnpkg/core@npm:4.9.1"
-  dependencies:
-    "@arcanis/slice-ansi": "npm:^1.1.1"
-    "@types/semver": "npm:^7.1.0"
-    "@types/treeify": "npm:^1.0.0"
-    "@yarnpkg/fslib": "npm:^3.1.5"
-    "@yarnpkg/libzip": "npm:^3.2.2"
-    "@yarnpkg/parsers": "npm:^3.1.0"
-    "@yarnpkg/shell": "npm:^4.1.3"
-    camelcase: "npm:^5.3.1"
-    chalk: "npm:^4.1.2"
-    ci-info: "npm:^4.0.0"
-    clipanion: "npm:^4.0.0-rc.2"
-    cross-spawn: "npm:^7.0.3"
-    diff: "npm:^5.1.0"
-    dotenv: "npm:^16.3.1"
-    es-toolkit: "npm:^1.39.7"
-    fast-glob: "npm:^3.2.2"
-    got: "npm:^11.7.0"
-    hpagent: "npm:^1.2.0"
-    micromatch: "npm:^4.0.2"
-    p-limit: "npm:^2.2.0"
-    semver: "npm:^7.8.5"
-    strip-ansi: "npm:^6.0.0"
-    tar: "npm:^7.5.3"
-    tinylogic: "npm:^2.0.0"
-    treeify: "npm:^1.1.0"
-    tslib: "npm:^2.4.0"
-  checksum: 10c0/625deb5cd7fb96eb0b8bdcfd77e0291da8a560a2c7bbbafe3a7f7703799e0b4470d4b9bd6dabb865c909c15352d7502c077693d2ef8d0c6da19117a5f0e04051
-  languageName: node
-  linkType: hard
-
 "@yarnpkg/core@npm:4.9.3, @yarnpkg/core@npm:^4.9.3":
   version: 4.9.3
   resolution: "@yarnpkg/core@npm:4.9.3"
@@ -6553,7 +6519,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@yarnpkg/shell@npm:^4.1.3, @yarnpkg/shell@npm:^4.1.4":
+"@yarnpkg/shell@npm:^4.1.4":
   version: 4.1.4
   resolution: "@yarnpkg/shell@npm:4.1.4"
   dependencies:
@@ -16001,9 +15967,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.3.2":
-  version: 45.3.2
-  resolution: "renovate@npm:45.3.2"
+"renovate@npm:45.3.3":
+  version: 45.3.3
+  resolution: "renovate@npm:45.3.3"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1139.0"
     "@aws-sdk/client-ec2": "npm:3.1139.0"
@@ -16044,7 +16010,7 @@ __metadata:
     "@renovatebot/pgp": "npm:2.0.6"
     "@renovatebot/ruby-semver": "npm:6.0.0"
     "@sindresorhus/is": "npm:8.1.0"
-    "@yarnpkg/core": "npm:4.9.1"
+    "@yarnpkg/core": "npm:4.9.3"
     "@yarnpkg/parsers": "npm:3.1.0"
     adm-zip: "npm:0.6.1"
     ae-cvss-calculator: "npm:1.0.13"
@@ -16137,7 +16103,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c0/74bb6c2c4e6349ba29c415eb20227f4aef3f5041d11bf16267e3baf1573d33c2f694fa4a7bf21163b2ec565a8ce48f9180b0736e7db2b89835154eb2f6f24dd8
+  checksum: 10c0/e7811d08247cd9fa932bb2b1131421177d07e28dccffbaa8f4f4bedf2dcd1472eab1ea424c2fb9f511db89786802bdbbb13b518d9883ccb6cd65b6e5077a355e
   languageName: node
   linkType: hard
 
@@ -19015,7 +18981,7 @@ __metadata:
     eslint: "npm:10.16.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.65.1"
-    renovate: "npm:45.3.2"
+    renovate: "npm:45.3.3"
     semver: "npm:7.8.6"
     skills: "npm:1.9.1"
     svelte-language-server: "npm:0.18.6"
