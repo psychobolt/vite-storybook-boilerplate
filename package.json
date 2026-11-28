@@ -20,6 +20,7 @@
     "g:run-script": "cd $INIT_CWD && yarn g:dotenv-run --env=\"TS_NODE_PROJECT=$INIT_CWD/tsconfig.json\" -- node --enable-source-maps --disable-warning=ExperimentalWarning -r $(yarn g:swc-register-path)",
     "g:swc-register-path": "yarn node -p \"require.resolve('@swc-node/register')\"",
     "lint": "yarn g:prettier --check $(echo \"${@:-.}\") && yarn g:lint \"$@\"",
+    "opencode": "yarn g:dotenv-run -- opencode",
     "run-script": "yarn g:run-script",
     "setup": "husky"
   },
@@ -32,6 +33,7 @@
   "devDependencies": {
     "@dotenvx/dotenvx": "2.38.2",
     "@microsoft/agentrc": "2.0.1-105",
+    "@opencode/cli": "2.3.0",
     "@swc-node/register": "1.12.1",
     "@swc/core": "1.16.22",
     "@types/node": "26.6.11",
@@ -49,6 +51,11 @@
     "svelte-language-server": "0.18.6",
     "turbo": "2.11.13",
     "typescript": "6.0.3"
+  },
+  "dependenciesMeta": {
+    "@opencode/cli": {
+      "built": true
+    }
   },
   "packageManager": "yarn@4.19.0",
   "engines": {
