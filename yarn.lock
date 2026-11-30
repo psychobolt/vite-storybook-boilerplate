@@ -18206,7 +18206,7 @@ __metadata:
     svelte: "npm:5.59.2"
     svelte-check: "npm:4.7.9"
     svelte-eslint-parser: "npm:1.13.0"
-    svelte-language-server: "npm:0.18.7"
+    svelte-language-server: "npm:0.18.8"
     turbo: "npm:2.11.13"
     typescript: "npm:6.0.3"
     typescript-eslint: "npm:8.74.0"
@@ -18254,9 +18254,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"svelte-language-server@npm:0.18.7":
-  version: 0.18.7
-  resolution: "svelte-language-server@npm:0.18.7"
+"svelte-language-server@npm:0.18.8":
+  version: 0.18.8
+  resolution: "svelte-language-server@npm:0.18.8"
   dependencies:
     "@jridgewell/trace-mapping": "npm:^0.3.25"
     "@sveltejs/load-config": "npm:^0.2.3"
@@ -18282,7 +18282,7 @@ __metadata:
     typescript: ^5.9.2 || ^6.0.2
   bin:
     svelteserver: bin/server.js
-  checksum: 10c0/99e4b70a0419aed739c3642a61b622db470df2899e924b6377cf1aeee1436f4cfab77b138bb72139a01de50ce242ba0430d37a6e8a2902f88a6e63282eaeeeec
+  checksum: 10c0/652a9030fa679e93752d73ec86e82cb9759a0979de8563a77d8d5e502baa51a57bdc1e52a38008263bec56ccf3502ffbb8e955d8234e4106770adf0ee271d2e1
   languageName: node
   linkType: hard
 
@@ -19466,7 +19466,7 @@ __metadata:
     renovate: "npm:45.6.3"
     semver: "npm:7.8.6"
     skills: "npm:1.9.1"
-    svelte-language-server: "npm:0.18.7"
+    svelte-language-server: "npm:0.18.8"
     turbo: "npm:2.11.13"
     typescript: "npm:6.0.3"
   dependenciesMeta:
