@@ -2823,9 +2823,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@microsoft/agentrc@npm:2.0.1-106":
-  version: 2.0.1-106
-  resolution: "@microsoft/agentrc@npm:2.0.1-106"
+"@microsoft/agentrc@npm:2.0.1-107":
+  version: 2.0.1-107
+  resolution: "@microsoft/agentrc@npm:2.0.1-107"
   dependencies:
     "@github/copilot-sdk": "npm:0.2.0"
     "@inquirer/prompts": "npm:^8.2.1"
@@ -2838,7 +2838,7 @@ __metadata:
     simple-git: "npm:^3.33.0"
   bin:
     agentrc: dist/index.js
-  checksum: 10c0/419dead418754000cd4655c7bc19285f684283974f1750db095397f3c604840e4ea676286f7c44569c213e2c8de2078008c22d16b0e0e98dfced904e1fea3088
+  checksum: 10c0/e66a8f759a24cef0acec54e2d0eb05723f0aa5ba03d06d00e153221f43bf2a63f79a67be82aaf8940a0537842dfd2f4678a0e6e7dbc80326ddeff39e40b936bf
   languageName: node
   linkType: hard
 
@@ -19464,7 +19464,7 @@ __metadata:
   resolution: "vite-storybook-boilerplate@workspace:."
   dependencies:
     "@dotenvx/dotenvx": "npm:2.38.2"
-    "@microsoft/agentrc": "npm:2.0.1-106"
+    "@microsoft/agentrc": "npm:2.0.1-107"
     "@opencode/cli": "npm:2.3.0"
     "@swc-node/register": "npm:1.12.1"
     "@swc/core": "npm:1.16.22"
