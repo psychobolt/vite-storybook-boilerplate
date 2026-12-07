@@ -64,7 +64,8 @@ const config: AllConfig & {
   automerge: true,
   allowedCommands: ['^.+$'],
   baseBranchPatterns: ['main'],
-  packageRules: [npmRule, ...postPackageTasks]
+  packageRules: [npmRule, ...postPackageTasks],
+  prConcurrentLimit: 15
 };
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

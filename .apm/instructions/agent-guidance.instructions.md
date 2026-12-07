@@ -42,7 +42,7 @@ Authored skills live at `.apm/skills/<name>/SKILL.md` and follow the layout at h
 
 Only add `scripts/`, `references/`, or `assets/` when a skill actually needs them; a single `SKILL.md` is sufficient otherwise. Do not add product-specific metadata directories for repository-local skills. If a skill creation tool generates product-specific metadata files or directories, remove them before completing the skill.
 
-Authored file-scoped instructions live at `.apm/instructions/` and are deployed to supported agent targets by APM. Do not author or maintain duplicate instruction files in generated target directories.
+Authored file-scoped instructions live at `.apm/instructions/` and are deployed to supported agent targets by APM. Do not author or maintain duplicate instruction files in generated target directories. Do not scope `applyTo` to CI-provider paths such as workflow or action directories; match by file type or repository-owned paths, and have the relevant skill route provider-specific files to the instruction.
 
 ## Instruction size and loading
 

@@ -16,6 +16,7 @@ A modern starter plate for building front-end components
   - Manage, share, and install agent packages and tools with [APM](https://microsoft.github.io/apm/) (Microsoft's Agent Package Manager)
   - Declare local knowledge and workflows using [AGENTS.md](https://agents.md/) and [skills](https://agentskills.io/)
   - Measure codebase AI readiness with [agentrc](https://github.com/microsoft/agentrc)
+  - Interface with different AI models using [OpenCode](https://opencode.ai/) as a coding assistant
 - Pre-commit formatting hook configured with [Husky](https://typicode.github.io/husky/) and [lint-staged](https://github.com/lint-staged/lint-staged)
 - Load and store environment variables using [dotenvx](https://dotenvx.com/)
 - Continous upgrades with [Renovate Bot](https://docs.renovatebot.com/)

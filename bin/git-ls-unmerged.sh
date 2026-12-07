@@ -8,15 +8,18 @@ COUNT=""
 read -r -a arr <<< "${COMMITS//$'\n'/ }"
 for commit in "${arr[@]}"; do
   git fetch --depth=1 --quiet -- origin "$commit" || return
-  git merge-base --is-ancestor -- "$commit" "${BASE_REF:-origin/main}" && continue || {
+  sha=$(git rev-parse --verify 'FETCH_HEAD^{commit}') || return
+  git merge-base --is-ancestor -- "$sha" "${BASE_REF:-origin/main}" && continue || {
     merge_base_status=$?
     [[ "$merge_base_status" -eq 1 ]] || return "$merge_base_status"
   }
-  commit=$(
-    git log --grep="$commit" --pretty=format:'%H' --end-of-options "${BASE_REF:-origin/main}" && echo "$commit"
+  cherry_pick=$(
+    git log -1 --basic-regexp --grep="^(cherry picked from commit $sha)$" --format='%H' --end-of-options "${BASE_REF:-origin/main}"
   ) || return
-  REF+="$commit "
-  OUTPUT+="$(git rev-parse --short "$commit") "
+  [[ -z "$cherry_pick" ]] || continue
+  short=$(git rev-parse --short "$sha") || return
+  REF+="$sha "
+  OUTPUT+="$short "
   COUNT=$((COUNT + 1))
 done
 

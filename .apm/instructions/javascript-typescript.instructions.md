@@ -29,6 +29,11 @@ applyTo: '**/*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}'
 - When only a conventional error-first callback API exists, prefer `node:util`'s `promisify` over a hand-written Promise wrapper. Keep a manual wrapper when the API has non-standard callback results, event or lifecycle semantics, required `this` binding, or another behavior that `promisify` cannot preserve.
 - Do not convert an existing callback API during an unrelated change unless the promise-based form is required for correctness or consistency with the surrounding workflow.
 
+## Logging and output
+
+- Follow the workspace's logging conventions. Log when a message adds actionable context, and preserve established logs and output that users or callers rely on. When callers consume CLI data from stdout, keep diagnostics on stderr.
+- Do not catch an error just to log and rethrow it.
+
 ## Property access and destructuring
 
 - For objects available in the current scope, prefer destructuring related fields together or destructuring a repeatedly read property at the narrowest useful scope, provided this preserves behavior, including evaluation timing. Keep reused subobjects intact. Use separate declarations or direct access if grouping obscures meaning or widens scope; avoid binding a subobject solely to destructure it on the next line.
