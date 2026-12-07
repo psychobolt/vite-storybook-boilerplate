@@ -1,5 +1,9 @@
 on:
   workflow_dispatch:
+    inputs:
+      force:
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -11,6 +15,7 @@ jobs:
       should_skip: ${{ steps.skip_check.outputs.should_skip }}
     steps:
       - id: skip_check
+        if: ${{ !inputs.force }}
         uses: fkirc/skip-duplicate-actions@b974a9395958c231af965b70070979a577efa578 # v5
         with:
           concurrent_skipping: always
