@@ -52,12 +52,16 @@ When a workflow needs an upstream repository, branch, workspace, or implementati
 
 ## Working principles
 
-- Keep changes focused on the requested task.
+- Keep changes focused on the requested task. Refactor existing logic only when requested or when refactoring the affected code makes the requested change simpler or safer. Preserve unrelated behavior and report broader cleanup separately.
 - Before and after running any command that may modify files, inspect worktree status (`git status --short`) and the relevant diff. Preserve pre-existing changes, including ambiguous or tool-generated changes; never restore a file to `HEAD` without explicit user approval.
 - Treat root and nested README, development, workflow, and usage documents as human-facing documentation. Read them for context and update them when the requested package or workflow requires synchronized public install, API, or usage documentation. Otherwise preserve them. When correcting names, URLs, paths, or commands, preserve surrounding wording and section order; adjust grammar only as required by the correction. Add explanations or rephrase prose only when requested or necessary for accuracy.
 - Keep each workspace aligned with its type and nearest local guidance rather than applying UI, app, or API conventions interchangeably.
 - When copying or adapting configuration or logic, inspect the original and comparable implementations before adding changes. Confirm that each addition is necessary for the requested task; omit unnecessary additions rather than creating divergence. For a shared fix or requirement, assess whether the original and other copies also need the change, preserving intentional context-specific differences. Duplication is acceptable and does not require consolidation. Apply related improvements within the task's scope and report broader improvements separately.
 - Follow repository and workspace configuration and conventions. Before recommending or implementing a change, verify its assumptions against current source and relevant authoritative documentation. Prefer configured values and supported public APIs over hardcoded assumptions or internal APIs. Account for documented variations in workspaces, providers, and versions; state material compatibility limits. Keep the solution proportional to established requirements rather than adding speculative abstractions.
+- Prefer values the code can discover from its context, configuration, or environment over new inputs, parameters, or options. Add one only when the caller needs to make a distinct choice the code cannot determine, and expose only the computed or discovered values that consumers need.
+- Treat the name, default, and description of an input, parameter, option, or configuration value as its contract. Do not add logic that infers the same request from other values, such as equivalent URLs, aliases, or letter case. Validate only what safety requires, such as rejecting values that could reach unintended hosts, paths, refs, or credentials. Let other misuse fail through native errors, and clarify the description instead of handling it.
+- When changing control flow, conditions, or step boundaries, preserve downstream decisions unless the task requires a behavior change. Keep a failed prerequisite, an intentional skip (including absent outputs), and a successful run with no work to do distinguishable.
+- For generated files, edit the authored source and regenerate; do not hand-edit generated output.
 
 ## Workflow skills
 

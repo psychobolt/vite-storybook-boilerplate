@@ -1,6 +1,6 @@
 lockfile_version: '4'
-generated_at: '2026-11-28T02:17:46.949012+00:00'
-apm_version: 0.39.1
+generated_at: '2026-12-04T23:24:18.123392+00:00'
+apm_version: 0.39.2
 manifest_targets:
 - claude
 - codex
@@ -17,7 +17,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:86039e0677c4a31b6a89a2d1c925c519d5c1ac06ea67d87e588fb93ff7b3e958
+  content_hash: sha256:f517465af2f8cb4a5727a8add3fc44eae828246d1f0c4d737dafdf26505b97e6
 - kind: project-relative
   target: claude
   value: .claude/rules/javascript-typescript.md
@@ -26,7 +26,16 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:48bcb5b03acd7ee6cb64bbdd3cc325a4194aae00d1e7e89892a282378f855051
+  content_hash: sha256:6fc46a7229f3803b6527008dc636cda4370c41f458344f8a76ac9d113f379d58
+- kind: project-relative
+  target: claude
+  value: .claude/rules/scripts.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:8f367408380d9255042bf7c18ae489e0f0d9c0e91d9cbf7b70c64664cd7c0dd9
 - kind: project-relative
   target: claude
   value: .claude/skills/api-package
@@ -143,7 +152,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:436a5d33f0b82ae99c0b2fcf7e5f950be3c8ec0cd79eaffc2a01fec3fbd90287
+  content_hash: sha256:ade68a33ffb8c1935304ed520fcb772b7b965c3199530066935a59be2995f42a
 - kind: project-relative
   target: claude
   value: .claude/skills/fork
@@ -557,7 +566,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:436a5d33f0b82ae99c0b2fcf7e5f950be3c8ec0cd79eaffc2a01fec3fbd90287
+  content_hash: sha256:ade68a33ffb8c1935304ed520fcb772b7b965c3199530066935a59be2995f42a
 - kind: project-relative
   target: codex
   value: .agents/skills/fork
@@ -863,7 +872,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:a6c0c0b1c2b5ad79e4f5c518f703673529aadfdcc5d4d93769ac9005cb23293a
+  content_hash: sha256:381081720e283fb40d073abf30aa7040097e57611135bcd298c7f0841b5930d4
 - kind: project-relative
   target: copilot
   value: .github/instructions/javascript-typescript.instructions.md
@@ -872,7 +881,16 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:1f975d8e73b854c695b206ca0963fa106284db672129a35063306f88429ea4cf
+  content_hash: sha256:fd6b842a570068c01c17e4bb7aa95bd7b0fedf11db7ae67e63253b1f710275ed
+- kind: project-relative
+  target: copilot
+  value: .github/instructions/scripts.instructions.md
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:b2c21132ffc7523c2f20a0612497121db6d5586e4ec222f3a448d347675bd904
 - kind: project-relative
   target: cursor
   value: .cursor/rules/agent-guidance.mdc
@@ -881,7 +899,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:a5200a36d93f5f4f7b6b29a3d9eed55bb3c3be99a5863ebeb151ed566a46b199
+  content_hash: sha256:c0c5310a6acd6719c6d017182864f3738f575600981ee4458954bd71e1f408f8
 - kind: project-relative
   target: cursor
   value: .cursor/rules/javascript-typescript.mdc
@@ -890,7 +908,16 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:9c316c8e706f3c7197e7178c71280a2d53547935773d37269343422536c8310e
+  content_hash: sha256:3e682f5d085da7bbf878ec9495839d6dcb7fd8232aa418e0351f7f4971d5971e
+- kind: project-relative
+  target: cursor
+  value: .cursor/rules/scripts.mdc
+  runtime: null
+  scope: project
+  owners:
+  - .
+  active_owner: .
+  content_hash: sha256:f191f2f086aa9608019b743218e9a317a2500bc231baea44de48e23bc6f4cd2e
 - kind: project-relative
   target: legacy
   value: .agents/skills/package
@@ -1174,6 +1201,7 @@ local_deployed_files:
 - .agents/skills/workspace/references/contracts.md
 - .claude/rules/agent-guidance.md
 - .claude/rules/javascript-typescript.md
+- .claude/rules/scripts.md
 - .claude/skills/api-package
 - .claude/skills/api-package/SKILL.md
 - .claude/skills/apm
@@ -1222,8 +1250,10 @@ local_deployed_files:
 - .claude/skills/workspace/references/contracts.md
 - .cursor/rules/agent-guidance.mdc
 - .cursor/rules/javascript-typescript.mdc
+- .cursor/rules/scripts.mdc
 - .github/instructions/agent-guidance.instructions.md
 - .github/instructions/javascript-typescript.instructions.md
+- .github/instructions/scripts.instructions.md
 local_deployed_file_hashes:
   .agents/skills/api-package/SKILL.md: sha256:eb69c8765a5f06795d5d0e542495c549139453f04d69ab9409d207ad884fbfe2
   .agents/skills/apm/SKILL.md: sha256:cbe857458761dc8d9c2869ffaa4eb8b4be495b8b020cbd5e571ea4c400cc9f97
@@ -1231,7 +1261,7 @@ local_deployed_file_hashes:
   .agents/skills/app-package/SKILL.md: sha256:b9a1c767e99a46c0cb4453621aff5529f6d6243c63cb9917d0a08473f1c8f3b2
   .agents/skills/app-package/references/routing.md: sha256:e634e5ddd61b525d32cc6fe8bf266479a5ef8db3c8a1d31af7f3aae31a3448d3
   .agents/skills/bootstrap/SKILL.md: sha256:a416458093eee1e37379897bb7f3ff9aa89207b443649a439937a0274c120309
-  .agents/skills/ci/SKILL.md: sha256:436a5d33f0b82ae99c0b2fcf7e5f950be3c8ec0cd79eaffc2a01fec3fbd90287
+  .agents/skills/ci/SKILL.md: sha256:ade68a33ffb8c1935304ed520fcb772b7b965c3199530066935a59be2995f42a
   .agents/skills/fork/SKILL.md: sha256:dfe5de20d72b083f2fcc7f5acb9ab853b49d70ea657c96813de98d4eb30830e6
   .agents/skills/keys/SKILL.md: sha256:7ccf5b744b814592abe00ac8afe8424a997714f948db1db620890ca662ca9364
   .agents/skills/keys/references/.env.ci: sha256:3093065d0cda361f7092b2ca86e67d3d0e4996bc4548f78bd41d6c1315e3e4c0
@@ -1260,15 +1290,16 @@ local_deployed_file_hashes:
   .agents/skills/workspace/references/base-ref.md: sha256:081b80046166e2240ec4c6db892dc256127762db95ec1a35da401e37408240c1
   .agents/skills/workspace/references/base-reference.md: sha256:081b80046166e2240ec4c6db892dc256127762db95ec1a35da401e37408240c1
   .agents/skills/workspace/references/contracts.md: sha256:93950aa9511dc1feb070e69a92eda4d52ef460c444f17405f6521af2a7c99627
-  .claude/rules/agent-guidance.md: sha256:86039e0677c4a31b6a89a2d1c925c519d5c1ac06ea67d87e588fb93ff7b3e958
-  .claude/rules/javascript-typescript.md: sha256:48bcb5b03acd7ee6cb64bbdd3cc325a4194aae00d1e7e89892a282378f855051
+  .claude/rules/agent-guidance.md: sha256:f517465af2f8cb4a5727a8add3fc44eae828246d1f0c4d737dafdf26505b97e6
+  .claude/rules/javascript-typescript.md: sha256:6fc46a7229f3803b6527008dc636cda4370c41f458344f8a76ac9d113f379d58
+  .claude/rules/scripts.md: sha256:8f367408380d9255042bf7c18ae489e0f0d9c0e91d9cbf7b70c64664cd7c0dd9
   .claude/skills/api-package/SKILL.md: sha256:eb69c8765a5f06795d5d0e542495c549139453f04d69ab9409d207ad884fbfe2
   .claude/skills/apm/SKILL.md: sha256:cbe857458761dc8d9c2869ffaa4eb8b4be495b8b020cbd5e571ea4c400cc9f97
   .claude/skills/app-component/SKILL.md: sha256:d7db6d005ee79ac0e760b46421f8a81488a500985c4c381929299e462ab9d02a
   .claude/skills/app-package/SKILL.md: sha256:b9a1c767e99a46c0cb4453621aff5529f6d6243c63cb9917d0a08473f1c8f3b2
   .claude/skills/app-package/references/routing.md: sha256:e634e5ddd61b525d32cc6fe8bf266479a5ef8db3c8a1d31af7f3aae31a3448d3
   .claude/skills/bootstrap/SKILL.md: sha256:a416458093eee1e37379897bb7f3ff9aa89207b443649a439937a0274c120309
-  .claude/skills/ci/SKILL.md: sha256:436a5d33f0b82ae99c0b2fcf7e5f950be3c8ec0cd79eaffc2a01fec3fbd90287
+  .claude/skills/ci/SKILL.md: sha256:ade68a33ffb8c1935304ed520fcb772b7b965c3199530066935a59be2995f42a
   .claude/skills/fork/SKILL.md: sha256:dfe5de20d72b083f2fcc7f5acb9ab853b49d70ea657c96813de98d4eb30830e6
   .claude/skills/keys/SKILL.md: sha256:7ccf5b744b814592abe00ac8afe8424a997714f948db1db620890ca662ca9364
   .claude/skills/keys/references/.env.ci: sha256:3093065d0cda361f7092b2ca86e67d3d0e4996bc4548f78bd41d6c1315e3e4c0
@@ -1293,7 +1324,9 @@ local_deployed_file_hashes:
   .claude/skills/workspace/SKILL.md: sha256:e2b59df9a961bc35dc8a2f50883211686c34064894b864774035b835e5199f57
   .claude/skills/workspace/references/base-ref.md: sha256:081b80046166e2240ec4c6db892dc256127762db95ec1a35da401e37408240c1
   .claude/skills/workspace/references/contracts.md: sha256:93950aa9511dc1feb070e69a92eda4d52ef460c444f17405f6521af2a7c99627
-  .cursor/rules/agent-guidance.mdc: sha256:a5200a36d93f5f4f7b6b29a3d9eed55bb3c3be99a5863ebeb151ed566a46b199
-  .cursor/rules/javascript-typescript.mdc: sha256:9c316c8e706f3c7197e7178c71280a2d53547935773d37269343422536c8310e
-  .github/instructions/agent-guidance.instructions.md: sha256:a6c0c0b1c2b5ad79e4f5c518f703673529aadfdcc5d4d93769ac9005cb23293a
-  .github/instructions/javascript-typescript.instructions.md: sha256:1f975d8e73b854c695b206ca0963fa106284db672129a35063306f88429ea4cf
+  .cursor/rules/agent-guidance.mdc: sha256:c0c5310a6acd6719c6d017182864f3738f575600981ee4458954bd71e1f408f8
+  .cursor/rules/javascript-typescript.mdc: sha256:3e682f5d085da7bbf878ec9495839d6dcb7fd8232aa418e0351f7f4971d5971e
+  .cursor/rules/scripts.mdc: sha256:f191f2f086aa9608019b743218e9a317a2500bc231baea44de48e23bc6f4cd2e
+  .github/instructions/agent-guidance.instructions.md: sha256:381081720e283fb40d073abf30aa7040097e57611135bcd298c7f0841b5930d4
+  .github/instructions/javascript-typescript.instructions.md: sha256:fd6b842a570068c01c17e4bb7aa95bd7b0fedf11db7ae67e63253b1f710275ed
+  .github/instructions/scripts.instructions.md: sha256:b2c21132ffc7523c2f20a0612497121db6d5586e4ec222f3a448d347675bd904

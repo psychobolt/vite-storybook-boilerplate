@@ -20,13 +20,14 @@ Treat the CI configuration on the checked-out branch as the source of truth. Use
 
 ## Workflow practices
 
-Refactor existing workflow logic only when requested or when refactoring the affected operation makes the requested change simpler or safer. Preserve unrelated behavior and report broader cleanup separately.
+Apply the root [working principles](../../../AGENTS.md#working-principles) and the [scripts instruction](../../../.apm/instructions/scripts.instructions.md) to workflow logic and its inline or standalone scripts. These practices add CI-specific structure.
 
-- Keep new workflow scripts and steps simple. Rely on commands’ built-in output and exit status. Do not add custom logging or error handling during initial setup.
-- For new workflow logic, default to one step per distinct operation. Separate operations with different prerequisites, credential needs, or run conditions, or when separate outcomes make failures easier to diagnose. Keep commands that perform one operation or need to share shell state together. Use native workflow conditions to decide which steps run; keep operation-specific branching within the step.
-- Use shell for straightforward commands. For new logic that needs structured data parsing, nontrivial branching, or complex Bash quoting, prefer a small JavaScript script when Node.js is already available at that step.
-- Expose only values a step discovers or computes that downstream steps need. Use existing workflow context directly for values it already provides.
-- When changing step boundaries or conditions, verify downstream decisions are preserved unless the task requires a behavior change. Distinguish prerequisite failure, intentional skips (including absent outputs), and success with no work to do.
+- For new workflow logic, default to one step per distinct operation. Use separately named steps or jobs when prerequisites, permissions, run conditions, failure handling, or side effects differ. Gate them with native workflow conditions. Keep commands that perform one operation or share shell state together, with operation-specific branching in the step.
+- Share setup when paths perform the same operation and differ only in a few explicit settings. Keep each path's refs, permissions, credential lifetimes, and checkout depth visible. Do not add a wrapper or combine jobs merely to deduplicate lines when that obscures the differences.
+- Run validation and lower-privilege work first when they do not need credentials. Create or load credentials only when the operation that needs them is ready, and scope access to that operation. Remove a guard only after verifying that the same protection holds on every affected path. Keep guards that protect a separate boundary, such as input validation or destination restrictions.
+- Prefer event context over new inputs. Distinguish the event revision from freshly fetched state; record the revision actually used and recheck the relevant ref before publishing when freshness matters.
+- Apply a fallback in the consuming step and keep the raw input available to steps that make decisions based on whether it was supplied. Share a default only when all consumers interpret omission the same way.
+- Use the same concurrency key for paths that write to the same destination where the provider supports it. Decide cancellation and recovery separately from how writes are grouped.
 
 ## Dependency updates, including Renovate
 
