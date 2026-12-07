@@ -1,6 +1,6 @@
 lockfile_version: '4'
-generated_at: '2026-12-04T23:24:18.123392+00:00'
-apm_version: 0.39.2
+generated_at: '2026-12-07T17:25:39.408090+00:00'
+apm_version: 0.39.4
 manifest_targets:
 - claude
 - codex
@@ -26,7 +26,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:6fc46a7229f3803b6527008dc636cda4370c41f458344f8a76ac9d113f379d58
+  content_hash: sha256:44716fc18dd0c5b8c7a42318965dfd238c597767cafede980c6d681ce9ef667c
 - kind: project-relative
   target: claude
   value: .claude/rules/scripts.md
@@ -53,7 +53,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:eb69c8765a5f06795d5d0e542495c549139453f04d69ab9409d207ad884fbfe2
+  content_hash: sha256:940cd6983eabdf0b4a4162ed2eaa747f5e12c208932ff4fe77a9d57ffbfa2909
 - kind: project-relative
   target: claude
   value: .claude/skills/apm
@@ -71,7 +71,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:cbe857458761dc8d9c2869ffaa4eb8b4be495b8b020cbd5e571ea4c400cc9f97
+  content_hash: sha256:f3d09df707b3fee3603f941b86e716b6e2038aefd1d7073a18ebd40b97263a8d
 - kind: project-relative
   target: claude
   value: .claude/skills/app-component
@@ -89,7 +89,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:d7db6d005ee79ac0e760b46421f8a81488a500985c4c381929299e462ab9d02a
+  content_hash: sha256:2ed4eba66618e245d94f87c23f43ed1dc64e4b88f1f1f39ffec440ce878b4c8a
 - kind: project-relative
   target: claude
   value: .claude/skills/app-package
@@ -107,7 +107,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:b9a1c767e99a46c0cb4453621aff5529f6d6243c63cb9917d0a08473f1c8f3b2
+  content_hash: sha256:c3ebeb405668cb83e54dd2d008a3e7cfd9c74c97199728d9a8437b2b98f45d20
 - kind: project-relative
   target: claude
   value: .claude/skills/app-package/references/routing.md
@@ -134,7 +134,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:a416458093eee1e37379897bb7f3ff9aa89207b443649a439937a0274c120309
+  content_hash: sha256:1589a069442fb4205bd0f60d65dbb3065b9d3aeb0116ae364f192591f06f7443
 - kind: project-relative
   target: claude
   value: .claude/skills/ci
@@ -170,7 +170,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:dfe5de20d72b083f2fcc7f5acb9ab853b49d70ea657c96813de98d4eb30830e6
+  content_hash: sha256:6225693e41d31230b2fc4c7531c30e30957c00aec72170bc6be3d31789926a18
 - kind: project-relative
   target: claude
   value: .claude/skills/keys
@@ -215,7 +215,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:b1121b0a815b697ce75f12cd62b852da4c6aeb21fadaebe2400b84409f53107a
+  content_hash: sha256:a9cf7e8534853c30daedd5435fa4dc1f48b38c4ffa4354bb91c6ca328d42c799
 - kind: project-relative
   target: claude
   value: .claude/skills/todo
@@ -269,7 +269,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:0ac48e2d43b880f954cf94097b1ec641099f2e31008b693ed758055c2fd1892b
+  content_hash: sha256:fb26038d560c05ffb150d09e7dfea72abedfce4d24ecf1459786f61a1875a787
 - kind: project-relative
   target: claude
   value: .claude/skills/ui-component/references/csf.md
@@ -278,7 +278,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:69406a6d20824ef0c5b4226cbf494ec0b0c05af7e3d15660ceb6fde274586ad8
+  content_hash: sha256:5e035f782f57f5baca82192d8d2ffd05facfdc38423ac2e90d84e109c553f7d1
 - kind: project-relative
   target: claude
   value: .claude/skills/ui-component/references/styles.md
@@ -287,7 +287,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:5bdfb56a8ecbe1857c9c4fe73ec5c85533b4dbfedc17a22d531b814b46118450
+  content_hash: sha256:d571b0c70b98b0f82c8927938ccffb0c0b7aa33c1d14f8f450f70e76a6dcd99d
 - kind: project-relative
   target: claude
   value: .claude/skills/ui-composite
@@ -305,7 +305,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:d888dc0800ceef0644f7805ba3a7c947c741a0b9d3d5f5de48a14b1a65d74bc1
+  content_hash: sha256:cd5f887f5838eaa6fdc3e988643a30d43e22c19fec53195cde23536f44b2a56d
 - kind: project-relative
   target: claude
   value: .claude/skills/ui-composite/references/csf.md
@@ -314,7 +314,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:684faeb2cb8a9724cd277d44d71101a93372f9f582052ea2d8ddaadf5e7c84ea
+  content_hash: sha256:71823d7bafec64509256d2ca8a8cdb296d223b9f17699d0ce662f73c347ffe7a
 - kind: project-relative
   target: claude
   value: .claude/skills/ui-composite/references/styles.md
@@ -323,7 +323,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:1d8f03dc1d24964e1580f0fa6315d8cc1633098c7303ab910d95c39fd9be94b6
+  content_hash: sha256:3429ab3733d7ff66f3217639d6f076764b419a41c7017cd509493973f9202da7
 - kind: project-relative
   target: claude
   value: .claude/skills/ui-element
@@ -341,7 +341,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:f6ad43921a1dd1d9ec99707a3c7dab57c568035fbd1a173c60124632c65d3435
+  content_hash: sha256:dff6624b674e40487807e56c3345f9ffbc3efc25e205b2b0b22b3dd1e8bbbfae
 - kind: project-relative
   target: claude
   value: .claude/skills/ui-element/references/csf.md
@@ -350,7 +350,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:186706467947e89b34636d3ae626bccb598de0223c80d9493b2b569e06aa28ae
+  content_hash: sha256:aa20ab88f18012a36741e57bf5c17ae7aa55e085f9bd1e26ba8288ae9838919b
 - kind: project-relative
   target: claude
   value: .claude/skills/ui-element/references/styles.md
@@ -359,7 +359,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:ddd4c999cd17864532dcc0ce839f774fe48d9ec58054e9686d5b042fb5e01ddd
+  content_hash: sha256:9240c07311b59dad9777ae80c7b775dd21f4132c18a84036ce337c67a81a2184
 - kind: project-relative
   target: claude
   value: .claude/skills/ui-package
@@ -377,7 +377,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:a302b767e702f360bd9f5e8fa208077e80fe385076da64dddb3eb9749d2fd1c1
+  content_hash: sha256:71dbd26a1e8f066e2af25f1f0f23265bc2eb57b3e8e7c2981f6287ca9b3e8a35
 - kind: project-relative
   target: claude
   value: .claude/skills/ui-package/references/csf.md
@@ -386,7 +386,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:50ca3a5ec3e563dd031bf9d7ea624d8b8589a028f0e5bb24b9f4a3be2ef9d606
+  content_hash: sha256:57787c5995476279d9db0279a1124700a1928d9ccb7f56d0ced929cd98ea47ee
 - kind: project-relative
   target: claude
   value: .claude/skills/ui-package/references/routing.md
@@ -395,7 +395,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:eb72b2d6613386d66a810213f3a90b7867bd223f3ab9e25d961c8e7ab9e1c87f
+  content_hash: sha256:b2f5091474ecb25a3761320c5e0b08fc6ca9dc0373437e3b8f76462b752c5f17
 - kind: project-relative
   target: claude
   value: .claude/skills/ui-package/references/storybook.md
@@ -413,7 +413,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:5f9203be4da7c0fa3dd1a01264169fc719ccfecdce20312183fa90456fb9220a
+  content_hash: sha256:ba616557ddd7c8ef7f436047e4642183b0f7b9aa47ac56c90e7ba18a842daefb
 - kind: project-relative
   target: claude
   value: .claude/skills/workspace
@@ -431,7 +431,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:e2b59df9a961bc35dc8a2f50883211686c34064894b864774035b835e5199f57
+  content_hash: sha256:69f59fadcdd81814194ed443ced340331797b62eb41864aa25e0de81c6812bea
 - kind: project-relative
   target: claude
   value: .claude/skills/workspace/references/base-ref.md
@@ -467,7 +467,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:eb69c8765a5f06795d5d0e542495c549139453f04d69ab9409d207ad884fbfe2
+  content_hash: sha256:940cd6983eabdf0b4a4162ed2eaa747f5e12c208932ff4fe77a9d57ffbfa2909
 - kind: project-relative
   target: codex
   value: .agents/skills/apm
@@ -485,7 +485,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:cbe857458761dc8d9c2869ffaa4eb8b4be495b8b020cbd5e571ea4c400cc9f97
+  content_hash: sha256:f3d09df707b3fee3603f941b86e716b6e2038aefd1d7073a18ebd40b97263a8d
 - kind: project-relative
   target: codex
   value: .agents/skills/app-component
@@ -503,7 +503,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:d7db6d005ee79ac0e760b46421f8a81488a500985c4c381929299e462ab9d02a
+  content_hash: sha256:2ed4eba66618e245d94f87c23f43ed1dc64e4b88f1f1f39ffec440ce878b4c8a
 - kind: project-relative
   target: codex
   value: .agents/skills/app-package
@@ -521,7 +521,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:b9a1c767e99a46c0cb4453621aff5529f6d6243c63cb9917d0a08473f1c8f3b2
+  content_hash: sha256:c3ebeb405668cb83e54dd2d008a3e7cfd9c74c97199728d9a8437b2b98f45d20
 - kind: project-relative
   target: codex
   value: .agents/skills/app-package/references/routing.md
@@ -548,7 +548,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:a416458093eee1e37379897bb7f3ff9aa89207b443649a439937a0274c120309
+  content_hash: sha256:1589a069442fb4205bd0f60d65dbb3065b9d3aeb0116ae364f192591f06f7443
 - kind: project-relative
   target: codex
   value: .agents/skills/ci
@@ -584,7 +584,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:dfe5de20d72b083f2fcc7f5acb9ab853b49d70ea657c96813de98d4eb30830e6
+  content_hash: sha256:6225693e41d31230b2fc4c7531c30e30957c00aec72170bc6be3d31789926a18
 - kind: project-relative
   target: codex
   value: .agents/skills/keys
@@ -629,7 +629,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:b1121b0a815b697ce75f12cd62b852da4c6aeb21fadaebe2400b84409f53107a
+  content_hash: sha256:a9cf7e8534853c30daedd5435fa4dc1f48b38c4ffa4354bb91c6ca328d42c799
 - kind: project-relative
   target: codex
   value: .agents/skills/todo
@@ -683,7 +683,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:0ac48e2d43b880f954cf94097b1ec641099f2e31008b693ed758055c2fd1892b
+  content_hash: sha256:fb26038d560c05ffb150d09e7dfea72abedfce4d24ecf1459786f61a1875a787
 - kind: project-relative
   target: codex
   value: .agents/skills/ui-component/references/csf.md
@@ -692,7 +692,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:69406a6d20824ef0c5b4226cbf494ec0b0c05af7e3d15660ceb6fde274586ad8
+  content_hash: sha256:5e035f782f57f5baca82192d8d2ffd05facfdc38423ac2e90d84e109c553f7d1
 - kind: project-relative
   target: codex
   value: .agents/skills/ui-component/references/styles.md
@@ -701,7 +701,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:5bdfb56a8ecbe1857c9c4fe73ec5c85533b4dbfedc17a22d531b814b46118450
+  content_hash: sha256:d571b0c70b98b0f82c8927938ccffb0c0b7aa33c1d14f8f450f70e76a6dcd99d
 - kind: project-relative
   target: codex
   value: .agents/skills/ui-composite
@@ -719,7 +719,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:d888dc0800ceef0644f7805ba3a7c947c741a0b9d3d5f5de48a14b1a65d74bc1
+  content_hash: sha256:cd5f887f5838eaa6fdc3e988643a30d43e22c19fec53195cde23536f44b2a56d
 - kind: project-relative
   target: codex
   value: .agents/skills/ui-composite/references/csf.md
@@ -728,7 +728,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:684faeb2cb8a9724cd277d44d71101a93372f9f582052ea2d8ddaadf5e7c84ea
+  content_hash: sha256:71823d7bafec64509256d2ca8a8cdb296d223b9f17699d0ce662f73c347ffe7a
 - kind: project-relative
   target: codex
   value: .agents/skills/ui-composite/references/styles.md
@@ -737,7 +737,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:1d8f03dc1d24964e1580f0fa6315d8cc1633098c7303ab910d95c39fd9be94b6
+  content_hash: sha256:3429ab3733d7ff66f3217639d6f076764b419a41c7017cd509493973f9202da7
 - kind: project-relative
   target: codex
   value: .agents/skills/ui-element
@@ -755,7 +755,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:f6ad43921a1dd1d9ec99707a3c7dab57c568035fbd1a173c60124632c65d3435
+  content_hash: sha256:dff6624b674e40487807e56c3345f9ffbc3efc25e205b2b0b22b3dd1e8bbbfae
 - kind: project-relative
   target: codex
   value: .agents/skills/ui-element/references/csf.md
@@ -764,7 +764,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:186706467947e89b34636d3ae626bccb598de0223c80d9493b2b569e06aa28ae
+  content_hash: sha256:aa20ab88f18012a36741e57bf5c17ae7aa55e085f9bd1e26ba8288ae9838919b
 - kind: project-relative
   target: codex
   value: .agents/skills/ui-element/references/styles.md
@@ -773,7 +773,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:ddd4c999cd17864532dcc0ce839f774fe48d9ec58054e9686d5b042fb5e01ddd
+  content_hash: sha256:9240c07311b59dad9777ae80c7b775dd21f4132c18a84036ce337c67a81a2184
 - kind: project-relative
   target: codex
   value: .agents/skills/ui-package
@@ -791,7 +791,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:a302b767e702f360bd9f5e8fa208077e80fe385076da64dddb3eb9749d2fd1c1
+  content_hash: sha256:71dbd26a1e8f066e2af25f1f0f23265bc2eb57b3e8e7c2981f6287ca9b3e8a35
 - kind: project-relative
   target: codex
   value: .agents/skills/ui-package/references/csf.md
@@ -800,7 +800,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:50ca3a5ec3e563dd031bf9d7ea624d8b8589a028f0e5bb24b9f4a3be2ef9d606
+  content_hash: sha256:57787c5995476279d9db0279a1124700a1928d9ccb7f56d0ced929cd98ea47ee
 - kind: project-relative
   target: codex
   value: .agents/skills/ui-package/references/routing.md
@@ -809,7 +809,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:eb72b2d6613386d66a810213f3a90b7867bd223f3ab9e25d961c8e7ab9e1c87f
+  content_hash: sha256:b2f5091474ecb25a3761320c5e0b08fc6ca9dc0373437e3b8f76462b752c5f17
 - kind: project-relative
   target: codex
   value: .agents/skills/ui-package/references/storybook.md
@@ -827,7 +827,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:5f9203be4da7c0fa3dd1a01264169fc719ccfecdce20312183fa90456fb9220a
+  content_hash: sha256:ba616557ddd7c8ef7f436047e4642183b0f7b9aa47ac56c90e7ba18a842daefb
 - kind: project-relative
   target: codex
   value: .agents/skills/workspace
@@ -845,7 +845,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:e2b59df9a961bc35dc8a2f50883211686c34064894b864774035b835e5199f57
+  content_hash: sha256:69f59fadcdd81814194ed443ced340331797b62eb41864aa25e0de81c6812bea
 - kind: project-relative
   target: codex
   value: .agents/skills/workspace/references/base-ref.md
@@ -881,7 +881,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:fd6b842a570068c01c17e4bb7aa95bd7b0fedf11db7ae67e63253b1f710275ed
+  content_hash: sha256:efec925ad1bae755d6c439c2bf1e7533d32769a656563928fa06b08af26324b5
 - kind: project-relative
   target: copilot
   value: .github/instructions/scripts.instructions.md
@@ -908,7 +908,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:3e682f5d085da7bbf878ec9495839d6dcb7fd8232aa418e0351f7f4971d5971e
+  content_hash: sha256:59745617f3cf366697806d6c585d62c08a2c936de73a054838275fe01cf11f3d
 - kind: project-relative
   target: cursor
   value: .cursor/rules/scripts.mdc
@@ -1255,78 +1255,78 @@ local_deployed_files:
 - .github/instructions/javascript-typescript.instructions.md
 - .github/instructions/scripts.instructions.md
 local_deployed_file_hashes:
-  .agents/skills/api-package/SKILL.md: sha256:eb69c8765a5f06795d5d0e542495c549139453f04d69ab9409d207ad884fbfe2
-  .agents/skills/apm/SKILL.md: sha256:cbe857458761dc8d9c2869ffaa4eb8b4be495b8b020cbd5e571ea4c400cc9f97
-  .agents/skills/app-component/SKILL.md: sha256:d7db6d005ee79ac0e760b46421f8a81488a500985c4c381929299e462ab9d02a
-  .agents/skills/app-package/SKILL.md: sha256:b9a1c767e99a46c0cb4453621aff5529f6d6243c63cb9917d0a08473f1c8f3b2
+  .agents/skills/api-package/SKILL.md: sha256:940cd6983eabdf0b4a4162ed2eaa747f5e12c208932ff4fe77a9d57ffbfa2909
+  .agents/skills/apm/SKILL.md: sha256:f3d09df707b3fee3603f941b86e716b6e2038aefd1d7073a18ebd40b97263a8d
+  .agents/skills/app-component/SKILL.md: sha256:2ed4eba66618e245d94f87c23f43ed1dc64e4b88f1f1f39ffec440ce878b4c8a
+  .agents/skills/app-package/SKILL.md: sha256:c3ebeb405668cb83e54dd2d008a3e7cfd9c74c97199728d9a8437b2b98f45d20
   .agents/skills/app-package/references/routing.md: sha256:e634e5ddd61b525d32cc6fe8bf266479a5ef8db3c8a1d31af7f3aae31a3448d3
-  .agents/skills/bootstrap/SKILL.md: sha256:a416458093eee1e37379897bb7f3ff9aa89207b443649a439937a0274c120309
+  .agents/skills/bootstrap/SKILL.md: sha256:1589a069442fb4205bd0f60d65dbb3065b9d3aeb0116ae364f192591f06f7443
   .agents/skills/ci/SKILL.md: sha256:ade68a33ffb8c1935304ed520fcb772b7b965c3199530066935a59be2995f42a
-  .agents/skills/fork/SKILL.md: sha256:dfe5de20d72b083f2fcc7f5acb9ab853b49d70ea657c96813de98d4eb30830e6
+  .agents/skills/fork/SKILL.md: sha256:6225693e41d31230b2fc4c7531c30e30957c00aec72170bc6be3d31789926a18
   .agents/skills/keys/SKILL.md: sha256:7ccf5b744b814592abe00ac8afe8424a997714f948db1db620890ca662ca9364
   .agents/skills/keys/references/.env.ci: sha256:3093065d0cda361f7092b2ca86e67d3d0e4996bc4548f78bd41d6c1315e3e4c0
   .agents/skills/package/SKILL.md: sha256:4815503bbd39698aab2ce279c1468a4f769ff2d2c1383ca50f47807db96b839e
   .agents/skills/package/references/base-reference.md: sha256:64c60b79f41ff558011b4395870077e35fe40d969ac87bbc9204196f6595ff8f
   .agents/skills/package/references/contracts.md: sha256:cd67d38dd84940efd2c036c3471b1b6a5d980dbc07b7b079756c191953d52c47
-  .agents/skills/sync/SKILL.md: sha256:b1121b0a815b697ce75f12cd62b852da4c6aeb21fadaebe2400b84409f53107a
+  .agents/skills/sync/SKILL.md: sha256:a9cf7e8534853c30daedd5435fa4dc1f48b38c4ffa4354bb91c6ca328d42c799
   .agents/skills/todo/SKILL.md: sha256:1c14c430a541aa95bc9bb208b77e0f971ed97dc8ae7b21d4aeba7091577d01e6
   .agents/skills/todo/references/skills.md: sha256:78426bc706ee9eafec495b9b91837faa09d691547ed00e6b986a5b29ca3fbd4e
   .agents/skills/todo/references/work.md: sha256:b83cfc25ca1d70b7dbb689511ec54355753f32fe80d435587a9e48e039a9d9eb
-  .agents/skills/ui-component/SKILL.md: sha256:0ac48e2d43b880f954cf94097b1ec641099f2e31008b693ed758055c2fd1892b
-  .agents/skills/ui-component/references/csf.md: sha256:69406a6d20824ef0c5b4226cbf494ec0b0c05af7e3d15660ceb6fde274586ad8
-  .agents/skills/ui-component/references/styles.md: sha256:5bdfb56a8ecbe1857c9c4fe73ec5c85533b4dbfedc17a22d531b814b46118450
-  .agents/skills/ui-composite/SKILL.md: sha256:d888dc0800ceef0644f7805ba3a7c947c741a0b9d3d5f5de48a14b1a65d74bc1
-  .agents/skills/ui-composite/references/csf.md: sha256:684faeb2cb8a9724cd277d44d71101a93372f9f582052ea2d8ddaadf5e7c84ea
-  .agents/skills/ui-composite/references/styles.md: sha256:1d8f03dc1d24964e1580f0fa6315d8cc1633098c7303ab910d95c39fd9be94b6
-  .agents/skills/ui-element/SKILL.md: sha256:f6ad43921a1dd1d9ec99707a3c7dab57c568035fbd1a173c60124632c65d3435
-  .agents/skills/ui-element/references/csf.md: sha256:186706467947e89b34636d3ae626bccb598de0223c80d9493b2b569e06aa28ae
-  .agents/skills/ui-element/references/styles.md: sha256:ddd4c999cd17864532dcc0ce839f774fe48d9ec58054e9686d5b042fb5e01ddd
-  .agents/skills/ui-package/SKILL.md: sha256:a302b767e702f360bd9f5e8fa208077e80fe385076da64dddb3eb9749d2fd1c1
-  .agents/skills/ui-package/references/csf.md: sha256:50ca3a5ec3e563dd031bf9d7ea624d8b8589a028f0e5bb24b9f4a3be2ef9d606
-  .agents/skills/ui-package/references/routing.md: sha256:eb72b2d6613386d66a810213f3a90b7867bd223f3ab9e25d961c8e7ab9e1c87f
+  .agents/skills/ui-component/SKILL.md: sha256:fb26038d560c05ffb150d09e7dfea72abedfce4d24ecf1459786f61a1875a787
+  .agents/skills/ui-component/references/csf.md: sha256:5e035f782f57f5baca82192d8d2ffd05facfdc38423ac2e90d84e109c553f7d1
+  .agents/skills/ui-component/references/styles.md: sha256:d571b0c70b98b0f82c8927938ccffb0c0b7aa33c1d14f8f450f70e76a6dcd99d
+  .agents/skills/ui-composite/SKILL.md: sha256:cd5f887f5838eaa6fdc3e988643a30d43e22c19fec53195cde23536f44b2a56d
+  .agents/skills/ui-composite/references/csf.md: sha256:71823d7bafec64509256d2ca8a8cdb296d223b9f17699d0ce662f73c347ffe7a
+  .agents/skills/ui-composite/references/styles.md: sha256:3429ab3733d7ff66f3217639d6f076764b419a41c7017cd509493973f9202da7
+  .agents/skills/ui-element/SKILL.md: sha256:dff6624b674e40487807e56c3345f9ffbc3efc25e205b2b0b22b3dd1e8bbbfae
+  .agents/skills/ui-element/references/csf.md: sha256:aa20ab88f18012a36741e57bf5c17ae7aa55e085f9bd1e26ba8288ae9838919b
+  .agents/skills/ui-element/references/styles.md: sha256:9240c07311b59dad9777ae80c7b775dd21f4132c18a84036ce337c67a81a2184
+  .agents/skills/ui-package/SKILL.md: sha256:71dbd26a1e8f066e2af25f1f0f23265bc2eb57b3e8e7c2981f6287ca9b3e8a35
+  .agents/skills/ui-package/references/csf.md: sha256:57787c5995476279d9db0279a1124700a1928d9ccb7f56d0ced929cd98ea47ee
+  .agents/skills/ui-package/references/routing.md: sha256:b2f5091474ecb25a3761320c5e0b08fc6ca9dc0373437e3b8f76462b752c5f17
   .agents/skills/ui-package/references/storybook.md: sha256:d5ce2204bc0f3d792da3229beb6028f4d4ad3be105fac4069201ae6b044561dc
-  .agents/skills/ui-package/references/styles.md: sha256:5f9203be4da7c0fa3dd1a01264169fc719ccfecdce20312183fa90456fb9220a
-  .agents/skills/workspace/SKILL.md: sha256:e2b59df9a961bc35dc8a2f50883211686c34064894b864774035b835e5199f57
+  .agents/skills/ui-package/references/styles.md: sha256:ba616557ddd7c8ef7f436047e4642183b0f7b9aa47ac56c90e7ba18a842daefb
+  .agents/skills/workspace/SKILL.md: sha256:69f59fadcdd81814194ed443ced340331797b62eb41864aa25e0de81c6812bea
   .agents/skills/workspace/references/base-ref.md: sha256:081b80046166e2240ec4c6db892dc256127762db95ec1a35da401e37408240c1
   .agents/skills/workspace/references/base-reference.md: sha256:081b80046166e2240ec4c6db892dc256127762db95ec1a35da401e37408240c1
   .agents/skills/workspace/references/contracts.md: sha256:93950aa9511dc1feb070e69a92eda4d52ef460c444f17405f6521af2a7c99627
   .claude/rules/agent-guidance.md: sha256:f517465af2f8cb4a5727a8add3fc44eae828246d1f0c4d737dafdf26505b97e6
-  .claude/rules/javascript-typescript.md: sha256:6fc46a7229f3803b6527008dc636cda4370c41f458344f8a76ac9d113f379d58
+  .claude/rules/javascript-typescript.md: sha256:44716fc18dd0c5b8c7a42318965dfd238c597767cafede980c6d681ce9ef667c
   .claude/rules/scripts.md: sha256:8f367408380d9255042bf7c18ae489e0f0d9c0e91d9cbf7b70c64664cd7c0dd9
-  .claude/skills/api-package/SKILL.md: sha256:eb69c8765a5f06795d5d0e542495c549139453f04d69ab9409d207ad884fbfe2
-  .claude/skills/apm/SKILL.md: sha256:cbe857458761dc8d9c2869ffaa4eb8b4be495b8b020cbd5e571ea4c400cc9f97
-  .claude/skills/app-component/SKILL.md: sha256:d7db6d005ee79ac0e760b46421f8a81488a500985c4c381929299e462ab9d02a
-  .claude/skills/app-package/SKILL.md: sha256:b9a1c767e99a46c0cb4453621aff5529f6d6243c63cb9917d0a08473f1c8f3b2
+  .claude/skills/api-package/SKILL.md: sha256:940cd6983eabdf0b4a4162ed2eaa747f5e12c208932ff4fe77a9d57ffbfa2909
+  .claude/skills/apm/SKILL.md: sha256:f3d09df707b3fee3603f941b86e716b6e2038aefd1d7073a18ebd40b97263a8d
+  .claude/skills/app-component/SKILL.md: sha256:2ed4eba66618e245d94f87c23f43ed1dc64e4b88f1f1f39ffec440ce878b4c8a
+  .claude/skills/app-package/SKILL.md: sha256:c3ebeb405668cb83e54dd2d008a3e7cfd9c74c97199728d9a8437b2b98f45d20
   .claude/skills/app-package/references/routing.md: sha256:e634e5ddd61b525d32cc6fe8bf266479a5ef8db3c8a1d31af7f3aae31a3448d3
-  .claude/skills/bootstrap/SKILL.md: sha256:a416458093eee1e37379897bb7f3ff9aa89207b443649a439937a0274c120309
+  .claude/skills/bootstrap/SKILL.md: sha256:1589a069442fb4205bd0f60d65dbb3065b9d3aeb0116ae364f192591f06f7443
   .claude/skills/ci/SKILL.md: sha256:ade68a33ffb8c1935304ed520fcb772b7b965c3199530066935a59be2995f42a
-  .claude/skills/fork/SKILL.md: sha256:dfe5de20d72b083f2fcc7f5acb9ab853b49d70ea657c96813de98d4eb30830e6
+  .claude/skills/fork/SKILL.md: sha256:6225693e41d31230b2fc4c7531c30e30957c00aec72170bc6be3d31789926a18
   .claude/skills/keys/SKILL.md: sha256:7ccf5b744b814592abe00ac8afe8424a997714f948db1db620890ca662ca9364
   .claude/skills/keys/references/.env.ci: sha256:3093065d0cda361f7092b2ca86e67d3d0e4996bc4548f78bd41d6c1315e3e4c0
-  .claude/skills/sync/SKILL.md: sha256:b1121b0a815b697ce75f12cd62b852da4c6aeb21fadaebe2400b84409f53107a
+  .claude/skills/sync/SKILL.md: sha256:a9cf7e8534853c30daedd5435fa4dc1f48b38c4ffa4354bb91c6ca328d42c799
   .claude/skills/todo/SKILL.md: sha256:1c14c430a541aa95bc9bb208b77e0f971ed97dc8ae7b21d4aeba7091577d01e6
   .claude/skills/todo/references/skills.md: sha256:78426bc706ee9eafec495b9b91837faa09d691547ed00e6b986a5b29ca3fbd4e
   .claude/skills/todo/references/work.md: sha256:b83cfc25ca1d70b7dbb689511ec54355753f32fe80d435587a9e48e039a9d9eb
-  .claude/skills/ui-component/SKILL.md: sha256:0ac48e2d43b880f954cf94097b1ec641099f2e31008b693ed758055c2fd1892b
-  .claude/skills/ui-component/references/csf.md: sha256:69406a6d20824ef0c5b4226cbf494ec0b0c05af7e3d15660ceb6fde274586ad8
-  .claude/skills/ui-component/references/styles.md: sha256:5bdfb56a8ecbe1857c9c4fe73ec5c85533b4dbfedc17a22d531b814b46118450
-  .claude/skills/ui-composite/SKILL.md: sha256:d888dc0800ceef0644f7805ba3a7c947c741a0b9d3d5f5de48a14b1a65d74bc1
-  .claude/skills/ui-composite/references/csf.md: sha256:684faeb2cb8a9724cd277d44d71101a93372f9f582052ea2d8ddaadf5e7c84ea
-  .claude/skills/ui-composite/references/styles.md: sha256:1d8f03dc1d24964e1580f0fa6315d8cc1633098c7303ab910d95c39fd9be94b6
-  .claude/skills/ui-element/SKILL.md: sha256:f6ad43921a1dd1d9ec99707a3c7dab57c568035fbd1a173c60124632c65d3435
-  .claude/skills/ui-element/references/csf.md: sha256:186706467947e89b34636d3ae626bccb598de0223c80d9493b2b569e06aa28ae
-  .claude/skills/ui-element/references/styles.md: sha256:ddd4c999cd17864532dcc0ce839f774fe48d9ec58054e9686d5b042fb5e01ddd
-  .claude/skills/ui-package/SKILL.md: sha256:a302b767e702f360bd9f5e8fa208077e80fe385076da64dddb3eb9749d2fd1c1
-  .claude/skills/ui-package/references/csf.md: sha256:50ca3a5ec3e563dd031bf9d7ea624d8b8589a028f0e5bb24b9f4a3be2ef9d606
-  .claude/skills/ui-package/references/routing.md: sha256:eb72b2d6613386d66a810213f3a90b7867bd223f3ab9e25d961c8e7ab9e1c87f
+  .claude/skills/ui-component/SKILL.md: sha256:fb26038d560c05ffb150d09e7dfea72abedfce4d24ecf1459786f61a1875a787
+  .claude/skills/ui-component/references/csf.md: sha256:5e035f782f57f5baca82192d8d2ffd05facfdc38423ac2e90d84e109c553f7d1
+  .claude/skills/ui-component/references/styles.md: sha256:d571b0c70b98b0f82c8927938ccffb0c0b7aa33c1d14f8f450f70e76a6dcd99d
+  .claude/skills/ui-composite/SKILL.md: sha256:cd5f887f5838eaa6fdc3e988643a30d43e22c19fec53195cde23536f44b2a56d
+  .claude/skills/ui-composite/references/csf.md: sha256:71823d7bafec64509256d2ca8a8cdb296d223b9f17699d0ce662f73c347ffe7a
+  .claude/skills/ui-composite/references/styles.md: sha256:3429ab3733d7ff66f3217639d6f076764b419a41c7017cd509493973f9202da7
+  .claude/skills/ui-element/SKILL.md: sha256:dff6624b674e40487807e56c3345f9ffbc3efc25e205b2b0b22b3dd1e8bbbfae
+  .claude/skills/ui-element/references/csf.md: sha256:aa20ab88f18012a36741e57bf5c17ae7aa55e085f9bd1e26ba8288ae9838919b
+  .claude/skills/ui-element/references/styles.md: sha256:9240c07311b59dad9777ae80c7b775dd21f4132c18a84036ce337c67a81a2184
+  .claude/skills/ui-package/SKILL.md: sha256:71dbd26a1e8f066e2af25f1f0f23265bc2eb57b3e8e7c2981f6287ca9b3e8a35
+  .claude/skills/ui-package/references/csf.md: sha256:57787c5995476279d9db0279a1124700a1928d9ccb7f56d0ced929cd98ea47ee
+  .claude/skills/ui-package/references/routing.md: sha256:b2f5091474ecb25a3761320c5e0b08fc6ca9dc0373437e3b8f76462b752c5f17
   .claude/skills/ui-package/references/storybook.md: sha256:d5ce2204bc0f3d792da3229beb6028f4d4ad3be105fac4069201ae6b044561dc
-  .claude/skills/ui-package/references/styles.md: sha256:5f9203be4da7c0fa3dd1a01264169fc719ccfecdce20312183fa90456fb9220a
-  .claude/skills/workspace/SKILL.md: sha256:e2b59df9a961bc35dc8a2f50883211686c34064894b864774035b835e5199f57
+  .claude/skills/ui-package/references/styles.md: sha256:ba616557ddd7c8ef7f436047e4642183b0f7b9aa47ac56c90e7ba18a842daefb
+  .claude/skills/workspace/SKILL.md: sha256:69f59fadcdd81814194ed443ced340331797b62eb41864aa25e0de81c6812bea
   .claude/skills/workspace/references/base-ref.md: sha256:081b80046166e2240ec4c6db892dc256127762db95ec1a35da401e37408240c1
   .claude/skills/workspace/references/contracts.md: sha256:93950aa9511dc1feb070e69a92eda4d52ef460c444f17405f6521af2a7c99627
   .cursor/rules/agent-guidance.mdc: sha256:c0c5310a6acd6719c6d017182864f3738f575600981ee4458954bd71e1f408f8
-  .cursor/rules/javascript-typescript.mdc: sha256:3e682f5d085da7bbf878ec9495839d6dcb7fd8232aa418e0351f7f4971d5971e
+  .cursor/rules/javascript-typescript.mdc: sha256:59745617f3cf366697806d6c585d62c08a2c936de73a054838275fe01cf11f3d
   .cursor/rules/scripts.mdc: sha256:f191f2f086aa9608019b743218e9a317a2500bc231baea44de48e23bc6f4cd2e
   .github/instructions/agent-guidance.instructions.md: sha256:381081720e283fb40d073abf30aa7040097e57611135bcd298c7f0841b5930d4
-  .github/instructions/javascript-typescript.instructions.md: sha256:fd6b842a570068c01c17e4bb7aa95bd7b0fedf11db7ae67e63253b1f710275ed
+  .github/instructions/javascript-typescript.instructions.md: sha256:efec925ad1bae755d6c439c2bf1e7533d32769a656563928fa06b08af26324b5
   .github/instructions/scripts.instructions.md: sha256:b2c21132ffc7523c2f20a0612497121db6d5586e4ec222f3a448d347675bd904
