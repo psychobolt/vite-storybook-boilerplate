@@ -4649,9 +4649,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@renovatebot/base-image@npm:14.8.10":
-  version: 14.8.10
-  resolution: "@renovatebot/base-image@npm:14.8.10"
+"@renovatebot/base-image@npm:14.8.11":
+  version: 14.8.11
+  resolution: "@renovatebot/base-image@npm:14.8.11"
   dependencies:
     "@containerbase/base": "npm:15.1.19"
   peerDependencies:
@@ -4659,7 +4659,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10c0/f702cf5562f3e203e123dbc963a13bb38a8553605aa5cedd6050555cd82ce2c7253bd465c0e4282b65beafda999050878cf00eb7e360e4ca111020bbb19b7c85
+  checksum: 10c0/76aec3dc705f9159a0f91ed704173872accd9712c746d78f2935a36519947fb091a61129021ad28176d1241dc551e93bd4a8f52440c3a181f16c96dd4180cf02
   languageName: node
   linkType: hard
 
@@ -16377,9 +16377,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.20.5":
-  version: 45.20.5
-  resolution: "renovate@npm:45.20.5"
+"renovate@npm:45.20.6":
+  version: 45.20.6
+  resolution: "renovate@npm:45.20.6"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16412,7 +16412,7 @@ __metadata:
     "@pnpm/parse-overrides": "npm:1001.0.4"
     "@qnighy/marshal": "npm:0.1.3"
     "@redis/client": "npm:6.4.0"
-    "@renovatebot/base-image": "npm:14.8.10"
+    "@renovatebot/base-image": "npm:14.8.11"
     "@renovatebot/detect-tools": "npm:5.0.0"
     "@renovatebot/good-enough-parser": "npm:4.0.3"
     "@renovatebot/osv-offline": "npm:4.5.13"
@@ -16496,7 +16496,7 @@ __metadata:
     slugify: "npm:1.6.9"
     source-map-support: "npm:0.5.21"
     strip-json-comments: "npm:5.1.0"
-    tar: "npm:8.0.3"
+    tar: "npm:8.0.4"
     toml-eslint-parser: "npm:1.0.3"
     upath: "npm:3.0.8"
     url-join: "npm:6.0.0"
@@ -16513,7 +16513,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c0/186f5fdc389e67f87d3884da0be634a2ce28602ccf499d23d2e6b0e9c35616bde703edd490887df5dbd18a57d0bceee854a35c40aa04d3f81fbeebab7b56303a
+  checksum: 10c0/b0aac273404c5bffb15ad552342db3527e0170f437f9fcd33b1ec9f603eba29b58a935f4624a42bfd3234891358a3613e9ff241a1c40358b22c6ca63ec8ae7f8
   languageName: node
   linkType: hard
 
@@ -18395,10 +18395,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:8.0.3":
-  version: 8.0.3
-  resolution: "tar@npm:8.0.3"
-  checksum: 10c0/6d7653252422b4fd9b0964d2f4880abf605ca180cd9391765cc373d99af2569fe4e8a59c8b8ba85a9ac6fae3c6c905889cbab19c164385ffa6a02b86a2595614
+"tar@npm:8.0.4":
+  version: 8.0.4
+  resolution: "tar@npm:8.0.4"
+  checksum: 10c0/dad19b521ad5bcf749dd6b20e686aa47d67bc8b43ddcce7f7732818d36da733170d8be5611374e96e39b1ed6f4ac82ed4592ff420d69a1e56a19c111740290db
   languageName: node
   linkType: hard
 
@@ -19482,7 +19482,7 @@ __metadata:
     eslint: "npm:10.16.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.65.2"
-    renovate: "npm:45.20.5"
+    renovate: "npm:45.20.6"
     semver: "npm:7.8.6"
     skills: "npm:1.10.1"
     svelte-language-server: "npm:0.18.8"
