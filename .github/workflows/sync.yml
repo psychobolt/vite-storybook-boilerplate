@@ -4,33 +4,51 @@ on:
       - main
   workflow_dispatch:
     inputs:
+      mode:
+        type: choice
+        required: true
+        options:
+          - merge
+          - rebase
+        default: merge
       ref_name:
         type: string
+      base_ref:
+        type: string
+        default: main
       base_url:
         type: string
         default: ''
+      environment:
+        type: environment
+        required: false
       mirror:
         type: boolean
         default: false
 
 concurrency:
-  group: ${{ github.workflow }}-${{ inputs.ref_name || vars.FORK_REF_NAME }}
+  group: ${{ github.workflow }}-${{ inputs.mode == 'rebase' && github.ref_name || inputs.ref_name || vars.FORK_REF_NAME }}
   cancel-in-progress: >-
     ${{ github.run_attempt == 1 &&
-        (github.event_name == 'push' ||
-         (github.event_name == 'workflow_dispatch' && github.event.sender.type == 'User')) }}
+        (github.event_name == 'push' || github.event.sender.type == 'User') }}
 
 env:
-  REF_NAME: ${{ inputs.ref_name || vars.FORK_REF_NAME }}
+  REF_NAME: ${{ inputs.mode == 'rebase' && github.ref_name || inputs.ref_name || vars.FORK_REF_NAME }}
+  BASE_REF: ${{ inputs.base_ref }}
+  BASE_URL: ${{ inputs.base_url }}
 
 permissions:
   contents: read
 
 jobs:
   sync:
-    if: inputs.ref_name || vars.FORK_REF_NAME
+    if: >-
+      github.ref_type == 'branch' &&
+      ((inputs.mode == 'rebase' && github.ref_name != 'main') ||
+       (inputs.mode != 'rebase' && (inputs.ref_name || vars.FORK_REF_NAME)))
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    environment: ${{ inputs.environment }}
+    timeout-minutes: 5
     outputs:
       commit_sha: ${{ steps.checkout.outputs.commit }}
       head_sha: ${{ steps.head.outputs.sha }}
@@ -41,49 +59,106 @@ jobs:
       YARN_CHECKSUM_BEHAVIOR: update
       YARN_ENABLE_IMMUTABLE_INSTALLS: false
     steps:
-      - name: Get token
-        id: get_token
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
-        with:
-          private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
-          client-id: ${{ secrets.BOT_APP_CLIENT_ID }}
-      - name: Get GitHub App User ID
-        id: get_user_id
-        env:
-          GH_TOKEN: ${{ steps.get_token.outputs.token }}
-        run: echo "user-id=$(gh api "/users/${{ steps.get_token.outputs.app-slug }}[bot]" --jq .id)" >> "$GITHUB_OUTPUT"
-      - name: Configure git
-        run: |
-          git config --global user.name ${{ steps.get_token.outputs.app-slug }}[bot]
-          git config --global user.email ${{ steps.get_user_id.outputs.user-id }}+${{ steps.get_token.outputs.app-slug }}[bot]@users.noreply.github.com
       - name: Check out code
         id: checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          fetch-depth: 0
-          token: ${{ steps.get_token.outputs.token }}
-          ref: ${{ format('refs/heads/{0}', env.REF_NAME) }}
+          fetch-depth: ${{ inputs.mode == 'rebase' && 2 || 0 }}
+          ref: refs/heads/${{ env.REF_NAME }}
+      - name: Load environment variables
+        id: dotenv
+        if: >-
+          env.BASE_URL && !inputs.environment &&
+          env.DOTENV_PRIVATE_KEY_CI && hashFiles('.env.ci') != ''
+        uses: andreijiroh-dev/dotenvx-action@0ac31ac01536b0ed0f3ce29a833b47894c96d6ba # main
+        env:
+          DOTENV_PRIVATE_KEY_CI: ${{ secrets.DOTENV_PRIVATE_KEY_CI }}
+        with:
+          path: .env.ci
+          key: ${{ env.DOTENV_PRIVATE_KEY_CI }}
+      - name: Validate decryption
+        if: steps.dotenv.outputs.DOTENV_DECRYPTION_FAILURE == 'true'
+        run: exit 1
+      - name: Install SSH key
+        if: env.BASE_URL && env.BASE_SSH_KEY != ''
+        uses: shimataro/ssh-key-action@87a8f067114a8ce263df83e9ed5c849953548bc3 # v2.8.1
+        env:
+          BASE_SSH_KEY: ${{ steps.dotenv.outputs.BASE_SSH_KEY || secrets.BASE_SSH_KEY }}
+        with:
+          key: ${{ env.BASE_SSH_KEY }}
+          known_hosts: ${{ steps.dotenv.outputs.BASE_HOST_KEY || secrets.BASE_HOST_KEY }}
+      - name: Configure base
+        if: inputs.mode != 'rebase'
+        shell: bash
+        env:
+          BASE_URL: ${{ env.BASE_URL || format('{0}/{1}', github.server_url, github.repository) }}
+        run: git remote add base "$BASE_URL"
+      - name: Fetch upstream
+        id: base
+        if: inputs.mode != 'rebase' || env.BASE_URL || env.BASE_REF != env.REF_NAME
+        shell: bash
+        env:
+          GIT_PROTOCOL_FROM_USER: 0
+          FETCH_DEPTH: ${{ inputs.mode == 'rebase' && 1 || '' }}
+          REMOTE: ${{ inputs.mode == 'rebase' && (env.BASE_URL || 'origin') || 'base' }}
+          REF: refs/heads/${{ inputs.mode == 'rebase' && env.BASE_REF || 'main' }}
+        run: |
+          git fetch ${FETCH_DEPTH:+--depth=$FETCH_DEPTH} -- "$REMOTE" "${REF}:"
+          sha=$(git rev-parse --verify FETCH_HEAD)
+          printf 'sha=%s\n' "$sha" >> "$GITHUB_OUTPUT"
+      - name: Get identity token
+        id: get_identity_token
+        if: steps.base.outputs.sha != ''
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
+          client-id: ${{ secrets.BOT_APP_CLIENT_ID }}
+          permission-contents: read
+      - name: Configure git
+        if: steps.get_identity_token.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ steps.get_identity_token.outputs.token }}
+          APP_SLUG: ${{ steps.get_identity_token.outputs.app-slug }}
+        run: |
+          user_id=$(gh api "/users/$APP_SLUG[bot]" --jq .id)
+          git config --global user.name "$APP_SLUG[bot]"
+          git config --global user.email "$user_id+$APP_SLUG[bot]@users.noreply.github.com"
+      - name: Rebase head commit
+        id: rebase
+        if: >-
+          inputs.mode == 'rebase' && steps.base.outputs.sha != '' &&
+          steps.checkout.outputs.commit != steps.base.outputs.sha
+        shell: bash
+        env:
+          HEAD_SHA: ${{ steps.checkout.outputs.commit }}
+          BASE_SHA: ${{ steps.base.outputs.sha }}
+        run: |
+          parent=$(git show -s --format=%P "$HEAD_SHA")
+          [[ -n "$parent" ]] || exit 1
+          [[ "$parent" != "$BASE_SHA" ]] || exit 0
+          git switch --detach "$BASE_SHA"
+          git cherry-pick --empty=drop "$HEAD_SHA"
+          sha=$(git rev-parse HEAD)
+          printf 'sha=%s\n' "$sha" >> "$GITHUB_OUTPUT"
       - name: Set Yarn global folder
+        if: inputs.mode != 'rebase'
         env:
           YARN_GLOBAL_FOLDER: ${{ runner.temp }}/.yarn/berry
         run: echo "YARN_GLOBAL_FOLDER=$YARN_GLOBAL_FOLDER" >> .env
       - name: Setup Node.js environment
+        if: inputs.mode != 'rebase'
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version-file: .nvmrc
           cache: yarn
           cache-dependency-path: '**/yarn.lock'
       - name: Start Turbo Cache Server
+        if: inputs.mode != 'rebase'
         uses: rharkor/caching-for-turbo@74fd4fd6e8e7771af315fea79708a924fa9107f5 # v2.5.4
         with:
           cache-prefix: ${{ vars.TURBO_CACHE_PREFIX }}
-      - name: Configure base
-        env:
-          BASE_URL: ${{ inputs.base_url || format('{0}/{1}', github.server_url, github.repository) }}
-        run: git remote add base "$BASE_URL"
-      - name: Fetch upstream
-        run: git fetch base main
       - name: Merge upstream
+        if: inputs.mode != 'rebase'
         id: merge
         shell: bash
         run: |
@@ -124,8 +199,10 @@ jobs:
             git(['diff', '--exit-code', '--name-only', '--diff-filter=U']);
             if (deleted.length === 0) process.exitCode = 1;
       - name: Install dependencies
+        if: inputs.mode != 'rebase'
         run: yarn install
       - name: Commit changes
+        if: inputs.mode != 'rebase'
         shell: bash
         run: |
           if git diff-index --quiet HEAD; then
@@ -135,22 +212,45 @@ jobs:
           fi
           git add .
           git commit --no-edit
+      - name: Get push token
+        id: get_push_token
+        if: >-
+          inputs.mode != 'rebase' ||
+          (steps.rebase.outputs.sha != '' && steps.rebase.outputs.sha != steps.base.outputs.sha)
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
+          client-id: ${{ secrets.BOT_APP_CLIENT_ID }}
+          permission-contents: write
+      - name: Configure Git credentials
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh auth setup-git
+      - name: Reset checkout auth header
+        run: git config --add "http.$GITHUB_SERVER_URL/.extraHeader" ''
       - name: Push branch
-        run: git push origin "refs/heads/$REF_NAME"
+        if: steps.get_push_token.outputs.token != ''
+        shell: bash
+        env:
+          GH_TOKEN: ${{ steps.get_push_token.outputs.token }}
+          REBASE: ${{ inputs.mode == 'rebase' && 1 || '' }}
+        run: git push ${REBASE:+--force-with-lease} origin "${REBASE:+HEAD:}refs/heads/$REF_NAME"
       - name: Check HEAD
         id: head
         if: failure() && github.event_name == 'push' && steps.checkout.outputs.commit != ''
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REF: refs/heads/${{ env.REF_NAME }}
         run: |
-          ref="refs/heads/$REF_NAME"
-          sha=$(git ls-remote --branches origin "$ref" |
-            awk -v ref="$ref" '$2 == ref { print $1 }')
+          sha=$(git ls-remote origin "$REF" |
+            awk '$2 == ENVIRON["REF"] { print $1 }')
           printf 'sha=%s\n' "$sha" >> "$GITHUB_OUTPUT"
 
   rerun:
     needs: sync
     if: >-
-      failure() &&
+      failure() && github.event_name == 'push' &&
       needs.sync.outputs.head_sha != '' &&
       needs.sync.outputs.head_sha != needs.sync.outputs.commit_sha
     runs-on: ubuntu-latest
@@ -165,7 +265,7 @@ jobs:
 
   mirror:
     needs: sync
-    if: inputs.mirror || (github.event_name == 'push' && vars.FORK_REF_NAME)
+    if: ${{ github.ref_name == 'main' && (inputs.mirror || (github.event_name == 'push' && vars.FORK_REF_NAME)) }}
     runs-on: ubuntu-latest
     timeout-minutes: 2
     permissions: {}
@@ -176,20 +276,20 @@ jobs:
         with:
           private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
           client-id: ${{ secrets.BOT_APP_CLIENT_ID }}
-      - name: Get GitHub App User ID
-        id: get_user_id
+      - name: Configure git
         env:
           GH_TOKEN: ${{ steps.get_token.outputs.token }}
-        run: echo "user-id=$(gh api "/users/${{ steps.get_token.outputs.app-slug }}[bot]" --jq .id)" >> "$GITHUB_OUTPUT"
-      - name: Configure git
+          APP_SLUG: ${{ steps.get_token.outputs.app-slug }}
         run: |
-          git config --global user.name ${{ steps.get_token.outputs.app-slug }}[bot]
-          git config --global user.email ${{ steps.get_user_id.outputs.user-id }}+${{ steps.get_token.outputs.app-slug }}[bot]@users.noreply.github.com
+          user_id=$(gh api "/users/$APP_SLUG[bot]" --jq .id)
+          git config --global user.name "$APP_SLUG[bot]"
+          git config --global user.email "$user_id+$APP_SLUG[bot]@users.noreply.github.com"
       - name: Check out code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
           token: ${{ steps.get_token.outputs.token }}
+          persist-credentials: false
           ref: ${{ env.REF_NAME }}
       - name: Load environment variables
         id: dotenv
@@ -202,20 +302,21 @@ jobs:
           key: ${{ env.DOTENV_PRIVATE_KEY_CI }}
       - name: Validate decryption
         if: steps.dotenv.outputs.DOTENV_DECRYPTION_FAILURE == 'true'
-        run: |
-          echo "::error::Unable to load environment variables."
-          exit 1
+        run: exit 1
       - name: Install SSH key
+        if: env.MIRROR_SSH_KEY != ''
         uses: shimataro/ssh-key-action@87a8f067114a8ce263df83e9ed5c849953548bc3 # v2.8.1
+        env:
+          MIRROR_SSH_KEY: ${{ steps.dotenv.outputs.MIRROR_SSH_KEY || secrets.MIRROR_SSH_KEY }}
         with:
-          key: ${{ steps.dotenv.outputs.MIRROR_SSH_KEY || secrets.MIRROR_SSH_KEY }}
+          key: ${{ env.MIRROR_SSH_KEY }}
           known_hosts: ${{ steps.dotenv.outputs.MIRROR_HOST_KEY || secrets.MIRROR_HOST_KEY }}
       - name: Configure upstream
         env:
           MIRROR_REPO: ${{ steps.dotenv.outputs.MIRROR_REPO || secrets.MIRROR_REPO }}
         run: git remote add mirror "$MIRROR_REPO"
       - name: Fetch upstream
-        run: git fetch mirror main
+        run: git fetch mirror refs/heads/main
       - name: Switch to main
         run: git checkout -B main mirror/main
       - name: Merge synchronized branch into main

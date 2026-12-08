@@ -16,19 +16,22 @@ jobs:
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
-            const { repo, runId } = context;
-            const runs = await github.paginate(github.rest.actions.listWorkflowRuns, {
+            const { repo, runId, workflow } = context;
+            const { listWorkflowRuns, listJobsForWorkflowRun } = github.rest.actions;
+            const pages = github.paginate.iterator(listWorkflowRuns, {
               ...repo,
-              workflow_id: context.workflow.split('/').pop(),
+              workflow_id: workflow.split('/').pop(),
               status: 'in_progress'
             });
-            for (const { id } of runs) {
-              if (id === runId) continue;
-              const { data } = await github.rest.actions.listJobsForWorkflowRun({
-                ...repo,
-                run_id: id
-              });
-              if (data.jobs.some(({ name, status }) => name === 'renovate' && status === 'in_progress')) return true;
+            for await (const { data } of pages) {
+              const runIds = data.flatMap(({ id }) => id === runId ? [] : [id]);
+              for (const id of runIds) {
+                const { data: { jobs } } = await listJobsForWorkflowRun({
+                  ...repo,
+                  run_id: id
+                });
+                if (jobs.some(({ name, status }) => name === 'renovate' && status === 'in_progress')) return true;
+              }
             }
             return false;
   renovate:
