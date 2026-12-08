@@ -14349,7 +14349,7 @@ __metadata:
     styled-jsx: "npm:5.1.7"
     turbo: "npm:2.11.13"
     typescript: "npm:6.0.3"
-    vinext: "npm:1.4.7"
+    vinext: "npm:1.4.8"
     vite: "npm:8.4.1"
     wrangler: "npm:4.170.0"
   languageName: unknown
@@ -19380,9 +19380,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vinext@npm:1.4.7":
-  version: 1.4.7
-  resolution: "vinext@npm:1.4.7"
+"vinext@npm:1.4.8":
+  version: 1.4.8
+  resolution: "vinext@npm:1.4.8"
   dependencies:
     "@unpic/react": "npm:^1.0.2"
     "@vercel/og": "npm:1.0.3"
@@ -19408,7 +19408,7 @@ __metadata:
       optional: true
   bin:
     vinext: dist/cli.js
-  checksum: 10c0/03a099915aecb187d8ca842b080c571217a24826735d6a833d29acb5c35ba75ddf50b49fc5d5b21975bddb260d9087b18b2892f6eff8b42fcbd6480bc9a217d6
+  checksum: 10c0/90e05a76342a0d96bc721ce39d5338f4000a19a4e0977646e7404877a809c6688dea283e71b33ec95a15a3a63c3465f67c99c5b5c80a68badedafd53b117ec3b
   languageName: node
   linkType: hard
 
