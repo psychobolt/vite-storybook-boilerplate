@@ -1,9 +1,5 @@
 on:
   workflow_dispatch:
-    inputs:
-      force:
-        type: boolean
-        default: false
 
 permissions:
   contents: read
@@ -11,19 +7,35 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
+    permissions:
+      actions: read
     outputs:
-      should_skip: ${{ steps.skip_check.outputs.should_skip }}
+      busy: ${{ steps.check.outputs.result }}
     steps:
-      - id: skip_check
-        if: ${{ !inputs.force }}
-        uses: fkirc/skip-duplicate-actions@b974a9395958c231af965b70070979a577efa578 # v5
+      - id: check
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
-          concurrent_skipping: always
-          skip_after_successful_duplicate: false
-          do_not_skip: '[]'
+          script: |
+            const { repo, runId } = context;
+            const runs = await github.paginate(github.rest.actions.listWorkflowRuns, {
+              ...repo,
+              workflow_id: context.workflow.split('/').pop(),
+              status: 'in_progress'
+            });
+            for (const { id } of runs) {
+              if (id === runId) continue;
+              const { data } = await github.rest.actions.listJobsForWorkflowRun({
+                ...repo,
+                run_id: id
+              });
+              if (data.jobs.some(({ name, status }) => name === 'renovate' && status === 'in_progress')) return true;
+            }
+            return false;
   renovate:
     needs: check
-    if: needs.check.outputs.should_skip != 'true'
+    if: needs.check.outputs.busy == 'false'
+    concurrency:
+      group: ${{ github.workflow }}
     runs-on: ubuntu-latest
     env:
       DOCKER_USER: root
