@@ -8255,7 +8255,7 @@ __metadata:
     eslint: "npm:10.16.0"
     eslint-plugin-jsonc: "npm:3.4.2"
     eslint-plugin-mdx: "npm:3.10.1"
-    eslint-plugin-package-json: "npm:1.14.0"
+    eslint-plugin-package-json: "npm:1.15.0"
     eslint-plugin-storybook: "npm:10.6.10"
     glob-to-regexp: "npm:0.4.1"
     jiti: "npm:2.7.0"
@@ -9789,9 +9789,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-package-json@npm:1.14.0":
-  version: 1.14.0
-  resolution: "eslint-plugin-package-json@npm:1.14.0"
+"eslint-plugin-package-json@npm:1.15.0":
+  version: 1.15.0
+  resolution: "eslint-plugin-package-json@npm:1.15.0"
   dependencies:
     "@altano/repository-tools": "npm:^2.0.1"
     "@types/estree": "npm:^1.0.0"
@@ -9801,17 +9801,18 @@ __metadata:
     eslint-fix-utils: "npm:~0.4.3"
     eslint-json-compat-utils: "npm:^0.2.3"
     jsonc-eslint-parser: "npm:^3.1.0"
+    package-json-scripts-portability: "npm:^0.0.4"
     package-json-validator: "npm:^1.6.0"
-    semver: "npm:^7.7.3"
     sort-object-keys: "npm:^2.0.0"
     sort-package-json: "npm:^4.0.0"
+    verkit: "npm:^0.5.0"
   peerDependencies:
     "@eslint/json": ">=1.0.0"
     eslint: ">=9.0.0"
   peerDependenciesMeta:
     "@eslint/json":
       optional: true
-  checksum: 10c0/405d784816241faaa885cc897145c5ae338e866957d111b59177f59383d6b34d6c0c467cac047eb937568469265a98e5bec30542837b1e5a11293831d7228721
+  checksum: 10c0/17314a0ac8447a6da8725d489f254ba3a3ad3ffce368c70d1fae5ef58cceb5bb16a9eb339561953aabea1b0c6f8c2e6ec6c48f9282dcc62633ddb619fb88832d
   languageName: node
   linkType: hard
 
@@ -15210,6 +15211,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"package-json-scripts-portability@npm:^0.0.4":
+  version: 0.0.4
+  resolution: "package-json-scripts-portability@npm:0.0.4"
+  dependencies:
+    unbash: "npm:6.0.5"
+  checksum: 10c0/1cd9d6df8a82956050caa34f4b2ad77b313637e22096008d4cdfafae1891cfe038733b36d9b0d329422d569db2f4714e83aaa2d25b7e15c291e85185c4f2455f
+  languageName: node
+  linkType: hard
+
 "package-json-validator@npm:^1.6.0":
   version: 1.6.1
   resolution: "package-json-validator@npm:1.6.1"
@@ -18881,6 +18891,13 @@ __metadata:
   version: 1.6.0
   resolution: "uint8array-extras@npm:1.6.0"
   checksum: 10c0/d53177c025ebea31af1e445abd474027b66341a56f207f352a5a486aa1d492e228bbc883dc4a51ea8358bb88d60a019351e20a92dd17c2ef8326e29fbad57127
+  languageName: node
+  linkType: hard
+
+"unbash@npm:6.0.5":
+  version: 6.0.5
+  resolution: "unbash@npm:6.0.5"
+  checksum: 10c0/b541f4a45fb2fe6bdf84ec14408bfaa0449a5f3c4c4e46f20cfaa7ce133d640961429eed034e0f14dbe81a47424af3f8f17b542ffb02171cf2d5591ed1302eae
   languageName: node
   linkType: hard
 
