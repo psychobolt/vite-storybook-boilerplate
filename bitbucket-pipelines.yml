@@ -199,7 +199,7 @@ pipelines:
     '**':
       - step:
           name: Prepare Version Strategy
-          image: atlassian/default-image:5@sha256:71fab98cf1691e17ca5dd59b5ce8356110a3f18854f58a729c220eca36a83e3d
+          image: atlassian/default-image:5@sha256:e736bd63be441559805f525c074cadc7b86612843fadb70a243ffa28109e3c23
           max-time: 15
           size: 2x
           caches:
@@ -249,7 +249,7 @@ pipelines:
     code-report:
       - step:
           name: Lint and Test Root
-          image: atlassian/default-image:5@sha256:71fab98cf1691e17ca5dd59b5ce8356110a3f18854f58a729c220eca36a83e3d
+          image: atlassian/default-image:5@sha256:e736bd63be441559805f525c074cadc7b86612843fadb70a243ffa28109e3c23
           max-time: 10
           size: 2x
           caches:
@@ -267,7 +267,7 @@ pipelines:
       - parallel:
           - step:
               name: Lint and Test Commons
-              image: atlassian/default-image:5@sha256:71fab98cf1691e17ca5dd59b5ce8356110a3f18854f58a729c220eca36a83e3d
+              image: atlassian/default-image:5@sha256:e736bd63be441559805f525c074cadc7b86612843fadb70a243ffa28109e3c23
               max-time: 10
               size: 2x
               condition:
@@ -288,7 +288,7 @@ pipelines:
                 - *report
           - step:
               name: Lint and Test Stylelint Config
-              image: atlassian/default-image:5@sha256:71fab98cf1691e17ca5dd59b5ce8356110a3f18854f58a729c220eca36a83e3d
+              image: atlassian/default-image:5@sha256:e736bd63be441559805f525c074cadc7b86612843fadb70a243ffa28109e3c23
               max-time: 10
               size: 2x
               condition:
@@ -311,7 +311,7 @@ pipelines:
                 - *report
           - step:
               name: Lint and Test HTML UI
-              image: atlassian/default-image:5@sha256:71fab98cf1691e17ca5dd59b5ce8356110a3f18854f58a729c220eca36a83e3d
+              image: atlassian/default-image:5@sha256:e736bd63be441559805f525c074cadc7b86612843fadb70a243ffa28109e3c23
               max-time: 10
               size: 2x
               caches:
@@ -332,7 +332,7 @@ pipelines:
                 - *report
           - step:
               name: Lint and Test React UI
-              image: atlassian/default-image:5@sha256:71fab98cf1691e17ca5dd59b5ce8356110a3f18854f58a729c220eca36a83e3d
+              image: atlassian/default-image:5@sha256:e736bd63be441559805f525c074cadc7b86612843fadb70a243ffa28109e3c23
               max-time: 10
               size: 2x
               caches:
@@ -374,7 +374,7 @@ pipelines:
                 - yarn $WORKSPACE turbo run lint
           - step:
               name: Lint and Test Svelte App
-              image: atlassian/default-image:5@sha256:71fab98cf1691e17ca5dd59b5ce8356110a3f18854f58a729c220eca36a83e3d
+              image: atlassian/default-image:5@sha256:e736bd63be441559805f525c074cadc7b86612843fadb70a243ffa28109e3c23
               max-time: 15
               size: 2x
               caches:
@@ -399,7 +399,7 @@ pipelines:
     deploy:
       - step:
           name: Deploy HTML UI
-          image: atlassian/default-image:5@sha256:71fab98cf1691e17ca5dd59b5ce8356110a3f18854f58a729c220eca36a83e3d
+          image: atlassian/default-image:5@sha256:e736bd63be441559805f525c074cadc7b86612843fadb70a243ffa28109e3c23
           max-time: 6
           size: 2x
           caches:
@@ -414,7 +414,7 @@ pipelines:
             - *chromatic
       - step:
           name: Deploy React UI
-          image: atlassian/default-image:5@sha256:71fab98cf1691e17ca5dd59b5ce8356110a3f18854f58a729c220eca36a83e3d
+          image: atlassian/default-image:5@sha256:e736bd63be441559805f525c074cadc7b86612843fadb70a243ffa28109e3c23
           max-time: 6
           size: 2x
           caches:
@@ -430,7 +430,7 @@ pipelines:
     release:
       - step:
           name: Release
-          image: atlassian/default-image:5@sha256:71fab98cf1691e17ca5dd59b5ce8356110a3f18854f58a729c220eca36a83e3d
+          image: atlassian/default-image:5@sha256:e736bd63be441559805f525c074cadc7b86612843fadb70a243ffa28109e3c23
           max-time: 25
           size: 2x
           caches:
@@ -477,7 +477,7 @@ pipelines:
               - major
       - step:
           name: Create new releases
-          image: atlassian/default-image:5@sha256:71fab98cf1691e17ca5dd59b5ce8356110a3f18854f58a729c220eca36a83e3d
+          image: atlassian/default-image:5@sha256:e736bd63be441559805f525c074cadc7b86612843fadb70a243ffa28109e3c23
           max-time: 15
           size: 2x
           caches:
@@ -526,7 +526,7 @@ pipelines:
               - prepare/
       - step:
           name: Create a PR with cherry-picked commits
-          image: atlassian/default-image:5@sha256:71fab98cf1691e17ca5dd59b5ce8356110a3f18854f58a729c220eca36a83e3d
+          image: atlassian/default-image:5@sha256:e736bd63be441559805f525c074cadc7b86612843fadb70a243ffa28109e3c23
           max-time: 15
           clone:
             enabled: true
@@ -623,7 +623,7 @@ pipelines:
             default: rsa:2048
       - step:
           name: Renew Certificate
-          image: atlassian/default-image:5@sha256:71fab98cf1691e17ca5dd59b5ce8356110a3f18854f58a729c220eca36a83e3d
+          image: atlassian/default-image:5@sha256:e736bd63be441559805f525c074cadc7b86612843fadb70a243ffa28109e3c23
           max-time: 5
           script:
             - *git-auth
