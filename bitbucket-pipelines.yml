@@ -574,7 +574,7 @@ pipelines:
                 --fail-with-body
     renovate:
       - step:
-          image: renovate/renovate:latest@sha256:132d0204cad7e3772a1e0a702c3b53c3416a962e46395dc4ed3e57fffdab1738
+          image: renovate/renovate:latest@sha256:160dba96ab1334b6834bdcb33bea918178b358633d8e127a1aa03c3872640a80
           size: 2x
           caches:
             - yarn
