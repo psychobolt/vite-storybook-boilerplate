@@ -5350,15 +5350,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sveltejs/kit@npm:3.4.1":
-  version: 3.4.1
-  resolution: "@sveltejs/kit@npm:3.4.1"
+"@sveltejs/kit@npm:3.5.1":
+  version: 3.5.1
+  resolution: "@sveltejs/kit@npm:3.5.1"
   dependencies:
     "@jridgewell/trace-mapping": "npm:^0.3.31"
     "@rolldown/pluginutils": "npm:^1.0.1"
     "@standard-schema/spec": "npm:^1.1.0"
     cookie: "npm:^2.0.1"
-    devalue: "npm:^5.9.4"
+    devalue: "npm:^6.0.4"
     esm-env: "npm:^1.2.2"
     magic-string: "npm:^1.2.3"
     mrmime: "npm:^2.0.1"
@@ -5367,7 +5367,7 @@ __metadata:
     "@opentelemetry/api": ^1.0.0
     "@sveltejs/vite-plugin-svelte": ^7.0.0
     svelte: ^5.57.1
-    typescript: ^6.0.0
+    typescript: ^6.0.0 || ^7.1.0
     vite: ^8.0.12
   peerDependenciesMeta:
     "@opentelemetry/api":
@@ -5376,7 +5376,7 @@ __metadata:
       optional: true
   bin:
     svelte-kit: svelte-kit.js
-  checksum: 10c0/0c7941b1518fa1cf9d342e481b2a7f8cc8706ac42c74a982a2952d667c2e4e037d89c3aa86853e59b79322ec5a210ecaa1e011f64fecfde06458bf7bf2e94b56
+  checksum: 10c0/4416b1654b045d52d7d466cbb515e2ad9c2d77ee374914569cfcd8ea5db89e22dbc678c4f33002196bed1e87de6d687ae7bcc5ec6cdc6204fc3c7e4d7337abf9
   languageName: node
   linkType: hard
 
@@ -8818,13 +8818,6 @@ __metadata:
   version: 2.1.0
   resolution: "detect-node@npm:2.1.0"
   checksum: 10c0/f039f601790f2e9d4654e499913259a798b1f5246ae24f86ab5e8bd4aaf3bce50484234c494f11fb00aecb0c6e2733aa7b1cf3f530865640b65fbbd65b2c4e09
-  languageName: node
-  linkType: hard
-
-"devalue@npm:^5.9.4":
-  version: 5.9.4
-  resolution: "devalue@npm:5.9.4"
-  checksum: 10c0/d621083acce13d7812418ed07d99f027f83ee00ba591a2d2eab4c9436e1491ebce7bc1a92aa4c1fb7903c31c0e3c0a3cdf8662bf31644742202e003c04c17e33
   languageName: node
   linkType: hard
 
@@ -14349,7 +14342,7 @@ __metadata:
     styled-jsx: "npm:5.1.7"
     turbo: "npm:2.11.13"
     typescript: "npm:6.0.3"
-    vinext: "npm:1.4.7"
+    vinext: "npm:1.4.8"
     vite: "npm:8.4.1"
     wrangler: "npm:4.170.0"
   languageName: unknown
@@ -18196,7 +18189,7 @@ __metadata:
     "@neoconfetti/svelte": "npm:2.2.2"
     "@sveltejs/adapter-cloudflare": "npm:8.0.2"
     "@sveltejs/adapter-vercel": "npm:7.0.5"
-    "@sveltejs/kit": "npm:3.4.1"
+    "@sveltejs/kit": "npm:3.5.1"
     "@sveltejs/mcp": "npm:0.1.31"
     "@sveltejs/vite-plugin-svelte": "npm:7.3.3"
     "@types/eslint": "npm:9.6.1"
@@ -19380,9 +19373,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vinext@npm:1.4.7":
-  version: 1.4.7
-  resolution: "vinext@npm:1.4.7"
+"vinext@npm:1.4.8":
+  version: 1.4.8
+  resolution: "vinext@npm:1.4.8"
   dependencies:
     "@unpic/react": "npm:^1.0.2"
     "@vercel/og": "npm:1.0.3"
@@ -19408,7 +19401,7 @@ __metadata:
       optional: true
   bin:
     vinext: dist/cli.js
-  checksum: 10c0/03a099915aecb187d8ca842b080c571217a24826735d6a833d29acb5c35ba75ddf50b49fc5d5b21975bddb260d9087b18b2892f6eff8b42fcbd6480bc9a217d6
+  checksum: 10c0/90e05a76342a0d96bc721ce39d5338f4000a19a4e0977646e7404877a809c6688dea283e71b33ec95a15a3a63c3465f67c99c5b5c80a68badedafd53b117ec3b
   languageName: node
   linkType: hard
 
