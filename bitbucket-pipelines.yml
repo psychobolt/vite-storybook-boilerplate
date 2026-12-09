@@ -1,4 +1,4 @@
-image: node:24.24.0-alpine@sha256:0d186abc3143c15dc17d47aa1847239c08805082fb3265c8e6baef926abfcdd4
+image: node:24.24.0-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
 
 definitions:
   caches:
