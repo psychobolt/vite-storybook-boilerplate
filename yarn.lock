@@ -5985,44 +5985,44 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@turbo/darwin-64@npm:2.11.13":
-  version: 2.11.13
-  resolution: "@turbo/darwin-64@npm:2.11.13"
+"@turbo/darwin-64@npm:2.11.14":
+  version: 2.11.14
+  resolution: "@turbo/darwin-64@npm:2.11.14"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@turbo/darwin-arm64@npm:2.11.13":
-  version: 2.11.13
-  resolution: "@turbo/darwin-arm64@npm:2.11.13"
+"@turbo/darwin-arm64@npm:2.11.14":
+  version: 2.11.14
+  resolution: "@turbo/darwin-arm64@npm:2.11.14"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@turbo/linux-64@npm:2.11.13":
-  version: 2.11.13
-  resolution: "@turbo/linux-64@npm:2.11.13"
+"@turbo/linux-64@npm:2.11.14":
+  version: 2.11.14
+  resolution: "@turbo/linux-64@npm:2.11.14"
   conditions: (os=android | os=linux) & cpu=x64
   languageName: node
   linkType: hard
 
-"@turbo/linux-arm64@npm:2.11.13":
-  version: 2.11.13
-  resolution: "@turbo/linux-arm64@npm:2.11.13"
+"@turbo/linux-arm64@npm:2.11.14":
+  version: 2.11.14
+  resolution: "@turbo/linux-arm64@npm:2.11.14"
   conditions: (os=android | os=linux) & cpu=arm64
   languageName: node
   linkType: hard
 
-"@turbo/windows-64@npm:2.11.13":
-  version: 2.11.13
-  resolution: "@turbo/windows-64@npm:2.11.13"
+"@turbo/windows-64@npm:2.11.14":
+  version: 2.11.14
+  resolution: "@turbo/windows-64@npm:2.11.14"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@turbo/windows-arm64@npm:2.11.13":
-  version: 2.11.13
-  resolution: "@turbo/windows-arm64@npm:2.11.13"
+"@turbo/windows-arm64@npm:2.11.14":
+  version: 2.11.14
+  resolution: "@turbo/windows-arm64@npm:2.11.14"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
@@ -8534,7 +8534,7 @@ __metadata:
     storybook-zeplin: "npm:4.1.0"
     stylelint: "npm:18.2.0"
     ts-enum-util: "npm:4.1.0"
-    turbo: "npm:2.11.13"
+    turbo: "npm:2.11.14"
     type-fest: "npm:5.10.0"
     typescript: "npm:6.0.3"
     vite: "npm:8.4.2"
@@ -11780,7 +11780,7 @@ __metadata:
     storybook: "npm:10.6.10"
     stylelint: "npm:18.2.0"
     stylelint-config: "workspace:*"
-    turbo: "npm:2.11.13"
+    turbo: "npm:2.11.14"
     type-fest: "npm:5.10.0"
     typescript: "npm:6.0.3"
     typescript-plugin-css-modules: "npm:5.3.1"
@@ -14603,7 +14603,7 @@ __metadata:
     react-dom: "npm:19.3.1"
     react-ui: "workspace:*"
     styled-jsx: "npm:5.1.7"
-    turbo: "npm:2.11.13"
+    turbo: "npm:2.11.14"
     typescript: "npm:6.0.3"
     vinext: "npm:1.4.8"
     vite: "npm:8.4.2"
@@ -16441,7 +16441,7 @@ __metadata:
     storybook: "npm:10.6.10"
     stylelint: "npm:18.2.0"
     stylelint-config: "workspace:*"
-    turbo: "npm:2.11.13"
+    turbo: "npm:2.11.14"
     type-fest: "npm:5.10.0"
     typescript: "npm:6.0.3"
     typescript-plugin-css-modules: "npm:5.3.1"
@@ -18398,7 +18398,7 @@ __metadata:
     stylelint-config-prettier-scss: "npm:1.0.0"
     stylelint-config-standard-scss: "npm:18.0.0"
     stylelint-order: "npm:9.0.0"
-    turbo: "npm:2.11.13"
+    turbo: "npm:2.11.14"
     typescript: "npm:6.0.3"
   peerDependencies:
     stylelint: "*"
@@ -18549,7 +18549,7 @@ __metadata:
     svelte-check: "npm:4.7.9"
     svelte-eslint-parser: "npm:1.13.0"
     svelte-language-server: "npm:0.18.8"
-    turbo: "npm:2.11.13"
+    turbo: "npm:2.11.14"
     typescript: "npm:6.0.3"
     typescript-eslint: "npm:8.75.0"
     vite: "npm:8.4.2"
@@ -18962,16 +18962,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"turbo@npm:2.11.13":
-  version: 2.11.13
-  resolution: "turbo@npm:2.11.13"
+"turbo@npm:2.11.14":
+  version: 2.11.14
+  resolution: "turbo@npm:2.11.14"
   dependencies:
-    "@turbo/darwin-64": "npm:2.11.13"
-    "@turbo/darwin-arm64": "npm:2.11.13"
-    "@turbo/linux-64": "npm:2.11.13"
-    "@turbo/linux-arm64": "npm:2.11.13"
-    "@turbo/windows-64": "npm:2.11.13"
-    "@turbo/windows-arm64": "npm:2.11.13"
+    "@turbo/darwin-64": "npm:2.11.14"
+    "@turbo/darwin-arm64": "npm:2.11.14"
+    "@turbo/linux-64": "npm:2.11.14"
+    "@turbo/linux-arm64": "npm:2.11.14"
+    "@turbo/windows-64": "npm:2.11.14"
+    "@turbo/windows-arm64": "npm:2.11.14"
   dependenciesMeta:
     "@turbo/darwin-64":
       optional: true
@@ -18987,7 +18987,7 @@ __metadata:
       optional: true
   bin:
     turbo: bin/turbo
-  checksum: 10c1/335d9d17f05376ccffb8469a4014d583aa835f6737da55fad24a1225ccda6531dffa8a2e74a1b753b9a03913a2cf195fec28020b7d3cc3ab1950770cabae4d07
+  checksum: 10c1/752a6a2326d73c636068a03e9ffe96982c4f6a4d43af46195a55491f3fc928a5b29da2651403945ea38df9a88da6c7e57aef2b2d588655bd1dc99cdf83baf074
   languageName: node
   linkType: hard
 
@@ -19810,7 +19810,7 @@ __metadata:
     semver: "npm:7.8.6"
     skills: "npm:1.10.1"
     svelte-language-server: "npm:0.18.8"
-    turbo: "npm:2.11.13"
+    turbo: "npm:2.11.14"
     typescript: "npm:6.0.3"
   dependenciesMeta:
     "@opencode/cli":
