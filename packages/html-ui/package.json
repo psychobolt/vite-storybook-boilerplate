@@ -48,7 +48,7 @@
     "eslint": "10.16.0",
     "glob": "15.0.3",
     "lit": "3.3.3",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-syntax-highlighter": "16.1.2",
