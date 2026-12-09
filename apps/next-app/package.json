@@ -49,7 +49,7 @@
     "typescript": "6.0.3",
     "vinext": "1.4.8",
     "vite": "8.4.2",
-    "wrangler": "4.171.1"
+    "wrangler": "4.172.1"
   },
   "packageManager": "yarn@4.19.0"
 }
