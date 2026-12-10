@@ -8253,9 +8253,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chromatic@npm:18.19.0, chromatic@npm:^18.12.1":
-  version: 18.19.0
-  resolution: "chromatic@npm:18.19.0"
+"chromatic@npm:18.19.1, chromatic@npm:^18.12.1":
+  version: 18.19.1
+  resolution: "chromatic@npm:18.19.1"
   dependencies:
     semver: "npm:^7.3.5"
   peerDependencies:
@@ -8278,7 +8278,7 @@ __metadata:
     chroma: dist/bin.cjs
     chromatic: dist/bin.cjs
     chromatic-cli: dist/bin.cjs
-  checksum: 10c1/2c66b2aed076fe17a21af2bda114907828c9bae057ecf897c887e17b56bc567784131cf07aaac84cbd80795adef229a20237e4bb35ccbc60ca9bde6676da9a54
+  checksum: 10c1/ec6abd82dd696d39ddd6b9cb26969079f801e7df5bf57df882683df28be1ea19becbcaf8f99f392903afe2b15894c6ba903c1c50e96eba3c1edf955d7d9ff21b
   languageName: node
   linkType: hard
 
@@ -8550,7 +8550,7 @@ __metadata:
     arg: "npm:5.0.2"
     autoprefixer: "npm:10.7.1"
     chokidar: "npm:6.0.1"
-    chromatic: "npm:18.19.0"
+    chromatic: "npm:18.19.1"
     cors: "npm:2.8.6"
     eslint: "npm:10.16.0"
     eslint-plugin-jsonc: "npm:3.4.2"
