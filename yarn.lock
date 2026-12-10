@@ -8231,12 +8231,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chokidar@npm:6.0.0":
-  version: 6.0.0
-  resolution: "chokidar@npm:6.0.0"
+"chokidar@npm:6.0.1":
+  version: 6.0.1
+  resolution: "chokidar@npm:6.0.1"
   dependencies:
     readdirp: "npm:^5.1.1"
-  checksum: 10c1/e18f0c22fbc3ed02bcf7ded502c87bc88ab9496f9ad97c7b6e875bdd41ec21c7d01dcf7b5f3b94f7cbf7c2282f1e7045ccd44711748d287b63c48bf8aa161545
+  checksum: 10c1/6f7c5ed20f6a3aac272f143c7b49bc7c54850a12d242466e92ee1cd97dd1e1b118f3fb8063d378c3360c1579d7c338dcaf68da8302c4cd76e12f409be247dc54
   languageName: node
   linkType: hard
 
@@ -8561,7 +8561,7 @@ __metadata:
     "@yarnpkg/fslib": "npm:3.1.5"
     arg: "npm:5.0.2"
     autoprefixer: "npm:10.7.1"
-    chokidar: "npm:6.0.0"
+    chokidar: "npm:6.0.1"
     chromatic: "npm:18.18.1"
     cors: "npm:2.8.6"
     eslint: "npm:10.16.0"
