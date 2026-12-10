@@ -8740,12 +8740,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cronstrue@npm:3.54.0":
-  version: 3.54.0
-  resolution: "cronstrue@npm:3.54.0"
+"cronstrue@npm:3.55.0":
+  version: 3.55.0
+  resolution: "cronstrue@npm:3.55.0"
   bin:
     cronstrue: bin/cli.js
-  checksum: 10c1/959d0d9711faf155cb3f88a85bc72a86dbdea0437d7f8b1adb73d780e2020285fcc903317c0434dfe6bea6958e6efb33a48b9983f4839ab02700bbe9783f0948
+  checksum: 10c1/54ab0b7703504704db6247b3a5d748fad3272fdcb6b0dbdf08aa1962f3c5a783cf8f6e67274984a7666439f9e4b68c828d9571ab47792293e668568074055868
   languageName: node
   linkType: hard
 
@@ -16692,9 +16692,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.28.1":
-  version: 45.28.1
-  resolution: "renovate@npm:45.28.1"
+"renovate@npm:45.28.2":
+  version: 45.28.2
+  resolution: "renovate@npm:45.28.2"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16750,7 +16750,7 @@ __metadata:
     commander: "npm:15.1.0"
     common-tags: "npm:1.8.2"
     croner: "npm:11.0.1"
-    cronstrue: "npm:3.54.0"
+    cronstrue: "npm:3.55.0"
     deepmerge: "npm:4.3.1"
     dequal: "npm:2.0.3"
     detect-indent: "npm:7.0.2"
@@ -16828,7 +16828,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/7699486681802bd00f2e3bba0d19e16cb2231a662f272a32d46d08a76dfa4d5f146aeba866a7dcee97407802a7144a17de7c740ab9630612e2edb1d7baddcab2
+  checksum: 10c1/82eaf66066530f766ebbe677b57e2ae7d622a26382403445417f2289cf9bac317879720eec5c39484cb02a82bc9fa3f26952268daa197e06327aa8aed500732b
   languageName: node
   linkType: hard
 
@@ -19865,7 +19865,7 @@ __metadata:
     eslint: "npm:10.16.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.65.2"
-    renovate: "npm:45.28.1"
+    renovate: "npm:45.28.2"
     semver: "npm:7.8.6"
     skills: "npm:1.10.1"
     svelte-language-server: "npm:0.18.8"
