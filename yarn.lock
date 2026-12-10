@@ -16122,15 +16122,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:3.10.1":
-  version: 3.10.1
-  resolution: "prettier@npm:3.10.1"
-  bin:
-    prettier: bin/prettier.cjs
-  checksum: 10c1/e2a13dff40513d81eb12839a530a5cd01421901566b3759a52e9bbcbcbab129a73df022e3a6a24b07fec339429c30e80f6392105ef73b68e0c58767003323e1a
-  languageName: node
-  linkType: hard
-
 "prettier@npm:3.10.2":
   version: 3.10.2
   resolution: "prettier@npm:3.10.2"
@@ -16713,9 +16704,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.26.0":
-  version: 45.26.0
-  resolution: "renovate@npm:45.26.0"
+"renovate@npm:45.27.0":
+  version: 45.27.0
+  resolution: "renovate@npm:45.27.0"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16815,7 +16806,7 @@ __metadata:
     p-queue: "npm:10.0.0"
     p-throttle: "npm:8.1.1"
     parse-link-header: "npm:2.0.0"
-    prettier: "npm:3.10.1"
+    prettier: "npm:3.10.2"
     protobufjs: "npm:8.8.1"
     punycode: "npm:2.3.1"
     re2: "npm:1.27.2"
@@ -16849,7 +16840,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/4b1303950d5926e1aa1140be9437488be76cb1905b4ca664adde8714cf2c52819424651776032f81491ad9ccddab450106e154e900bd4c56e9b1010728cd0a77
+  checksum: 10c1/875f5131b8fdd5c700765dac4ac975828fe561999eb4553cd4b44269c46a685544bc5be51c36f7d372266dae4a00236e6a49f5e87b0284f6c5fe812c5f58fe0e
   languageName: node
   linkType: hard
 
@@ -19879,7 +19870,7 @@ __metadata:
     eslint: "npm:10.16.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.65.2"
-    renovate: "npm:45.26.0"
+    renovate: "npm:45.27.0"
     semver: "npm:7.8.6"
     skills: "npm:1.10.1"
     svelte-language-server: "npm:0.18.8"
