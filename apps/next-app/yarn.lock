@@ -2441,12 +2441,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:*, @types/node@npm:26.6.11":
-  version: 26.6.11
-  resolution: "@types/node@npm:26.6.11"
+"@types/node@npm:*, @types/node@npm:26.6.12":
+  version: 26.6.12
+  resolution: "@types/node@npm:26.6.12"
   dependencies:
     undici-types: "npm:~8.9.0"
-  checksum: 10c1/b5eda29b7da0a9ad3a0b65328c0b24916c0373872926cb08dde64ead362f9059d5bd98a82fffd7886e015f7ea71bac009d72512b23847859d363eba7b3183168
+  checksum: 10c1/18f3faa5ee2dc4da7052830808e6d87189004252594743ac31e20ef3080fbef309e3e2ed5150433c22eec9bc8670a1d7e8341640b2b411599ded7ac160c0d9f4
   languageName: node
   linkType: hard
 
@@ -7848,7 +7848,7 @@ __metadata:
   dependencies:
     "@cloudflare/vite-plugin": "npm:1.72.1"
     "@dotenvx/dotenvx": "npm:2.38.2"
-    "@types/node": "npm:26.6.11"
+    "@types/node": "npm:26.6.12"
     "@types/prop-types": "npm:15.7.15"
     "@types/react": "npm:19.3.3"
     "@types/react-dom": "npm:19.3.0"
