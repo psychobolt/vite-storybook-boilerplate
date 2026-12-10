@@ -14282,9 +14282,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"miniflare@npm:5.20261208.0":
-  version: 5.20261208.0
-  resolution: "miniflare@npm:5.20261208.0"
+"miniflare@npm:5.20261208.1":
+  version: 5.20261208.1
+  resolution: "miniflare@npm:5.20261208.1"
   dependencies:
     "@cloudflare/workers-types": "npm:5.20261208.1"
     "@cspotcode/source-map-support": "npm:0.8.1"
@@ -14300,7 +14300,7 @@ __metadata:
   peerDependenciesMeta:
     kerberos:
       optional: true
-  checksum: 10c1/19cc27c8a820e305e6680154c576bd59096d7fb584f3a05ff00b556a27108739aa535252907a170719e301d78930314c34c01aadb62b58189bc1cd5f1906d688
+  checksum: 10c1/ec4c2179271d102cea1aed5afaf112a633b5f230522feb3c91c6a4320630bb978342f32466829fe3012e3ba76ec3530a17c10e2ddc7416140cae03dbdb01e8c8
   languageName: node
   linkType: hard
 
@@ -14668,7 +14668,7 @@ __metadata:
     typescript: "npm:6.0.3"
     vinext: "npm:1.4.8"
     vite: "npm:8.4.2"
-    wrangler: "npm:4.173.0"
+    wrangler: "npm:4.173.1"
   languageName: unknown
   linkType: soft
 
@@ -18605,7 +18605,7 @@ __metadata:
     typescript: "npm:6.0.3"
     typescript-eslint: "npm:8.75.0"
     vite: "npm:8.4.2"
-    wrangler: "npm:4.173.0"
+    wrangler: "npm:4.173.1"
   languageName: unknown
   linkType: soft
 
@@ -20418,9 +20418,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"wrangler@npm:4.173.0":
-  version: 4.173.0
-  resolution: "wrangler@npm:4.173.0"
+"wrangler@npm:4.173.1":
+  version: 4.173.1
+  resolution: "wrangler@npm:4.173.1"
   dependencies:
     "@cloudflare/kv-asset-handler": "npm:0.5.1"
     "@cloudflare/unenv-preset": "npm:2.16.2"
@@ -20432,7 +20432,7 @@ __metadata:
     devtools-protocol: "npm:0.0.1182435"
     esbuild: "npm:0.28.2"
     fsevents: "npm:2.3.3"
-    miniflare: "npm:5.20261208.0"
+    miniflare: "npm:5.20261208.1"
     path-to-regexp: "npm:6.3.0"
     undici: "npm:8.13.1"
     unenv: "npm:2.0.0-rc.24"
@@ -20444,7 +20444,7 @@ __metadata:
     cf-wrangler: bin/cf-wrangler.js
     wrangler: bin/wrangler.js
     wrangler2: bin/wrangler.js
-  checksum: 10c1/8df870f82d9f2693216787acca251c8d78421d08677a92fff069d980c9263b13af9d4c09d46a8e64d2dda7bb1b846fb822ab69e6f18b7cc660a276a37d51467f
+  checksum: 10c1/a6e9dd99aa4ad16dc9a8d1e344f46e7d8e3c7eae5a17a30740be25b5f3ccb4b96b645e481bb3d20c09ddf34a5452bbc6dcb8ad85cf36207c3d7b214a86fb442a
   languageName: node
   linkType: hard
 
