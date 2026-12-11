@@ -5692,6 +5692,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@sveltejs/load-config@npm:^0.2.4":
+  version: 0.2.4
+  resolution: "@sveltejs/load-config@npm:0.2.4"
+  checksum: 10c1/d148421e8ebc3166479106e9796a1d82815480de9ec402f643000d9cc613274a59286634fbdddb7d9844d2cf3e841fc2b0c7a81d585a9c0e4d77278dad8494c5
+  languageName: node
+  linkType: hard
+
 "@sveltejs/mcp@npm:0.1.31":
   version: 0.1.31
   resolution: "@sveltejs/mcp@npm:0.1.31"
@@ -18629,7 +18636,7 @@ __metadata:
     stylelint-config-prettier-scss: "npm:1.0.0"
     stylelint-config-standard-scss: "npm:18.0.0"
     svelte: "npm:5.60.2"
-    svelte-check: "npm:4.7.9"
+    svelte-check: "npm:4.8.0"
     svelte-eslint-parser: "npm:1.13.0"
     svelte-language-server: "npm:0.18.8"
     turbo: "npm:2.11.14"
@@ -18640,22 +18647,22 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"svelte-check@npm:4.7.9":
-  version: 4.7.9
-  resolution: "svelte-check@npm:4.7.9"
+"svelte-check@npm:4.8.0":
+  version: 4.8.0
+  resolution: "svelte-check@npm:4.8.0"
   dependencies:
     "@jridgewell/trace-mapping": "npm:^0.3.25"
-    "@sveltejs/load-config": "npm:^0.2.3"
+    "@sveltejs/load-config": "npm:^0.2.4"
     chokidar: "npm:^4.0.1"
     fdir: "npm:^6.2.0"
     picocolors: "npm:^1.0.0"
     sade: "npm:^1.7.4"
   peerDependencies:
     svelte: ^4.0.0 || ^5.0.0
-    typescript: ^5.0.0 || ^6.0.0
+    typescript: ^5.0.0 || ^6.0.0 || ^7.1.0
   bin:
     svelte-check: bin/svelte-check
-  checksum: 10c1/9b05f2b0587f1821ac9caa3188827161235e0643bd55aa507a2bbf5c105a0e1f8b91d02a7d73a4b4fc5ff490532de3a00ab6b8024f9bdf47e2c3469c5a80c9a3
+  checksum: 10c1/0232f25110bdff083e8d5b5b4504e41d13628c4410a30e443f6852bd6eb2c6b3705e1a3a2c414c145f7116b18efa7a4fb2c628d6b88d9822a2722cfc253592d2
   languageName: node
   linkType: hard
 
