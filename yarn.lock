@@ -42,16 +42,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@ampproject/remapping@npm:^2.2.1":
-  version: 2.3.0
-  resolution: "@ampproject/remapping@npm:2.3.0"
-  dependencies:
-    "@jridgewell/gen-mapping": "npm:^0.3.5"
-    "@jridgewell/trace-mapping": "npm:^0.3.24"
-  checksum: 10c1/2783a9ff3c7c867a8e1f26dd7f5e79ffa6ad194f8bd17f7f6c1cb28a3ad7b8ceeb87a27772510777b1e1ddfe95dcbeaa49d0905b3feccfdba5ba3795f3665f74
-  languageName: node
-  linkType: hard
-
 "@arcanis/slice-ansi@npm:^1.1.1":
   version: 1.1.1
   resolution: "@arcanis/slice-ansi@npm:1.1.1"
@@ -2744,7 +2734,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@jridgewell/trace-mapping@npm:0.3.31, @jridgewell/trace-mapping@npm:^0.3.18, @jridgewell/trace-mapping@npm:^0.3.24, @jridgewell/trace-mapping@npm:^0.3.25, @jridgewell/trace-mapping@npm:^0.3.28, @jridgewell/trace-mapping@npm:^0.3.31":
+"@jridgewell/trace-mapping@npm:0.3.31, @jridgewell/trace-mapping@npm:^0.3.24, @jridgewell/trace-mapping@npm:^0.3.25, @jridgewell/trace-mapping@npm:^0.3.28, @jridgewell/trace-mapping@npm:^0.3.31":
   version: 0.3.31
   resolution: "@jridgewell/trace-mapping@npm:0.3.31"
   dependencies:
@@ -5685,13 +5675,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sveltejs/load-config@npm:^0.2.3":
-  version: 0.2.3
-  resolution: "@sveltejs/load-config@npm:0.2.3"
-  checksum: 10c1/bb8a9fcc19dae4cc5b09921508283eecb8ff5d7af5b7878ad8bab5b9aa352e434bbd428fc9a1b6c34da46a10d25ecc0a284ea608f4f1d84bac502a71e9e3db11
-  languageName: node
-  linkType: hard
-
 "@sveltejs/load-config@npm:^0.2.4":
   version: 0.2.4
   resolution: "@sveltejs/load-config@npm:0.2.4"
@@ -6254,7 +6237,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/estree@npm:*, @types/estree@npm:^1.0.0, @types/estree@npm:^1.0.1, @types/estree@npm:^1.0.6, @types/estree@npm:^1.0.8, @types/estree@npm:^1.0.9":
+"@types/estree@npm:*, @types/estree@npm:^1.0.0, @types/estree@npm:^1.0.6, @types/estree@npm:^1.0.8, @types/estree@npm:^1.0.9":
   version: 1.0.11
   resolution: "@types/estree@npm:1.0.11"
   checksum: 10c1/0d4fafc747a31891079f567c929906993314cec9ff360bd1943f01a791197430e14ebe21c2d737f971a4c342bf3d78386a3c0fe553ca6a98941aff66cb014305
@@ -7312,7 +7295,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"acorn@npm:^8.0.0, acorn@npm:^8.10.0, acorn@npm:^8.12.1, acorn@npm:^8.15.0, acorn@npm:^8.16.0, acorn@npm:^8.18.0, acorn@npm:^8.19.0, acorn@npm:^8.5.0, acorn@npm:^8.6.0, acorn@npm:^8.9.0":
+"acorn@npm:^8.0.0, acorn@npm:^8.12.1, acorn@npm:^8.15.0, acorn@npm:^8.16.0, acorn@npm:^8.18.0, acorn@npm:^8.19.0, acorn@npm:^8.5.0, acorn@npm:^8.6.0":
   version: 8.19.0
   resolution: "acorn@npm:8.19.0"
   bin:
@@ -7495,7 +7478,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"aria-query@npm:^5.0.0, aria-query@npm:^5.3.0, aria-query@npm:^5.3.2":
+"aria-query@npm:^5.0.0, aria-query@npm:^5.3.2":
   version: 5.3.2
   resolution: "aria-query@npm:5.3.2"
   checksum: 10c1/13d3ba53931b2ded92ca36419bd96aff6a4a039950d5ba707af18f925aaedf3902a84e6da5ab2271be19d20c670800d0f64e374626d9b548c01e36eb8110062a
@@ -7746,7 +7729,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"axobject-query@npm:^4.0.0, axobject-query@npm:^4.1.0":
+"axobject-query@npm:^4.1.0":
   version: 4.1.0
   resolution: "axobject-query@npm:4.1.0"
   checksum: 10c1/9de03022d68038214189b3ed569033dfce69411bf6d1061935f3a504dced6a4a37f6fc74e83875946e14a4e65ec296bbf6e897e6285ad95722395c0c0e4370da
@@ -8447,19 +8430,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"code-red@npm:^1.0.3":
-  version: 1.0.4
-  resolution: "code-red@npm:1.0.4"
-  dependencies:
-    "@jridgewell/sourcemap-codec": "npm:^1.4.15"
-    "@types/estree": "npm:^1.0.1"
-    acorn: "npm:^8.10.0"
-    estree-walker: "npm:^3.0.3"
-    periscopic: "npm:^3.1.0"
-  checksum: 10c1/dbfe0b5c7220b30f1d081f46d717926babc9a50288430075ebf66069d7ff9617c0dcb4c9d3c6a9b448d61644a8db84ebaae652b141b2a583f86ebc997c3e28c7
-  languageName: node
-  linkType: hard
-
 "collapse-white-space@npm:^2.1.0":
   version: 2.1.0
   resolution: "collapse-white-space@npm:2.1.0"
@@ -8849,16 +8819,6 @@ __metadata:
     css-color-keywords: "npm:^1.0.0"
     postcss-value-parser: "npm:^4.0.2"
   checksum: 10c1/c191e2247d51bdde6f917d37109dcd9a0b1e8c746726e78de195a27aac2998ceb333b8147b7761aa1585fdb5255d1c8fcdde6bf285b9a78716c2d97e4baa3ee9
-  languageName: node
-  linkType: hard
-
-"css-tree@npm:^2.3.1":
-  version: 2.3.1
-  resolution: "css-tree@npm:2.3.1"
-  dependencies:
-    mdn-data: "npm:2.0.30"
-    source-map-js: "npm:^1.0.1"
-  checksum: 10c1/9c085d5103bc8af9a1113b7f5df59b660131e86f86383686a0ec20b23bd9adf38c6e1131cde7d1950f0fe23862791764bc305cf73e0fc779d77312155d7f9fd6
   languageName: node
   linkType: hard
 
@@ -10490,7 +10450,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"estree-walker@npm:^3.0.0, estree-walker@npm:^3.0.3":
+"estree-walker@npm:^3.0.3":
   version: 3.0.3
   resolution: "estree-walker@npm:3.0.3"
   dependencies:
@@ -12475,7 +12435,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"is-reference@npm:^3.0.0, is-reference@npm:^3.0.1, is-reference@npm:^3.0.3":
+"is-reference@npm:^3.0.3":
   version: 3.0.3
   resolution: "is-reference@npm:3.0.3"
   dependencies:
@@ -13440,7 +13400,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"magic-string@npm:^0.30.11, magic-string@npm:^0.30.21, magic-string@npm:^0.30.4":
+"magic-string@npm:^0.30.11, magic-string@npm:^0.30.21":
   version: 0.30.21
   resolution: "magic-string@npm:0.30.21"
   dependencies:
@@ -13722,13 +13682,6 @@ __metadata:
   dependencies:
     "@types/mdast": "npm:^4.0.0"
   checksum: 10c1/40a9b27939b8a1dbdb50b0928d0b5a9ac25065db0dc4fa242274b0c4eb1efd9468402bbffdbf764976e9a38221c2c58c9905fd79eb9be3d15e4404269b2b84aa
-  languageName: node
-  linkType: hard
-
-"mdn-data@npm:2.0.30":
-  version: 2.0.30
-  resolution: "mdn-data@npm:2.0.30"
-  checksum: 10c1/db51e2f8d07ed9817174add25184ec3c5f43f723bb084554932680efad35353dd2b2e505e4f0771914a913a507e03aa9704b7163c8111927888ce84ec21b0372
   languageName: node
   linkType: hard
 
@@ -15817,17 +15770,6 @@ __metadata:
   version: 2.0.1
   resolution: "peowly@npm:2.0.1"
   checksum: 10c1/ed1a28623aee64e95cfedbcb7c9104ed24c5466c2dff4076e895711148facddefccc270d45750777cddd802e0b4e126225011e9a178566462e57441bb49c8b0a
-  languageName: node
-  linkType: hard
-
-"periscopic@npm:^3.1.0":
-  version: 3.1.0
-  resolution: "periscopic@npm:3.1.0"
-  dependencies:
-    "@types/estree": "npm:^1.0.0"
-    estree-walker: "npm:^3.0.0"
-    is-reference: "npm:^3.0.0"
-  checksum: 10c1/aa1a48023ff2e16431e273db29ab3977b61300f7aa32afdf2a889dfbde1b9db23708be79a77b91866e758a4d88e43f8451545607a9880ff3271a2dea0ec066c0
   languageName: node
   linkType: hard
 
@@ -17924,7 +17866,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"source-map-js@npm:>=0.6.2 <2.0.0, source-map-js@npm:^1.0.1, source-map-js@npm:^1.2.1, source-map-js@npm:^1.2.2, source-map-js@npm:^1.3.0":
+"source-map-js@npm:>=0.6.2 <2.0.0, source-map-js@npm:^1.2.1, source-map-js@npm:^1.2.2, source-map-js@npm:^1.3.0":
   version: 1.3.0
   resolution: "source-map-js@npm:1.3.0"
   checksum: 10c1/4077b02bb332700adede2f37db2b1972d69f18b3552d2a627efeab0f08dbdd70ce1a9d8f4da141730bd72481d45d4819443872718a21cd570e9c02bd7134a01b
@@ -18638,7 +18580,7 @@ __metadata:
     svelte: "npm:5.60.2"
     svelte-check: "npm:4.8.0"
     svelte-eslint-parser: "npm:1.13.0"
-    svelte-language-server: "npm:0.18.8"
+    svelte-language-server: "npm:0.19.0"
     turbo: "npm:2.11.14"
     typescript: "npm:6.0.3"
     typescript-eslint: "npm:8.75.0"
@@ -18686,12 +18628,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"svelte-language-server@npm:0.18.8":
-  version: 0.18.8
-  resolution: "svelte-language-server@npm:0.18.8"
+"svelte-language-server@npm:0.19.0":
+  version: 0.19.0
+  resolution: "svelte-language-server@npm:0.19.0"
   dependencies:
     "@jridgewell/trace-mapping": "npm:^0.3.25"
-    "@sveltejs/load-config": "npm:^0.2.3"
+    "@sveltejs/load-config": "npm:^0.2.4"
     "@vscode/emmet-helper": "npm:2.8.4"
     chokidar: "npm:^4.0.1"
     defu: "npm:^6.1.7"
@@ -18701,8 +18643,7 @@ __metadata:
     prettier: "npm:~3.3.3"
     prettier-plugin-svelte: "npm:^3.5.0"
     prettier-plugin-svelte4: "npm:prettier-plugin-svelte@^4.0.0"
-    svelte: "npm:^4.2.19"
-    svelte2tsx: "npm:~0.7.64"
+    svelte2tsx: "npm:~0.7.65"
     typescript-auto-import-cache: "npm:^0.3.6"
     vscode-css-languageservice: "npm:~6.3.10"
     vscode-html-languageservice: "npm:~5.4.0"
@@ -18711,23 +18652,24 @@ __metadata:
     vscode-languageserver-types: "npm:3.17.5"
     vscode-uri: "npm:~3.1.0"
   peerDependencies:
+    svelte: ^4.2.0 || ^5.0.0
     typescript: ^5.9.2 || ^6.0.2
   bin:
     svelteserver: bin/server.js
-  checksum: 10c1/18af6f2a8887abd037bed3dcd2e5b60a305f702e9f7acc60b2175c85e986355e66b42181ca39b8c8de43a432f5d6b8099dcce64a1a3e6687da150c2f882db75f
+  checksum: 10c1/c62cba7f1b4911f521d8271bee0d0686ade8d24c79d8e2aaef4f20aa809b46c3bb8c221a3e0515a1cb6efb75d83054a26262c544b46e13d0bad47384579e950d
   languageName: node
   linkType: hard
 
-"svelte2tsx@npm:~0.7.64":
-  version: 0.7.64
-  resolution: "svelte2tsx@npm:0.7.64"
+"svelte2tsx@npm:~0.7.65":
+  version: 0.7.65
+  resolution: "svelte2tsx@npm:0.7.65"
   dependencies:
     dedent-js: "npm:^1.0.1"
     scule: "npm:^1.3.0"
   peerDependencies:
     svelte: ^3.55 || ^4.0.0 || ^5.0.0
-    typescript: ^4.9.4 || ^5.0.0 || ^6.0.0 || ^7.1.0-0
-  checksum: 10c1/1039fe85f03c94bc2c9fd524ea9722a9fa2879d44ae192d08427c1a4a8d9abca0fdd03442b72affa5edeadfd616f213f426e692847a21d8f16b3d0259f4683d2
+    typescript: ^4.9.4 || ^5.0.0 || ^6.0.0 || ^7.1.0-0 || ^7.1.1-0
+  checksum: 10c1/074687f41ca397ea48de46c79abca8a879736c6d6ad251f767c6bba5d0e6ab2d80698e2c60b720c6f82147057814adecfc5a315620fb2f88ea2be921dfaf065f
   languageName: node
   linkType: hard
 
@@ -18751,28 +18693,6 @@ __metadata:
     magic-string: "npm:^0.30.11"
     zimmerframe: "npm:^1.1.2"
   checksum: 10c1/e229c810e8ef1c649fcfb45ae0ef48d9d0a6aeb38d5c2da8f7f86be3f025f62565dd109004f64c62b10fe822e01879728dd4755985ff0114aeec54aec2f78b47
-  languageName: node
-  linkType: hard
-
-"svelte@npm:^4.2.19":
-  version: 4.2.20
-  resolution: "svelte@npm:4.2.20"
-  dependencies:
-    "@ampproject/remapping": "npm:^2.2.1"
-    "@jridgewell/sourcemap-codec": "npm:^1.4.15"
-    "@jridgewell/trace-mapping": "npm:^0.3.18"
-    "@types/estree": "npm:^1.0.1"
-    acorn: "npm:^8.9.0"
-    aria-query: "npm:^5.3.0"
-    axobject-query: "npm:^4.0.0"
-    code-red: "npm:^1.0.3"
-    css-tree: "npm:^2.3.1"
-    estree-walker: "npm:^3.0.3"
-    is-reference: "npm:^3.0.1"
-    locate-character: "npm:^3.0.0"
-    magic-string: "npm:^0.30.4"
-    periscopic: "npm:^3.1.0"
-  checksum: 10c1/bc1f4f71a344a446c58ef2b71f35de8ad02953ab8a88fab3f6175095f7e8301e8723ceff7007a51fe6cea03cb52c94cf382f050b4fe1e79c4dc54d89bb011e37
   languageName: node
   linkType: hard
 
@@ -19906,7 +19826,7 @@ __metadata:
     renovate: "npm:45.30.2"
     semver: "npm:7.8.6"
     skills: "npm:1.10.1"
-    svelte-language-server: "npm:0.18.8"
+    svelte-language-server: "npm:0.19.0"
     turbo: "npm:2.11.14"
     typescript: "npm:6.0.3"
   dependenciesMeta:
