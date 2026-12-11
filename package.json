@@ -45,7 +45,7 @@
     "eslint": "10.16.0",
     "husky": "9.1.7",
     "playwright": "1.66.0",
-    "renovate": "45.28.5",
+    "renovate": "45.30.0",
     "semver": "7.8.6",
     "skills": "1.10.1",
     "svelte-language-server": "0.18.8",
