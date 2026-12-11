@@ -11284,12 +11284,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"git-url-parse@npm:16.1.0":
-  version: 16.1.0
-  resolution: "git-url-parse@npm:16.1.0"
+"git-url-parse@npm:16.1.1":
+  version: 16.1.1
+  resolution: "git-url-parse@npm:16.1.1"
   dependencies:
     git-up: "npm:^8.1.0"
-  checksum: 10c1/2b7cb2fa4d4627de0448116bded94efe0c2b39f81807f8af1cebcfad88825506978ea7b72cdd393fccc2a3ce79c1ce02c68d20cd5d438a1fefcfd166a0b0f263
+  checksum: 10c1/3fb083ce1bc0b08ff6b28c95fe36cc4fdc4fb0f2f2abd5267b352c344f827a9c85e8d7ff8d49a695403cf947e67fce9aafb2a8b94d9a24682f5b5900662ca766
   languageName: node
   linkType: hard
 
@@ -16713,9 +16713,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.28.5":
-  version: 45.28.5
-  resolution: "renovate@npm:45.28.5"
+"renovate@npm:45.30.0":
+  version: 45.30.0
+  resolution: "renovate@npm:45.30.0"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16785,7 +16785,7 @@ __metadata:
     find-packages: "npm:10.0.4"
     find-up: "npm:8.0.0"
     fs-extra: "npm:11.4.1"
-    git-url-parse: "npm:16.1.0"
+    git-url-parse: "npm:16.1.1"
     github-url-from-git: "npm:1.5.0"
     glob: "npm:14.0.7"
     global-agent: "npm:3.0.0"
@@ -16849,7 +16849,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/1b2e53e2950aafc0910c96f0d226044f96a457a2d334acfa491e5a26533197b354b03446d6b2ffa24c249aba60f914a3c2ee917bdcda6c18e55e81ad5062e1a4
+  checksum: 10c1/68b8faa91c2a4aa2eafff793ae97c344916a0ea599fb57ffe09cd8a4af82ba88f6a24dfdcb4f1c65f2add68edaf8ec8b2d55ca99753ff062bcc851ded128787a
   languageName: node
   linkType: hard
 
@@ -19886,7 +19886,7 @@ __metadata:
     eslint: "npm:10.16.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.0"
-    renovate: "npm:45.28.5"
+    renovate: "npm:45.30.0"
     semver: "npm:7.8.6"
     skills: "npm:1.10.1"
     svelte-language-server: "npm:0.18.8"
