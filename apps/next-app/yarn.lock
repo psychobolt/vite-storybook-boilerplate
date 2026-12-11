@@ -252,9 +252,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/vite-plugin@npm:1.72.1":
-  version: 1.72.1
-  resolution: "@cloudflare/vite-plugin@npm:1.72.1"
+"@cloudflare/vite-plugin@npm:1.72.2":
+  version: 1.72.2
+  resolution: "@cloudflare/vite-plugin@npm:1.72.2"
   dependencies:
     "@cloudflare/unenv-preset": "npm:2.16.2"
     miniflare: "npm:5.20261201.0-beta"
@@ -264,7 +264,7 @@ __metadata:
   peerDependencies:
     vite: ^6.1.0 || ^7.0.0 || ^8.0.0
     wrangler: ^4.171.0
-  checksum: 10c1/8a1f3d13a923e946227617c193331ab8d1372e71a11787b190ac49d1e543695f908670ec7e982d65b778f192e6912ed2e96766400301e7fac347901dd30d0f22
+  checksum: 10c1/dc3e03d24d0be196f26c2d2bce7e71bdabae6c219e4b7043b14ff7fde9c9bf502159e99a5d69b80fd7e8277ed3cd580db5faaaae07fefadb89bf7acb6371be41
   languageName: node
   linkType: hard
 
@@ -7846,7 +7846,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "next-app@workspace:."
   dependencies:
-    "@cloudflare/vite-plugin": "npm:1.72.1"
+    "@cloudflare/vite-plugin": "npm:1.72.2"
     "@dotenvx/dotenvx": "npm:2.38.2"
     "@types/node": "npm:26.6.12"
     "@types/prop-types": "npm:15.7.15"
