@@ -930,7 +930,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/vite-plugin@npm:1.72.2":
+"@cloudflare/vite-plugin@npm:1.72.2, @cloudflare/vite-plugin@npm:^1.50.0":
   version: 1.72.2
   resolution: "@cloudflare/vite-plugin@npm:1.72.2"
   dependencies:
@@ -1020,13 +1020,6 @@ __metadata:
   version: 5.20261208.1
   resolution: "@cloudflare/workers-types@npm:5.20261208.1"
   checksum: 10c1/32903175fd84d0e6b7b060d7a353cff8c6120220a4b86a611a81268b7c7c7cd4939b91e4bf4e97c6ed9863c354f335dd1d70eca7194cd77c0af1d28d8f30698e
-  languageName: node
-  linkType: hard
-
-"@cloudflare/workers-types@npm:^5.20260925.1":
-  version: 5.20261129.1
-  resolution: "@cloudflare/workers-types@npm:5.20261129.1"
-  checksum: 10c1/3dd52143ea9f052b87eba55620a7dc45b204f981039d3e9a0909b44b2b360189d2e2da7acc567dc1fb25d31307f129a95aa1a4e75f4f65550ba40914073f64a8
   languageName: node
   linkType: hard
 
@@ -5645,16 +5638,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sveltejs/adapter-cloudflare@npm:8.0.2":
-  version: 8.0.2
-  resolution: "@sveltejs/adapter-cloudflare@npm:8.0.2"
+"@sveltejs/adapter-cloudflare@npm:8.0.4":
+  version: 8.0.4
+  resolution: "@sveltejs/adapter-cloudflare@npm:8.0.4"
   dependencies:
-    "@cloudflare/workers-types": "npm:^5.20260925.1"
+    "@cloudflare/vite-plugin": "npm:^1.50.0"
     "@rolldown/pluginutils": "npm:^1.0.1"
+    magic-string: "npm:^1.4.1"
   peerDependencies:
     "@sveltejs/kit": ^3.0.0-next.0
     wrangler: ^4.118.0
-  checksum: 10c1/4c6eb55dab040c9598a00e5892bd445c83b4ce37cadd7797ebe9d9de2c68efabc9d77e6c616d75e6ec1d52d26ea5d86d075e655f2e06aa6fae2b592d434ccaa3
+  checksum: 10c1/854dbb0d8c364dbee24cb979a475ca15b24820e4b8314b21598d3f0e33cd8d71830cb6d32cbb6cb8d7e537901c4db41d86d34e93a36c4baa2ae1bb79d92f6905
   languageName: node
   linkType: hard
 
@@ -13420,7 +13414,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"magic-string@npm:^1.1.0, magic-string@npm:^1.2.3, magic-string@npm:^1.4.5":
+"magic-string@npm:^1.1.0, magic-string@npm:^1.2.3, magic-string@npm:^1.4.1, magic-string@npm:^1.4.5":
   version: 1.4.5
   resolution: "magic-string@npm:1.4.5"
   dependencies:
@@ -18515,7 +18509,7 @@ __metadata:
     "@eslint/js": "npm:10.0.1"
     "@fontsource/fira-mono": "npm:5.3.1"
     "@neoconfetti/svelte": "npm:2.2.2"
-    "@sveltejs/adapter-cloudflare": "npm:8.0.2"
+    "@sveltejs/adapter-cloudflare": "npm:8.0.4"
     "@sveltejs/adapter-vercel": "npm:7.0.5"
     "@sveltejs/kit": "npm:3.5.2"
     "@sveltejs/mcp": "npm:0.1.31"
