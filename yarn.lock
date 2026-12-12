@@ -910,10 +910,38 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@cloudflare/build-output-utils@npm:1.0.2, @cloudflare/build-output-utils@npm:^1.0.0-rc.8":
+  version: 1.0.2
+  resolution: "@cloudflare/build-output-utils@npm:1.0.2"
+  dependencies:
+    "@cloudflare/config": "npm:1.1.1"
+  checksum: 10c1/0cd7ebdfc30e95daea59088fe3299931f6ed3af794be26e10166a16653d9e66cbcdb3333adcec9be5c127c7e3eba22553ab36206e09b12fae6f87bf7eb2fcde3
+  languageName: node
+  linkType: hard
+
+"@cloudflare/config@npm:1.1.1, @cloudflare/config@npm:^1.0.0-rc.7":
+  version: 1.1.1
+  resolution: "@cloudflare/config@npm:1.1.1"
+  dependencies:
+    zod: "npm:4.6.6"
+  checksum: 10c1/ca9139b12d60d1fc7c05cf2d1ee1e754693ddce38fbe9ffe5eeb90c9ac66fb226cb2f0010d646e90f4b00dcdfcc26d9c548a89330ddfc257b967dd37e7a4a6e8
+  languageName: node
+  linkType: hard
+
 "@cloudflare/kv-asset-handler@npm:0.5.1":
   version: 0.5.1
   resolution: "@cloudflare/kv-asset-handler@npm:0.5.1"
   checksum: 10c1/08fa4001c33528e350e7661c82385c9bd3b80169b6ee82dbbf974579131b7b584d088ac2148db96bc0bfa7ad5c6e6144d903ab1cf3cb74a140fc5b1b0c4b560e
+  languageName: node
+  linkType: hard
+
+"@cloudflare/runtime-types@npm:1.0.3":
+  version: 1.0.3
+  resolution: "@cloudflare/runtime-types@npm:1.0.3"
+  dependencies:
+    miniflare: "npm:5.20261208.1"
+    workerd: "npm:1.20261208.1"
+  checksum: 10c1/141c213e36c83a773ffbeca161e7ec1381095215e686f855d9e496f667bc0713bc6cfc896547b67f9746b16e5a0ab020b9bdccea9dd256e383699db3c86eb4b0
   languageName: node
   linkType: hard
 
@@ -943,6 +971,23 @@ __metadata:
     vite: ^6.1.0 || ^7.0.0 || ^8.0.0
     wrangler: ^4.171.0
   checksum: 10c1/dc3e03d24d0be196f26c2d2bce7e71bdabae6c219e4b7043b14ff7fde9c9bf502159e99a5d69b80fd7e8277ed3cd580db5faaaae07fefadb89bf7acb6371be41
+  languageName: node
+  linkType: hard
+
+"@cloudflare/vite-plugin@npm:^2.0.0-rc.9":
+  version: 2.0.3
+  resolution: "@cloudflare/vite-plugin@npm:2.0.3"
+  dependencies:
+    "@cloudflare/build-output-utils": "npm:1.0.2"
+    "@cloudflare/config": "npm:1.1.1"
+    "@cloudflare/runtime-types": "npm:1.0.3"
+    "@cloudflare/unenv-preset": "npm:2.16.2"
+    miniflare: "npm:5.20261208.1"
+    unenv: "npm:2.0.0-rc.24"
+    ws: "npm:8.23.1"
+  peerDependencies:
+    vite: ^7.0.0 || ^8.0.0
+  checksum: 10c1/30e5d0eeab42b0e15470081727f0fd9820301831b1ca1fb5d1fab1a0c5c60abd49ec9ec8af89a9ec0591d2dc25201767866b9187d4448820175b64e4f78179f7
   languageName: node
   linkType: hard
 
@@ -1020,13 +1065,6 @@ __metadata:
   version: 5.20261208.1
   resolution: "@cloudflare/workers-types@npm:5.20261208.1"
   checksum: 10c1/32903175fd84d0e6b7b060d7a353cff8c6120220a4b86a611a81268b7c7c7cd4939b91e4bf4e97c6ed9863c354f335dd1d70eca7194cd77c0af1d28d8f30698e
-  languageName: node
-  linkType: hard
-
-"@cloudflare/workers-types@npm:^5.20260925.1":
-  version: 5.20261129.1
-  resolution: "@cloudflare/workers-types@npm:5.20261129.1"
-  checksum: 10c1/3dd52143ea9f052b87eba55620a7dc45b204f981039d3e9a0909b44b2b360189d2e2da7acc567dc1fb25d31307f129a95aa1a4e75f4f65550ba40914073f64a8
   languageName: node
   linkType: hard
 
@@ -5645,16 +5683,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sveltejs/adapter-cloudflare@npm:8.0.2":
-  version: 8.0.2
-  resolution: "@sveltejs/adapter-cloudflare@npm:8.0.2"
+"@sveltejs/adapter-cloudflare@npm:10.0.0":
+  version: 10.0.0
+  resolution: "@sveltejs/adapter-cloudflare@npm:10.0.0"
   dependencies:
-    "@cloudflare/workers-types": "npm:^5.20260925.1"
+    "@cloudflare/build-output-utils": "npm:^1.0.0-rc.8"
+    "@cloudflare/config": "npm:^1.0.0-rc.7"
+    "@cloudflare/vite-plugin": "npm:^2.0.0-rc.9"
     "@rolldown/pluginutils": "npm:^1.0.1"
+    magic-string: "npm:^1.4.1"
+    wrangler: "npm:^4.169.0"
   peerDependencies:
-    "@sveltejs/kit": ^3.0.0-next.0
-    wrangler: ^4.118.0
-  checksum: 10c1/4c6eb55dab040c9598a00e5892bd445c83b4ce37cadd7797ebe9d9de2c68efabc9d77e6c616d75e6ec1d52d26ea5d86d075e655f2e06aa6fae2b592d434ccaa3
+    "@sveltejs/kit": ^3.4.0
+  checksum: 10c1/b409d369d5393362770ad2325c35a4bd4fdca1b2420ea08cde7fd04ea587d53628b217adc6222ee3dcc8a953725c51bd0f5325a2d4b65b1975fd35bd9af58add
   languageName: node
   linkType: hard
 
@@ -13420,7 +13461,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"magic-string@npm:^1.1.0, magic-string@npm:^1.2.3, magic-string@npm:^1.4.5":
+"magic-string@npm:^1.1.0, magic-string@npm:^1.2.3, magic-string@npm:^1.4.1, magic-string@npm:^1.4.5":
   version: 1.4.5
   resolution: "magic-string@npm:1.4.5"
   dependencies:
@@ -18515,7 +18556,7 @@ __metadata:
     "@eslint/js": "npm:10.0.1"
     "@fontsource/fira-mono": "npm:5.3.1"
     "@neoconfetti/svelte": "npm:2.2.2"
-    "@sveltejs/adapter-cloudflare": "npm:8.0.2"
+    "@sveltejs/adapter-cloudflare": "npm:10.0.0"
     "@sveltejs/adapter-vercel": "npm:7.0.5"
     "@sveltejs/kit": "npm:3.5.2"
     "@sveltejs/mcp": "npm:0.1.31"
@@ -20328,7 +20369,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"wrangler@npm:4.173.1":
+"wrangler@npm:4.173.1, wrangler@npm:^4.169.0":
   version: 4.173.1
   resolution: "wrangler@npm:4.173.1"
   dependencies:
