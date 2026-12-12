@@ -15456,10 +15456,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"p-map@npm:7.1.1, p-map@npm:^7.0.2":
-  version: 7.1.1
-  resolution: "p-map@npm:7.1.1"
-  checksum: 10c1/dfbcc6514af5a68408d7e8213b9f90f9251fdb3df506dfe7ed651205b1369ad9311dd56ebe8cb263ad4f36c0c4a8ffbd704cc389e615173f326f2875e0cb502a
+"p-map@npm:7.1.2":
+  version: 7.1.2
+  resolution: "p-map@npm:7.1.2"
+  checksum: 10c1/49dabc7b015be5beb17383d34557da472e98247af44035b40eb4fd5b2254a5fe644fe8094560af6876b0d39c6705c25f80eaf87c3dfc063095a55cce7b6a7758
   languageName: node
   linkType: hard
 
@@ -15474,6 +15474,13 @@ __metadata:
   version: 6.0.0
   resolution: "p-map@npm:6.0.0"
   checksum: 10c1/f8a31d534a4dddc04152c5621eef69e4c4a16d703faa84dc9e07c184a57d131d23e3a2e794b40788c988bdf3cea5cd8d4ae5707dcd199fb22986bea576957f1a
+  languageName: node
+  linkType: hard
+
+"p-map@npm:^7.0.2":
+  version: 7.1.1
+  resolution: "p-map@npm:7.1.1"
+  checksum: 10c1/dfbcc6514af5a68408d7e8213b9f90f9251fdb3df506dfe7ed651205b1369ad9311dd56ebe8cb263ad4f36c0c4a8ffbd704cc389e615173f326f2875e0cb502a
   languageName: node
   linkType: hard
 
@@ -16625,9 +16632,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.30.5":
-  version: 45.30.5
-  resolution: "renovate@npm:45.30.5"
+"renovate@npm:45.30.6":
+  version: 45.30.6
+  resolution: "renovate@npm:45.30.6"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16723,7 +16730,7 @@ __metadata:
     node-html-parser: "npm:9.0.12"
     openpgp: "npm:6.3.3"
     p-all: "npm:5.0.1"
-    p-map: "npm:7.1.1"
+    p-map: "npm:7.1.2"
     p-queue: "npm:10.0.0"
     p-throttle: "npm:8.1.1"
     parse-link-header: "npm:2.0.0"
@@ -16761,7 +16768,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/c201dd80ea140909beef9a61dc7f871e77ac323418955476110d8e82144a0901e0db1a795028986051ea25021cbaee0898ae7b56906d399c13cf302bf8292c45
+  checksum: 10c1/d0d79bd50cdcc9fb42a0c43dbd14ef2817daac57b82d172242ddb96331ba5ad5dd6c66fa001aafd83dd185e85197a0278ef53000f7b5acd32c43d26982cace1d
   languageName: node
   linkType: hard
 
@@ -19779,7 +19786,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.0"
-    renovate: "npm:45.30.5"
+    renovate: "npm:45.30.6"
     semver: "npm:7.8.6"
     skills: "npm:1.10.1"
     svelte-language-server: "npm:0.19.0"
