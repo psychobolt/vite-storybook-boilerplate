@@ -8600,7 +8600,7 @@ __metadata:
     stylelint: "npm:18.2.0"
     ts-enum-util: "npm:4.1.0"
     turbo: "npm:2.11.14"
-    type-fest: "npm:5.10.0"
+    type-fest: "npm:6.0.3"
     typescript: "npm:6.0.3"
     vite: "npm:8.4.2"
     vite-tsconfig-paths: "npm:6.1.1"
@@ -11838,7 +11838,7 @@ __metadata:
     stylelint: "npm:18.2.0"
     stylelint-config: "workspace:*"
     turbo: "npm:2.11.14"
-    type-fest: "npm:5.10.0"
+    type-fest: "npm:6.0.3"
     typescript: "npm:6.0.3"
     typescript-plugin-css-modules: "npm:5.3.1"
     vite: "npm:8.4.2"
@@ -16444,7 +16444,7 @@ __metadata:
     stylelint: "npm:18.2.0"
     stylelint-config: "workspace:*"
     turbo: "npm:2.11.14"
-    type-fest: "npm:5.10.0"
+    type-fest: "npm:6.0.3"
     typescript: "npm:6.0.3"
     typescript-plugin-css-modules: "npm:5.3.1"
     vite: "npm:8.4.2"
@@ -18980,12 +18980,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"type-fest@npm:5.10.0, type-fest@npm:^5.10.0, type-fest@npm:^5.5.0, type-fest@npm:^5.6.0":
-  version: 5.10.0
-  resolution: "type-fest@npm:5.10.0"
+"type-fest@npm:6.0.3":
+  version: 6.0.3
+  resolution: "type-fest@npm:6.0.3"
   dependencies:
     tagged-tag: "npm:^1.0.0"
-  checksum: 10c1/721625d2ad9d4b230189a55c1ae447e1982312dd6d97a360e64a48afb539c31bd8dc9d97b58b25d1202f7d104993cc21c0d6ea824951e72fe208a4e737477290
+  checksum: 10c1/a5611c7997b132862b37dd8951cea855c9a64fc35ddd11056cc2cb1e3d8464806b8ad3a827a3f4f9b5d5d9199f1e26890df149b371369aff05d2c2b6b3670250
   languageName: node
   linkType: hard
 
@@ -19000,6 +19000,15 @@ __metadata:
   version: 4.41.0
   resolution: "type-fest@npm:4.41.0"
   checksum: 10c1/4bacb6e54406e115f3f3f9aee5446b2394205f0b4987ecfb83eb3f20db2cd93eb46df9b00cbdbd67d89ce86b93f6b87c4c55265caa3a96c492d57768e39dfd2e
+  languageName: node
+  linkType: hard
+
+"type-fest@npm:^5.10.0, type-fest@npm:^5.5.0, type-fest@npm:^5.6.0":
+  version: 5.10.0
+  resolution: "type-fest@npm:5.10.0"
+  dependencies:
+    tagged-tag: "npm:^1.0.0"
+  checksum: 10c1/721625d2ad9d4b230189a55c1ae447e1982312dd6d97a360e64a48afb539c31bd8dc9d97b58b25d1202f7d104993cc21c0d6ea824951e72fe208a4e737477290
   languageName: node
   linkType: hard
 
