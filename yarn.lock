@@ -11313,14 +11313,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:14.0.7":
-  version: 14.0.7
-  resolution: "glob@npm:14.0.7"
+"glob@npm:14.0.8, glob@npm:^14.0.3, glob@npm:^14.0.7":
+  version: 14.0.8
+  resolution: "glob@npm:14.0.8"
   dependencies:
-    minimatch: "npm:^11.0.5"
+    minimatch: "npm:^11.0.8"
     minipass: "npm:^7.1.3"
     path-scurry: "npm:^3.0.0"
-  checksum: 10c1/d5e446f7c080bc987a03fc1dacfb9c2c5d32e0c77fd406ccf64203e59428d53ee8965c09be9685bf9bf49e36ff6e1b31b63cf4ebc1c47e1062296efec0c1e2a9
+  checksum: 10c1/549244e256adc5ad61b2ac4b2a195f26cd82802460731eb1d749c0ae6f8622be7a4e0b262c8c629cd067ec8b264dd5befa6ffd845c5e5b7dab36a319bd06a223
   languageName: node
   linkType: hard
 
@@ -11358,17 +11358,6 @@ __metadata:
     minipass: "npm:^7.1.3"
     path-scurry: "npm:^2.0.2"
   checksum: 10c1/6d588b907036f6101ddef5f5af655282e9cff2ccd43a918dafa7fe3045b923b1435bbaefd2cd9b7073c938ecefbb7288ad2739b13098bce223f9ebd743b4eb85
-  languageName: node
-  linkType: hard
-
-"glob@npm:^14.0.3, glob@npm:^14.0.7":
-  version: 14.0.8
-  resolution: "glob@npm:14.0.8"
-  dependencies:
-    minimatch: "npm:^11.0.8"
-    minipass: "npm:^7.1.3"
-    path-scurry: "npm:^3.0.0"
-  checksum: 10c1/549244e256adc5ad61b2ac4b2a195f26cd82802460731eb1d749c0ae6f8622be7a4e0b262c8c629cd067ec8b264dd5befa6ffd845c5e5b7dab36a319bd06a223
   languageName: node
   linkType: hard
 
@@ -16632,9 +16621,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.32.3":
-  version: 45.32.3
-  resolution: "renovate@npm:45.32.3"
+"renovate@npm:45.32.4":
+  version: 45.32.4
+  resolution: "renovate@npm:45.32.4"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16706,7 +16695,7 @@ __metadata:
     fs-extra: "npm:11.4.1"
     git-url-parse: "npm:16.1.1"
     github-url-from-git: "npm:1.5.0"
-    glob: "npm:14.0.7"
+    glob: "npm:14.0.8"
     global-agent: "npm:3.0.0"
     google-auth-library: "npm:11.3.4"
     got: "npm:16.2.0"
@@ -16768,7 +16757,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/cc90be5de8593bfd0975ebeccb3d619323ac0bb0240fe4ca1160581ab8f1129824474451ab6ef05953b1f9cf5135b5094945de561775157ab0178950ccaffed4
+  checksum: 10c1/3a963b7c7b56756728a6d5f75674d751d119734adda737a873138f735f991a5a27bfa98d85e3975ab5075068dcfc7d09069e02c1c91bf85f3d687debf9fde8be
   languageName: node
   linkType: hard
 
@@ -19786,7 +19775,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.0"
-    renovate: "npm:45.32.3"
+    renovate: "npm:45.32.4"
     semver: "npm:7.8.6"
     skills: "npm:1.10.1"
     svelte-language-server: "npm:0.19.0"
