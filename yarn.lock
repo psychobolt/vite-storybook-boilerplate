@@ -5302,12 +5302,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@simple-git/argv-parser@npm:3.1.0":
-  version: 3.1.0
-  resolution: "@simple-git/argv-parser@npm:3.1.0"
+"@simple-git/argv-parser@npm:3.1.1":
+  version: 3.1.1
+  resolution: "@simple-git/argv-parser@npm:3.1.1"
   dependencies:
     "@simple-git/args-pathspec": "npm:^1.0.4"
-  checksum: 10c1/08e5f0fe195ec4e18e58b17963b7df90503371d5673ce69c3aff61467ec0a7144de8c2928896727ff36bebf98e2da0426c94732a88eacf64d51b5882156cd94e
+  checksum: 10c1/e286c87f29caafe9cca0fa54d73cf6e39d149561f1ce5e3011fcde18c1649bbe920935aa9e4a5e6401b15a6d59cd7db4a57b8c35158ec7d51f6fca79abfe0e1b
   languageName: node
   linkType: hard
 
@@ -16632,9 +16632,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.32.2":
-  version: 45.32.2
-  resolution: "renovate@npm:45.32.2"
+"renovate@npm:45.32.3":
+  version: 45.32.3
+  resolution: "renovate@npm:45.32.3"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16747,7 +16747,7 @@ __metadata:
     semver-stable: "npm:3.0.0"
     semver-utils: "npm:1.1.4"
     shlex: "npm:3.0.1"
-    simple-git: "npm:4.2.0"
+    simple-git: "npm:4.2.1"
     slugify: "npm:1.6.9"
     source-map-support: "npm:0.5.21"
     strip-json-comments: "npm:5.1.0"
@@ -16768,7 +16768,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/23d2fc448a0fa3a66cc36810d231c49f555c0fa48c55607a01260fc036c5e03e386ce42db2f8a33959cf016cc8158f3deb3e660c36ebb5bc5440bfefd0c468a9
+  checksum: 10c1/cc90be5de8593bfd0975ebeccb3d619323ac0bb0240fe4ca1160581ab8f1129824474451ab6ef05953b1f9cf5135b5094945de561775157ab0178950ccaffed4
   languageName: node
   linkType: hard
 
@@ -17708,16 +17708,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"simple-git@npm:4.2.0":
-  version: 4.2.0
-  resolution: "simple-git@npm:4.2.0"
+"simple-git@npm:4.2.1":
+  version: 4.2.1
+  resolution: "simple-git@npm:4.2.1"
   dependencies:
     "@kwsites/file-exists": "npm:^1.1.1"
     "@kwsites/promise-deferred": "npm:^1.1.1"
     "@simple-git/args-pathspec": "npm:1.0.4"
-    "@simple-git/argv-parser": "npm:3.1.0"
+    "@simple-git/argv-parser": "npm:3.1.1"
     debug: "npm:^4.4.0"
-  checksum: 10c1/5d2c5a32e902172de062040d385e8172430ea92456a2b0f7ef17d05e6eb791d8a02ccb1d8bc49e69885ffd96947252469ce308f2787c365765beafeda42d2b69
+  checksum: 10c1/59f208318955e9f9ec08f32e57910c81f62de2ab09fa2f45383c112fe9cf812f17e082a51a64a643c428217243eeb19361210300365bf6cc23aa675811319991
   languageName: node
   linkType: hard
 
@@ -19786,7 +19786,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.0"
-    renovate: "npm:45.32.2"
+    renovate: "npm:45.32.3"
     semver: "npm:7.8.6"
     skills: "npm:1.10.1"
     svelte-language-server: "npm:0.19.0"
