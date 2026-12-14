@@ -6409,12 +6409,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react@npm:*, @types/react@npm:19.3.3":
-  version: 19.3.3
-  resolution: "@types/react@npm:19.3.3"
+"@types/react@npm:*, @types/react@npm:19.3.4":
+  version: 19.3.4
+  resolution: "@types/react@npm:19.3.4"
   dependencies:
     csstype: "npm:^3.2.2"
-  checksum: 10c1/9ebb601839178b0145d15b0c45887d592d6132a0605cd2fb27628f1eea56296ecd8aa393a238bfd6d84ab293a83251d71c1f027bf38414a651474b09f4160ba9
+  checksum: 10c1/33f7238f4c78320df5f529e41f073fe67bf93c99024b7549f1247a6282d3b060084051ec6eb0a268c10dac6f671a7a68394c260daaad140f8c1081ff7dac46f7
   languageName: node
   linkType: hard
 
@@ -8500,7 +8500,7 @@ __metadata:
     "@types/glob-to-regexp": "npm:0.4.4"
     "@types/lodash": "npm:4.17.28"
     "@types/node": "npm:26.6.12"
-    "@types/react": "npm:19.3.3"
+    "@types/react": "npm:19.3.4"
     "@types/wait-on": "npm:5.3.4"
     "@typescript-eslint/utils": "npm:8.75.0"
     "@vitest/browser-playwright": "npm:5.1.2"
@@ -14550,7 +14550,7 @@ __metadata:
     "@dotenvx/dotenvx": "npm:2.38.2"
     "@types/node": "npm:26.6.12"
     "@types/prop-types": "npm:15.7.15"
-    "@types/react": "npm:19.3.3"
+    "@types/react": "npm:19.3.4"
     "@types/react-dom": "npm:19.3.0"
     "@vercel/nft": "npm:1.11.23"
     "@vitejs/plugin-react": "npm:6.3.1"
@@ -16322,7 +16322,7 @@ __metadata:
     "@types/babel__core": "npm:7.20.5"
     "@types/lodash": "npm:4.17.28"
     "@types/prop-types": "npm:15.7.15"
-    "@types/react": "npm:19.3.3"
+    "@types/react": "npm:19.3.4"
     "@types/react-dom": "npm:19.3.0"
     "@vitejs/plugin-react": "npm:6.3.1"
     "@vitest/coverage-v8": "npm:5.1.2"
