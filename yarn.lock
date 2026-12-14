@@ -11266,13 +11266,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:15.0.3, glob@npm:^15.0.3":
-  version: 15.0.3
-  resolution: "glob@npm:15.0.3"
+"glob@npm:15.0.5, glob@npm:^15.0.3":
+  version: 15.0.5
+  resolution: "glob@npm:15.0.5"
   dependencies:
-    minimatch: "npm:^11.0.12"
-    path-scurry: "npm:^4.1.0"
-  checksum: 10c1/3c90a4ad2862d3cd52502adddd1db6f622d44d5a6b66e9d3d253cb9642dbc586821b7c09be644fa63ae700c902f21137fc0297503696136b69a133d821a4efff
+    minimatch: "npm:^11.0.13"
+    path-scurry: "npm:^4.1.2"
+  checksum: 10c1/b3f75e0ba74cc0a78f911a9ded430763e6a1bff5d3e883a0671d5a62ce4bc98c5b21df78418ed21b9d1f6db7446a6666e1a4afe61575a4a5b9a431658500c90f
   languageName: node
   linkType: hard
 
@@ -11757,7 +11757,7 @@ __metadata:
     classnames: "npm:2.5.1"
     commons: "workspace:*"
     eslint: "npm:10.17.0"
-    glob: "npm:15.0.3"
+    glob: "npm:15.0.5"
     lit: "npm:3.3.3"
     prettier: "npm:3.10.3"
     react: "npm:19.3.1"
@@ -14274,7 +14274,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.0, minimatch@npm:^11.0.1, minimatch@npm:^11.0.12, minimatch@npm:^11.0.2, minimatch@npm:^11.0.5, minimatch@npm:^11.0.8, minimatch@npm:~11.0.10":
+"minimatch@npm:^11.0.0, minimatch@npm:^11.0.1, minimatch@npm:^11.0.13, minimatch@npm:^11.0.2, minimatch@npm:^11.0.5, minimatch@npm:^11.0.8, minimatch@npm:~11.0.10":
   version: 11.0.13
   resolution: "minimatch@npm:11.0.13"
   dependencies:
@@ -15615,7 +15615,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^4.1.0":
+"path-scurry@npm:^4.1.2":
   version: 4.1.2
   resolution: "path-scurry@npm:4.1.2"
   checksum: 10c1/c7b2008e1533f4d45d04879760ed2faca527ad21122645907180b945ea8f41b6007fd781308fd82ada5fbf29421f2b9a4c1462f11128dedf9c73b1cf85095ff7
@@ -16331,7 +16331,7 @@ __metadata:
     commons: "workspace:*"
     eslint: "npm:10.17.0"
     eslint-plugin-react-hooks: "npm:7.1.1"
-    glob: "npm:15.0.3"
+    glob: "npm:15.0.5"
     html-ui: "workspace:*"
     lodash: "npm:4.18.1"
     prop-types: "npm:15.8.1"
