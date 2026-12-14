@@ -47,7 +47,7 @@
     "playwright": "1.66.0",
     "renovate": "45.32.5",
     "semver": "7.8.6",
-    "skills": "1.10.1",
+    "skills": "1.11.0",
     "svelte-language-server": "0.19.0",
     "turbo": "2.11.14",
     "typescript": "6.0.3"
