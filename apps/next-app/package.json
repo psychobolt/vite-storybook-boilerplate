@@ -27,7 +27,7 @@
     "@types/prop-types": "15.7.15",
     "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
-    "@vercel/nft": "1.11.22",
+    "@vercel/nft": "1.11.23",
     "@vitejs/plugin-react": "6.3.1",
     "commons": "workspace:*",
     "eslint": "10.17.0",
