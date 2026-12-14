@@ -33,7 +33,7 @@
     "@storybook/builder-vite": "10.6.10",
     "@types/eslint": "9.6.1",
     "@types/lodash": "4.17.28",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@vitest/browser-playwright": "5.1.2",
     "@yarnpkg/core": "4.9.3",
     "@yarnpkg/fslib": "3.1.5",
