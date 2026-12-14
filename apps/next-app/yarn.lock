@@ -7828,7 +7828,7 @@ __metadata:
     turbo: "npm:2.11.14"
     typescript: "npm:6.0.3"
     vinext: "npm:1.4.8"
-    vite: "npm:8.4.2"
+    vite: "npm:8.4.3"
     wrangler: "npm:4.173.1"
   languageName: unknown
   linkType: soft
@@ -8525,7 +8525,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:8.5.35, postcss@npm:^8.5.34":
+"postcss@npm:8.5.35, postcss@npm:^8.5.35":
   version: 8.5.35
   resolution: "postcss@npm:8.5.35"
   dependencies:
@@ -10663,15 +10663,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:8.4.2":
-  version: 8.4.2
-  resolution: "vite@npm:8.4.2"
+"vite@npm:8.4.3":
+  version: 8.4.3
+  resolution: "vite@npm:8.4.3"
   dependencies:
     fsevents: "npm:~2.3.3"
     lightningcss: "npm:^1.33.0"
     napi-windows-process-start-time: "npm:^0.1.0"
     picomatch: "npm:^4.0.7"
-    postcss: "npm:^8.5.34"
+    postcss: "npm:^8.5.35"
     rolldown: "npm:~1.4.0"
     tinyglobby: "npm:^0.2.17"
   peerDependencies:
@@ -10719,7 +10719,7 @@ __metadata:
       optional: true
   bin:
     vite: bin/vite.js
-  checksum: 10c1/8156d6230b70246ea68444b5169199b7d2cce8c04f105c22acfdd1a885031ce5750e69e4be7751f59f72a85e1321fd94de8d5c068d7a3fcaeb60c350b5e5ed73
+  checksum: 10c1/d44ed469cac10587a6df8651f65ede2e89e6b17e2cf17a3759fc1032a24b2568667fc255148abe50fdf6fc33bca20458bc5b695e5b9eed0f7d11ab15a05ca4c4
   languageName: node
   linkType: hard
 
