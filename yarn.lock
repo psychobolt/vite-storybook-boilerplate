@@ -8235,7 +8235,36 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chromatic@npm:18.19.1, chromatic@npm:^18.12.1":
+"chromatic@npm:19.0.0":
+  version: 19.0.0
+  resolution: "chromatic@npm:19.0.0"
+  dependencies:
+    semver: "npm:^7.3.5"
+  peerDependencies:
+    "@chromatic-com/cypress": ^0.*.* || ^1.0.0
+    "@chromatic-com/playwright": ^0.*.* || ^1.0.0
+    "@chromatic-com/vitest": ^0.*.* || ^1.0.0
+  dependenciesMeta:
+    "@sentry/cli":
+      built: true
+    esbuild:
+      built: true
+  peerDependenciesMeta:
+    "@chromatic-com/cypress":
+      optional: true
+    "@chromatic-com/playwright":
+      optional: true
+    "@chromatic-com/vitest":
+      optional: true
+  bin:
+    chroma: dist/bin.cjs
+    chromatic: dist/bin.cjs
+    chromatic-cli: dist/bin.cjs
+  checksum: 10c1/1f258f3ef92f7b997d13db8e5ae8dea8edc7ad3b0541138eccd34ac3f3ddcfedb3c337abbec0d0bb490e891db70b9bac0a6a7ca71547c44aabdda13f8313f435
+  languageName: node
+  linkType: hard
+
+"chromatic@npm:^18.12.1":
   version: 18.19.1
   resolution: "chromatic@npm:18.19.1"
   dependencies:
@@ -8519,7 +8548,7 @@ __metadata:
     arg: "npm:5.0.2"
     autoprefixer: "npm:10.7.1"
     chokidar: "npm:6.0.1"
-    chromatic: "npm:18.19.1"
+    chromatic: "npm:19.0.0"
     cors: "npm:2.8.6"
     eslint: "npm:10.17.0"
     eslint-plugin-jsonc: "npm:3.4.2"
