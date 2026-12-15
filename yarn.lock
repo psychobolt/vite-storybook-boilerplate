@@ -8477,7 +8477,7 @@ __metadata:
     eslint: "npm:10.17.0"
     eslint-plugin-jsonc: "npm:3.4.2"
     eslint-plugin-mdx: "npm:3.10.2"
-    eslint-plugin-package-json: "npm:1.15.0"
+    eslint-plugin-package-json: "npm:1.15.1"
     eslint-plugin-storybook: "npm:10.6.10"
     glob-to-regexp: "npm:0.4.1"
     jiti: "npm:2.7.0"
@@ -9764,16 +9764,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-fix-utils@npm:~0.4.3":
-  version: 0.4.4
-  resolution: "eslint-fix-utils@npm:0.4.4"
+"eslint-fix-utils@npm:~0.5.0":
+  version: 0.5.0
+  resolution: "eslint-fix-utils@npm:0.5.0"
   peerDependencies:
     "@types/estree": ">=1"
     eslint: ">=8"
-  peerDependenciesMeta:
-    "@types/estree":
-      optional: true
-  checksum: 10c1/68d7a3d8086ad7daa5b416f66fb2a6f8bf1c0e265308d689abeacf730a7ac7f5c535cbe316f835225a0a34e1353399b0a217d22974ccbc15026795140602b553
+  checksum: 10c1/6676095be4b063490e3445ecaf4821d1d04672f523230113fc04c2af77f8d6961de0a4fefe9da40d98043e12f3ef666d883397625187653bd9ec9bde016eaf3c
   languageName: node
   linkType: hard
 
@@ -10001,16 +9998,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-package-json@npm:1.15.0":
-  version: 1.15.0
-  resolution: "eslint-plugin-package-json@npm:1.15.0"
+"eslint-plugin-package-json@npm:1.15.1":
+  version: 1.15.1
+  resolution: "eslint-plugin-package-json@npm:1.15.1"
   dependencies:
     "@altano/repository-tools": "npm:^2.0.1"
     "@types/estree": "npm:^1.0.0"
     change-case: "npm:^5.4.4"
     detect-indent: "npm:^7.0.2"
     detect-newline: "npm:^4.0.1"
-    eslint-fix-utils: "npm:~0.4.3"
+    eslint-fix-utils: "npm:~0.5.0"
     eslint-json-compat-utils: "npm:^0.2.3"
     jsonc-eslint-parser: "npm:^3.1.0"
     package-json-scripts-portability: "npm:^0.0.4"
@@ -10024,7 +10021,7 @@ __metadata:
   peerDependenciesMeta:
     "@eslint/json":
       optional: true
-  checksum: 10c1/c3922f776c1115194ee08f9184c887f316bc00581cf22c4575bf7cb47a7f5a5638482cdddc644099439bd0221d28e0d6852cb4faa349cdf3eaa0a3a831cdbc98
+  checksum: 10c1/c89b6255a217d71c39c6a07025d795c0671f32240e4b600c48427b10d95f50480abbddf98eda5591beb4a42fbca7d4812bd76bff1b49f0704286629e5a662a0b
   languageName: node
   linkType: hard
 
