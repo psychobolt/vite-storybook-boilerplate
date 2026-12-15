@@ -48,7 +48,7 @@
     "turbo": "2.11.14",
     "typescript": "6.0.3",
     "vinext": "1.4.9",
-    "vite": "8.4.3",
+    "vite": "8.4.4",
     "wrangler": "4.173.1"
   },
   "packageManager": "yarn@4.19.0"
