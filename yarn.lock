@@ -5731,106 +5731,106 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@swc/core-darwin-arm64@npm:1.16.30":
-  version: 1.16.30
-  resolution: "@swc/core-darwin-arm64@npm:1.16.30"
+"@swc/core-darwin-arm64@npm:1.16.31":
+  version: 1.16.31
+  resolution: "@swc/core-darwin-arm64@npm:1.16.31"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@swc/core-darwin-x64@npm:1.16.30":
-  version: 1.16.30
-  resolution: "@swc/core-darwin-x64@npm:1.16.30"
+"@swc/core-darwin-x64@npm:1.16.31":
+  version: 1.16.31
+  resolution: "@swc/core-darwin-x64@npm:1.16.31"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@swc/core-linux-arm-gnueabihf@npm:1.16.30":
-  version: 1.16.30
-  resolution: "@swc/core-linux-arm-gnueabihf@npm:1.16.30"
+"@swc/core-linux-arm-gnueabihf@npm:1.16.31":
+  version: 1.16.31
+  resolution: "@swc/core-linux-arm-gnueabihf@npm:1.16.31"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@swc/core-linux-arm64-gnu@npm:1.16.30":
-  version: 1.16.30
-  resolution: "@swc/core-linux-arm64-gnu@npm:1.16.30"
+"@swc/core-linux-arm64-gnu@npm:1.16.31":
+  version: 1.16.31
+  resolution: "@swc/core-linux-arm64-gnu@npm:1.16.31"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-arm64-musl@npm:1.16.30":
-  version: 1.16.30
-  resolution: "@swc/core-linux-arm64-musl@npm:1.16.30"
+"@swc/core-linux-arm64-musl@npm:1.16.31":
+  version: 1.16.31
+  resolution: "@swc/core-linux-arm64-musl@npm:1.16.31"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@swc/core-linux-ppc64-gnu@npm:1.16.30":
-  version: 1.16.30
-  resolution: "@swc/core-linux-ppc64-gnu@npm:1.16.30"
+"@swc/core-linux-ppc64-gnu@npm:1.16.31":
+  version: 1.16.31
+  resolution: "@swc/core-linux-ppc64-gnu@npm:1.16.31"
   conditions: os=linux & cpu=ppc64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-s390x-gnu@npm:1.16.30":
-  version: 1.16.30
-  resolution: "@swc/core-linux-s390x-gnu@npm:1.16.30"
+"@swc/core-linux-s390x-gnu@npm:1.16.31":
+  version: 1.16.31
+  resolution: "@swc/core-linux-s390x-gnu@npm:1.16.31"
   conditions: os=linux & cpu=s390x & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-x64-gnu@npm:1.16.30":
-  version: 1.16.30
-  resolution: "@swc/core-linux-x64-gnu@npm:1.16.30"
+"@swc/core-linux-x64-gnu@npm:1.16.31":
+  version: 1.16.31
+  resolution: "@swc/core-linux-x64-gnu@npm:1.16.31"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@swc/core-linux-x64-musl@npm:1.16.30":
-  version: 1.16.30
-  resolution: "@swc/core-linux-x64-musl@npm:1.16.30"
+"@swc/core-linux-x64-musl@npm:1.16.31":
+  version: 1.16.31
+  resolution: "@swc/core-linux-x64-musl@npm:1.16.31"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@swc/core-win32-arm64-msvc@npm:1.16.30":
-  version: 1.16.30
-  resolution: "@swc/core-win32-arm64-msvc@npm:1.16.30"
+"@swc/core-win32-arm64-msvc@npm:1.16.31":
+  version: 1.16.31
+  resolution: "@swc/core-win32-arm64-msvc@npm:1.16.31"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@swc/core-win32-ia32-msvc@npm:1.16.30":
-  version: 1.16.30
-  resolution: "@swc/core-win32-ia32-msvc@npm:1.16.30"
+"@swc/core-win32-ia32-msvc@npm:1.16.31":
+  version: 1.16.31
+  resolution: "@swc/core-win32-ia32-msvc@npm:1.16.31"
   conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
 
-"@swc/core-win32-x64-msvc@npm:1.16.30":
-  version: 1.16.30
-  resolution: "@swc/core-win32-x64-msvc@npm:1.16.30"
+"@swc/core-win32-x64-msvc@npm:1.16.31":
+  version: 1.16.31
+  resolution: "@swc/core-win32-x64-msvc@npm:1.16.31"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@swc/core@npm:1.16.30":
-  version: 1.16.30
-  resolution: "@swc/core@npm:1.16.30"
+"@swc/core@npm:1.16.31":
+  version: 1.16.31
+  resolution: "@swc/core@npm:1.16.31"
   dependencies:
-    "@swc/core-darwin-arm64": "npm:1.16.30"
-    "@swc/core-darwin-x64": "npm:1.16.30"
-    "@swc/core-linux-arm-gnueabihf": "npm:1.16.30"
-    "@swc/core-linux-arm64-gnu": "npm:1.16.30"
-    "@swc/core-linux-arm64-musl": "npm:1.16.30"
-    "@swc/core-linux-ppc64-gnu": "npm:1.16.30"
-    "@swc/core-linux-s390x-gnu": "npm:1.16.30"
-    "@swc/core-linux-x64-gnu": "npm:1.16.30"
-    "@swc/core-linux-x64-musl": "npm:1.16.30"
-    "@swc/core-win32-arm64-msvc": "npm:1.16.30"
-    "@swc/core-win32-ia32-msvc": "npm:1.16.30"
-    "@swc/core-win32-x64-msvc": "npm:1.16.30"
+    "@swc/core-darwin-arm64": "npm:1.16.31"
+    "@swc/core-darwin-x64": "npm:1.16.31"
+    "@swc/core-linux-arm-gnueabihf": "npm:1.16.31"
+    "@swc/core-linux-arm64-gnu": "npm:1.16.31"
+    "@swc/core-linux-arm64-musl": "npm:1.16.31"
+    "@swc/core-linux-ppc64-gnu": "npm:1.16.31"
+    "@swc/core-linux-s390x-gnu": "npm:1.16.31"
+    "@swc/core-linux-x64-gnu": "npm:1.16.31"
+    "@swc/core-linux-x64-musl": "npm:1.16.31"
+    "@swc/core-win32-arm64-msvc": "npm:1.16.31"
+    "@swc/core-win32-ia32-msvc": "npm:1.16.31"
+    "@swc/core-win32-x64-msvc": "npm:1.16.31"
     "@swc/counter": "npm:^0.1.3"
     "@swc/types": "npm:^0.1.28"
   peerDependencies:
@@ -5863,7 +5863,7 @@ __metadata:
   peerDependenciesMeta:
     "@swc/helpers":
       optional: true
-  checksum: 10c1/723196376d58853b5813856adeb4bf0aa620965adbb46d381bc911e11a283087346d495ffa2a77c1ce8a3b8e3310e9bb50a599fffdac11919c182f3e3c5497d6
+  checksum: 10c1/aa4bbf0b77428c5de6daf7b88080027aac3fdb2d91b09ae666f43dc762e53b365f72360b4d429eedd390402127670048ec80a1cd8c1432934287d0ce303bb750
   languageName: node
   linkType: hard
 
@@ -19729,7 +19729,7 @@ __metadata:
     "@microsoft/agentrc": "npm:2.0.1-107"
     "@opencode/cli": "npm:2.5.1"
     "@swc-node/register": "npm:1.12.1"
-    "@swc/core": "npm:1.16.30"
+    "@swc/core": "npm:1.16.31"
     "@types/node": "npm:26.6.12"
     "@types/semver": "npm:7.8.0"
     "@typescript-eslint/utils": "npm:8.76.0"
