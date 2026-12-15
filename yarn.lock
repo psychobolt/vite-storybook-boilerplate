@@ -18482,7 +18482,7 @@ __metadata:
     svelte: "npm:5.61.1"
     svelte-check: "npm:4.8.1"
     svelte-eslint-parser: "npm:1.13.0"
-    svelte-language-server: "npm:0.19.0"
+    svelte-language-server: "npm:0.19.1"
     turbo: "npm:2.11.14"
     typescript: "npm:6.0.3"
     typescript-eslint: "npm:8.76.0"
@@ -18530,9 +18530,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"svelte-language-server@npm:0.19.0":
-  version: 0.19.0
-  resolution: "svelte-language-server@npm:0.19.0"
+"svelte-language-server@npm:0.19.1":
+  version: 0.19.1
+  resolution: "svelte-language-server@npm:0.19.1"
   dependencies:
     "@jridgewell/trace-mapping": "npm:^0.3.25"
     "@sveltejs/load-config": "npm:^0.2.4"
@@ -18545,7 +18545,7 @@ __metadata:
     prettier: "npm:~3.3.3"
     prettier-plugin-svelte: "npm:^3.5.0"
     prettier-plugin-svelte4: "npm:prettier-plugin-svelte@^4.0.0"
-    svelte2tsx: "npm:~0.7.65"
+    svelte2tsx: "npm:~0.7.66"
     typescript-auto-import-cache: "npm:^0.3.6"
     vscode-css-languageservice: "npm:~6.3.10"
     vscode-html-languageservice: "npm:~5.4.0"
@@ -18558,20 +18558,20 @@ __metadata:
     typescript: ^5.9.2 || ^6.0.2
   bin:
     svelteserver: bin/server.js
-  checksum: 10c1/c62cba7f1b4911f521d8271bee0d0686ade8d24c79d8e2aaef4f20aa809b46c3bb8c221a3e0515a1cb6efb75d83054a26262c544b46e13d0bad47384579e950d
+  checksum: 10c1/d29cb157eef4077afec5ff41671b7751d676dcf63af69504d81cf8d4ce1ceb1655614e3894a34c11587bf527c4f510085a9268fb0258ffeefe0355f38761b1d3
   languageName: node
   linkType: hard
 
-"svelte2tsx@npm:~0.7.65":
-  version: 0.7.65
-  resolution: "svelte2tsx@npm:0.7.65"
+"svelte2tsx@npm:~0.7.66":
+  version: 0.7.66
+  resolution: "svelte2tsx@npm:0.7.66"
   dependencies:
     dedent-js: "npm:^1.0.1"
     scule: "npm:^1.3.0"
   peerDependencies:
     svelte: ^3.55 || ^4.0.0 || ^5.0.0
     typescript: ^4.9.4 || ^5.0.0 || ^6.0.0 || ^7.1.0-0 || ^7.1.1-0
-  checksum: 10c1/074687f41ca397ea48de46c79abca8a879736c6d6ad251f767c6bba5d0e6ab2d80698e2c60b720c6f82147057814adecfc5a315620fb2f88ea2be921dfaf065f
+  checksum: 10c1/f135b714e4a4544ba179acb8b8f84b6955c5c2da7b1aece7bd98ca9bf5a059900ccacbd28d17662f2915d3d15ae1f14d3de960b6374968cb9667bc17dcba78ee
   languageName: node
   linkType: hard
 
@@ -19742,7 +19742,7 @@ __metadata:
     renovate: "npm:45.35.4"
     semver: "npm:7.8.6"
     skills: "npm:1.11.0"
-    svelte-language-server: "npm:0.19.0"
+    svelte-language-server: "npm:0.19.1"
     turbo: "npm:2.11.14"
     typescript: "npm:6.0.3"
   dependenciesMeta:
