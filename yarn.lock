@@ -1046,9 +1046,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/workers-utils@npm:0.65.0":
-  version: 0.65.0
-  resolution: "@cloudflare/workers-utils@npm:0.65.0"
+"@cloudflare/workers-utils@npm:0.66.0":
+  version: 0.66.0
+  resolution: "@cloudflare/workers-utils@npm:0.66.0"
   dependencies:
     "@cspotcode/source-map-support": "npm:0.8.1"
     chalk: "npm:5.3.0"
@@ -1059,7 +1059,7 @@ __metadata:
   peerDependenciesMeta:
     vitest:
       optional: true
-  checksum: 10c1/04d69382882ba0361574a2e3c4634e37ba4d128ad17fb7acd9737ed1cab838c6511260fdc9a5dd94477f54be0ed9afc2d2a843dc45be2a551fee9ce86498f247
+  checksum: 10c1/62e79419b43623e77e6210b49239f6209c3364434d2667ece7535aab61c5e8db370fd74029464d9de341cd71511ace300b718bb304bbd702bf7e901fe498b57e
   languageName: node
   linkType: hard
 
@@ -14150,9 +14150,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"miniflare@npm:5.20261210.0":
-  version: 5.20261210.0
-  resolution: "miniflare@npm:5.20261210.0"
+"miniflare@npm:5.20261210.1":
+  version: 5.20261210.1
+  resolution: "miniflare@npm:5.20261210.1"
   dependencies:
     "@cloudflare/workers-types": "npm:5.20261210.1"
     "@cspotcode/source-map-support": "npm:0.8.1"
@@ -14168,7 +14168,7 @@ __metadata:
   peerDependenciesMeta:
     kerberos:
       optional: true
-  checksum: 10c1/60ef1fcaa73c974b82791a2e1e64b0288410f5814b877430c505c08a5af733ee9597ff32e52340a0656ee66c2934b972e9816e9f722c7a1e960305b28bfbfb8c
+  checksum: 10c1/e3e9a28e2d0e815153ded08752182c0bf89dcdc49d345ac936148ed165246812f6a6dd6c9477cabb21923dc8a4cb8292082b2e2f8a257074acd97ba94a177e9c
   languageName: node
   linkType: hard
 
@@ -14516,7 +14516,7 @@ __metadata:
     typescript: "npm:6.0.3"
     vinext: "npm:1.4.9"
     vite: "npm:8.4.4"
-    wrangler: "npm:4.174.0"
+    wrangler: "npm:4.175.0"
   languageName: unknown
   linkType: soft
 
@@ -18329,7 +18329,7 @@ __metadata:
     typescript: "npm:6.0.3"
     typescript-eslint: "npm:8.76.0"
     vite: "npm:8.4.4"
-    wrangler: "npm:4.174.0"
+    wrangler: "npm:4.175.0"
   languageName: unknown
   linkType: soft
 
@@ -20123,21 +20123,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"wrangler@npm:4.174.0":
-  version: 4.174.0
-  resolution: "wrangler@npm:4.174.0"
+"wrangler@npm:4.175.0":
+  version: 4.175.0
+  resolution: "wrangler@npm:4.175.0"
   dependencies:
     "@cloudflare/kv-asset-handler": "npm:0.5.1"
     "@cloudflare/unenv-preset": "npm:2.16.2"
     "@cloudflare/workers-types": "npm:5.20261210.1"
-    "@cloudflare/workers-utils": "npm:0.65.0"
+    "@cloudflare/workers-utils": "npm:0.66.0"
     "@cspotcode/source-map-support": "npm:0.8.1"
     "@types/yargs": "npm:17.0.24"
     cloudflare: "npm:5.2.0"
     devtools-protocol: "npm:0.0.1182435"
     esbuild: "npm:0.28.2"
     fsevents: "npm:2.3.3"
-    miniflare: "npm:5.20261210.0"
+    miniflare: "npm:5.20261210.1"
     path-to-regexp: "npm:6.3.0"
     undici: "npm:8.13.1"
     unenv: "npm:2.0.0-rc.24"
@@ -20149,7 +20149,7 @@ __metadata:
     cf-wrangler: ./bin/cf-wrangler.js
     wrangler: ./bin/wrangler.js
     wrangler2: ./bin/wrangler.js
-  checksum: 10c1/67a9a20146a55276f15a48eca3b105220511e6c7e63092335bb604c170ac4f02c1d00d4e103261e8f386ad3fbca4949f749ea1e1a49f0e59f106ea89d8c7193f
+  checksum: 10c1/776eb259d2678207dea143cbbc91e68dafa7d5dbcb38cb892a27ab378e8b785fc109339deaaff7e715ad82726a28cb0a965414c0e4ad9b8385645bda43a01826
   languageName: node
   linkType: hard
 
