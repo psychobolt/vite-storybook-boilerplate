@@ -8655,12 +8655,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cronstrue@npm:3.66.0":
-  version: 3.66.0
-  resolution: "cronstrue@npm:3.66.0"
+"cronstrue@npm:3.67.0":
+  version: 3.67.0
+  resolution: "cronstrue@npm:3.67.0"
   bin:
     cronstrue: bin/cli.js
-  checksum: 10c1/2a47c23d73b10e8e2a27a70b9ab30927d394ecc4007d2b6371612ae6c0c300236074d5671260dca061e7a21e35d1706015ed9e8a4e7b1b90c3b3fa7864ce73d3
+  checksum: 10c1/c5a13a5c633950379a03cd907bd4fd87d062310136aaee6ab84aab0e16bd469f143ec5cf5d3d2180ae1d25f1ac40220ee820bfde24f7ba4e561315c11df20ba6
   languageName: node
   linkType: hard
 
@@ -16474,9 +16474,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.39.2":
-  version: 45.39.2
-  resolution: "renovate@npm:45.39.2"
+"renovate@npm:45.39.3":
+  version: 45.39.3
+  resolution: "renovate@npm:45.39.3"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16532,7 +16532,7 @@ __metadata:
     commander: "npm:15.1.0"
     common-tags: "npm:1.8.2"
     croner: "npm:11.1.0"
-    cronstrue: "npm:3.66.0"
+    cronstrue: "npm:3.67.0"
     deepmerge: "npm:4.3.1"
     dequal: "npm:2.0.3"
     detect-indent: "npm:7.0.2"
@@ -16593,7 +16593,7 @@ __metadata:
     slugify: "npm:1.6.9"
     source-map-support: "npm:0.5.21"
     strip-json-comments: "npm:5.1.0"
-    tar: "npm:8.1.6"
+    tar: "npm:8.1.7"
     toml-eslint-parser: "npm:1.0.3"
     upath: "npm:3.0.8"
     url-join: "npm:6.0.0"
@@ -16610,7 +16610,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/210fb22e12a21bca14302988e07199ea63c0603731861f716db98d27edab59980ddfd4889301f26a5e732303e0608dbd89200ec159f0f170b555e1acfa4e9a4c
+  checksum: 10c1/5c24edeab3081b78141ce3f57a8ac892d2219543bb9a98b07736869a4dfac6fea53d2be31f832ac828b486cf412a93a141fc4ab269d1e8a55f8cc3ea9714bf92
   languageName: node
   linkType: hard
 
@@ -18490,10 +18490,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:8.1.6":
-  version: 8.1.6
-  resolution: "tar@npm:8.1.6"
-  checksum: 10c1/ca7c2ec2dfba34ece96706c23a77660f8abae6f38465296225b6f6f28714dfaa870adefbf29d584429698dc970fea9e6478f4184ba687c2a3fccca52f1a07085
+"tar@npm:8.1.7":
+  version: 8.1.7
+  resolution: "tar@npm:8.1.7"
+  checksum: 10c1/5542b8d09da74dfba8e012bfbbcb11a9c3e37b0f90054e226c9ba8dd2ec2238dbf79c369331336d39e6f405c919ea814938d3296eb35f16223b046dca265bf4a
   languageName: node
   linkType: hard
 
@@ -19598,7 +19598,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.0"
-    renovate: "npm:45.39.2"
+    renovate: "npm:45.39.3"
     semver: "npm:7.8.6"
     skills: "npm:1.11.0"
     svelte-language-server: "npm:0.19.1"
