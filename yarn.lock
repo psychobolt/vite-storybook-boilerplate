@@ -16474,9 +16474,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.39.1":
-  version: 45.39.1
-  resolution: "renovate@npm:45.39.1"
+"renovate@npm:45.39.2":
+  version: 45.39.2
+  resolution: "renovate@npm:45.39.2"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16593,7 +16593,7 @@ __metadata:
     slugify: "npm:1.6.9"
     source-map-support: "npm:0.5.21"
     strip-json-comments: "npm:5.1.0"
-    tar: "npm:8.1.5"
+    tar: "npm:8.1.6"
     toml-eslint-parser: "npm:1.0.3"
     upath: "npm:3.0.8"
     url-join: "npm:6.0.0"
@@ -16610,7 +16610,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/a742094d9fca57aef209ff4a3f9a491a583579ea8d217822364b68efe5cd0de2a3e1cf9b0aad9c838ed51d91fea38951cc3e8f9bc76d98d621d120ce3d0eea4d
+  checksum: 10c1/210fb22e12a21bca14302988e07199ea63c0603731861f716db98d27edab59980ddfd4889301f26a5e732303e0608dbd89200ec159f0f170b555e1acfa4e9a4c
   languageName: node
   linkType: hard
 
@@ -18490,10 +18490,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:8.1.5":
-  version: 8.1.5
-  resolution: "tar@npm:8.1.5"
-  checksum: 10c1/98ed4d0955514b945b309c92b0dbd229407e69616044e1306d2e3adcdb5119c564b73e1ecae75f818d86f707049943724a398c65a264adbb6b22b0d9b2f43a2f
+"tar@npm:8.1.6":
+  version: 8.1.6
+  resolution: "tar@npm:8.1.6"
+  checksum: 10c1/ca7c2ec2dfba34ece96706c23a77660f8abae6f38465296225b6f6f28714dfaa870adefbf29d584429698dc970fea9e6478f4184ba687c2a3fccca52f1a07085
   languageName: node
   linkType: hard
 
@@ -19598,7 +19598,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.0"
-    renovate: "npm:45.39.1"
+    renovate: "npm:45.39.2"
     semver: "npm:7.8.6"
     skills: "npm:1.11.0"
     svelte-language-server: "npm:0.19.1"
