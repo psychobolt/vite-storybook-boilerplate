@@ -48,7 +48,7 @@
     "renovate": "45.40.1",
     "semver": "7.8.6",
     "skills": "1.11.0",
-    "svelte-language-server": "0.19.1",
+    "svelte-language-server": "0.19.2",
     "turbo": "2.11.17",
     "typescript": "6.0.3"
   },
