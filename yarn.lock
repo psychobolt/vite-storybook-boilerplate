@@ -8492,7 +8492,7 @@ __metadata:
     lodash: "npm:4.18.1"
     neostandard: "npm:0.14.2"
     open: "npm:11.0.4"
-    playwright: "npm:1.66.0"
+    playwright: "npm:1.66.1"
     pnp-sass-importer: "npm:2.0.0"
     postcss: "npm:8.5.35"
     postcss-pseudo-classes: "npm:0.4.0"
@@ -15677,23 +15677,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"playwright-core@npm:1.66.0":
-  version: 1.66.0
-  resolution: "playwright-core@npm:1.66.0"
+"playwright-core@npm:1.66.1":
+  version: 1.66.1
+  resolution: "playwright-core@npm:1.66.1"
   bin:
     playwright-core: cli.js
-  checksum: 10c1/3bfc5754255689fa109233bae48f2f989252f8ad0ed43d01ceb5fbe9c897d9dbfd6bee9ffc3bd0e280d74346541082138857dc28b0775bbd62ea5280fb6ea3b1
+  checksum: 10c1/ac1167fcd623421b015c5f6336f1dd7206df53eca8bece887d9e4722bde6d723c7298d30ad8b683dbaccb7122e5878d89f8bb3ce457c458e79c0b55113abab09
   languageName: node
   linkType: hard
 
-"playwright@npm:1.66.0":
-  version: 1.66.0
-  resolution: "playwright@npm:1.66.0"
+"playwright@npm:1.66.1":
+  version: 1.66.1
+  resolution: "playwright@npm:1.66.1"
   dependencies:
-    playwright-core: "npm:1.66.0"
+    playwright-core: "npm:1.66.1"
   bin:
     playwright: cli.js
-  checksum: 10c1/d277ba7f3c50a84af430daeaa6e1d5f1a1e8d6157d1568eee74817a1cd433ca3a3bda67b59e28c400f9bd9d338f0508665ec64d0325f93c0a6cca14c8efcbd30
+  checksum: 10c1/577127df9e4a23071e78fd265dfcf04e0bb302292d0a0c60a2de3e20ca7ab675bea078588f2bff2f2b711b06650e0ab07105a4c883006504d84e86d8a3b4e7df
   languageName: node
   linkType: hard
 
@@ -19617,7 +19617,7 @@ __metadata:
     commons: "workspace:*"
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
-    playwright: "npm:1.66.0"
+    playwright: "npm:1.66.1"
     renovate: "npm:45.40.4"
     semver: "npm:7.8.6"
     skills: "npm:1.11.0"
