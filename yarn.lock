@@ -3590,106 +3590,106 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@opencode/cli-darwin-arm64@npm:2.6.3":
-  version: 2.6.3
-  resolution: "@opencode/cli-darwin-arm64@npm:2.6.3"
+"@opencode/cli-darwin-arm64@npm:2.6.4":
+  version: 2.6.4
+  resolution: "@opencode/cli-darwin-arm64@npm:2.6.4"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@opencode/cli-darwin-x64-baseline@npm:2.6.3":
-  version: 2.6.3
-  resolution: "@opencode/cli-darwin-x64-baseline@npm:2.6.3"
+"@opencode/cli-darwin-x64-baseline@npm:2.6.4":
+  version: 2.6.4
+  resolution: "@opencode/cli-darwin-x64-baseline@npm:2.6.4"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@opencode/cli-darwin-x64@npm:2.6.3":
-  version: 2.6.3
-  resolution: "@opencode/cli-darwin-x64@npm:2.6.3"
+"@opencode/cli-darwin-x64@npm:2.6.4":
+  version: 2.6.4
+  resolution: "@opencode/cli-darwin-x64@npm:2.6.4"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@opencode/cli-linux-arm64-musl@npm:2.6.3":
-  version: 2.6.3
-  resolution: "@opencode/cli-linux-arm64-musl@npm:2.6.3"
+"@opencode/cli-linux-arm64-musl@npm:2.6.4":
+  version: 2.6.4
+  resolution: "@opencode/cli-linux-arm64-musl@npm:2.6.4"
   conditions: os=linux & cpu=arm64
   languageName: node
   linkType: hard
 
-"@opencode/cli-linux-arm64@npm:2.6.3":
-  version: 2.6.3
-  resolution: "@opencode/cli-linux-arm64@npm:2.6.3"
+"@opencode/cli-linux-arm64@npm:2.6.4":
+  version: 2.6.4
+  resolution: "@opencode/cli-linux-arm64@npm:2.6.4"
   conditions: os=linux & cpu=arm64
   languageName: node
   linkType: hard
 
-"@opencode/cli-linux-x64-baseline-musl@npm:2.6.3":
-  version: 2.6.3
-  resolution: "@opencode/cli-linux-x64-baseline-musl@npm:2.6.3"
+"@opencode/cli-linux-x64-baseline-musl@npm:2.6.4":
+  version: 2.6.4
+  resolution: "@opencode/cli-linux-x64-baseline-musl@npm:2.6.4"
   conditions: os=linux & cpu=x64
   languageName: node
   linkType: hard
 
-"@opencode/cli-linux-x64-baseline@npm:2.6.3":
-  version: 2.6.3
-  resolution: "@opencode/cli-linux-x64-baseline@npm:2.6.3"
+"@opencode/cli-linux-x64-baseline@npm:2.6.4":
+  version: 2.6.4
+  resolution: "@opencode/cli-linux-x64-baseline@npm:2.6.4"
   conditions: os=linux & cpu=x64
   languageName: node
   linkType: hard
 
-"@opencode/cli-linux-x64-musl@npm:2.6.3":
-  version: 2.6.3
-  resolution: "@opencode/cli-linux-x64-musl@npm:2.6.3"
+"@opencode/cli-linux-x64-musl@npm:2.6.4":
+  version: 2.6.4
+  resolution: "@opencode/cli-linux-x64-musl@npm:2.6.4"
   conditions: os=linux & cpu=x64
   languageName: node
   linkType: hard
 
-"@opencode/cli-linux-x64@npm:2.6.3":
-  version: 2.6.3
-  resolution: "@opencode/cli-linux-x64@npm:2.6.3"
+"@opencode/cli-linux-x64@npm:2.6.4":
+  version: 2.6.4
+  resolution: "@opencode/cli-linux-x64@npm:2.6.4"
   conditions: os=linux & cpu=x64
   languageName: node
   linkType: hard
 
-"@opencode/cli-windows-arm64@npm:2.6.3":
-  version: 2.6.3
-  resolution: "@opencode/cli-windows-arm64@npm:2.6.3"
+"@opencode/cli-windows-arm64@npm:2.6.4":
+  version: 2.6.4
+  resolution: "@opencode/cli-windows-arm64@npm:2.6.4"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@opencode/cli-windows-x64-baseline@npm:2.6.3":
-  version: 2.6.3
-  resolution: "@opencode/cli-windows-x64-baseline@npm:2.6.3"
+"@opencode/cli-windows-x64-baseline@npm:2.6.4":
+  version: 2.6.4
+  resolution: "@opencode/cli-windows-x64-baseline@npm:2.6.4"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@opencode/cli-windows-x64@npm:2.6.3":
-  version: 2.6.3
-  resolution: "@opencode/cli-windows-x64@npm:2.6.3"
+"@opencode/cli-windows-x64@npm:2.6.4":
+  version: 2.6.4
+  resolution: "@opencode/cli-windows-x64@npm:2.6.4"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@opencode/cli@npm:2.6.3":
-  version: 2.6.3
-  resolution: "@opencode/cli@npm:2.6.3"
+"@opencode/cli@npm:2.6.4":
+  version: 2.6.4
+  resolution: "@opencode/cli@npm:2.6.4"
   dependencies:
-    "@opencode/cli-darwin-arm64": "npm:2.6.3"
-    "@opencode/cli-darwin-x64": "npm:2.6.3"
-    "@opencode/cli-darwin-x64-baseline": "npm:2.6.3"
-    "@opencode/cli-linux-arm64": "npm:2.6.3"
-    "@opencode/cli-linux-arm64-musl": "npm:2.6.3"
-    "@opencode/cli-linux-x64": "npm:2.6.3"
-    "@opencode/cli-linux-x64-baseline": "npm:2.6.3"
-    "@opencode/cli-linux-x64-baseline-musl": "npm:2.6.3"
-    "@opencode/cli-linux-x64-musl": "npm:2.6.3"
-    "@opencode/cli-windows-arm64": "npm:2.6.3"
-    "@opencode/cli-windows-x64": "npm:2.6.3"
-    "@opencode/cli-windows-x64-baseline": "npm:2.6.3"
+    "@opencode/cli-darwin-arm64": "npm:2.6.4"
+    "@opencode/cli-darwin-x64": "npm:2.6.4"
+    "@opencode/cli-darwin-x64-baseline": "npm:2.6.4"
+    "@opencode/cli-linux-arm64": "npm:2.6.4"
+    "@opencode/cli-linux-arm64-musl": "npm:2.6.4"
+    "@opencode/cli-linux-x64": "npm:2.6.4"
+    "@opencode/cli-linux-x64-baseline": "npm:2.6.4"
+    "@opencode/cli-linux-x64-baseline-musl": "npm:2.6.4"
+    "@opencode/cli-linux-x64-musl": "npm:2.6.4"
+    "@opencode/cli-windows-arm64": "npm:2.6.4"
+    "@opencode/cli-windows-x64": "npm:2.6.4"
+    "@opencode/cli-windows-x64-baseline": "npm:2.6.4"
   dependenciesMeta:
     "@opencode/cli-darwin-arm64":
       optional: true
@@ -3718,7 +3718,7 @@ __metadata:
   bin:
     opencode: bin/opencode.exe
     opencode2: bin/opencode.exe
-  checksum: 10c1/46dd9e42a313f713bcefc8daace1a44b22ef86fcdbfff4851cd01d66b2815376907da6622fe7147a25d159889f740e821c2ef55014b4fb4bc6e0933ae4e9238f
+  checksum: 10c1/6ba95c6c752419ab9ced3fd35280cc7c6d345e96cfad3ae2220b30bccc4cfc511f2813833fd2b354d9e1a25f00e9fb12cba5322195729064bb81c0ee717bf1b4
   conditions: (os=darwin | os=linux | os=win32) & (cpu=arm64 | cpu=x64)
   languageName: node
   linkType: hard
@@ -19606,7 +19606,7 @@ __metadata:
   dependencies:
     "@dotenvx/dotenvx": "npm:2.38.2"
     "@microsoft/agentrc": "npm:2.0.1-107"
-    "@opencode/cli": "npm:2.6.3"
+    "@opencode/cli": "npm:2.6.4"
     "@swc-node/register": "npm:1.12.1"
     "@swc/core": "npm:1.16.31"
     "@types/node": "npm:26.6.12"
