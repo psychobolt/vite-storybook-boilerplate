@@ -14737,13 +14737,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-html-parser@npm:9.0.17":
-  version: 9.0.17
-  resolution: "node-html-parser@npm:9.0.17"
+"node-html-parser@npm:9.0.18":
+  version: 9.0.18
+  resolution: "node-html-parser@npm:9.0.18"
   dependencies:
     css-select: "npm:^5.1.0"
     entities: "npm:^8.0.0"
-  checksum: 10c1/9bf76f7c2fa6a27d2d102803c51d76f23c1a4166ba685445601bbe4022890866d7180df411ccdfa18e17617f8d2985994e3981c99f3afcdb7708b7f83c5533bc
+  checksum: 10c1/6f414aaae9341bbf23d10da2c9ebe5051b04b187f5f93026aa297fc3b871114575840f10d5702b31db13558c403328b00a29d29dcca244c7a0eeaeab91c3cced
   languageName: node
   linkType: hard
 
@@ -16501,9 +16501,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.43.0":
-  version: 45.43.0
-  resolution: "renovate@npm:45.43.0"
+"renovate@npm:45.43.1":
+  version: 45.43.1
+  resolution: "renovate@npm:45.43.1"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16596,7 +16596,7 @@ __metadata:
     moo: "npm:0.5.3"
     ms: "npm:2.1.3"
     neotraverse: "npm:1.0.2"
-    node-html-parser: "npm:9.0.17"
+    node-html-parser: "npm:9.0.18"
     openpgp: "npm:6.3.3"
     p-all: "npm:5.0.1"
     p-map: "npm:7.1.2"
@@ -16637,7 +16637,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/9ca35e8dba5442920d80a6715a06e0f95089bad6e8d0c5a284bad65f08a24d95fcd6868b9676316c87bb8e361a14730057d23e42ef723b10d147bc88ac30c732
+  checksum: 10c1/b8e5d3a72986aa2b9d16d59b5cace52b57f8a51fbdd46eafdba3adc4a8f385d831a1e848272664c7b8517cc4a5a0569eff4cbc3b29d52214da2d613b780b3619
   languageName: node
   linkType: hard
 
@@ -19618,7 +19618,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.1"
-    renovate: "npm:45.43.0"
+    renovate: "npm:45.43.1"
     semver: "npm:7.8.6"
     skills: "npm:1.11.0"
     svelte-language-server: "npm:0.19.2"
