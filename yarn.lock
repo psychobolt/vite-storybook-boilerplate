@@ -11423,9 +11423,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"got@npm:16.2.0":
-  version: 16.2.0
-  resolution: "got@npm:16.2.0"
+"got@npm:16.3.1":
+  version: 16.3.1
+  resolution: "got@npm:16.3.1"
   dependencies:
     "@sindresorhus/is": "npm:^8.1.0"
     byte-counter: "npm:^0.1.0"
@@ -11437,7 +11437,7 @@ __metadata:
     responselike: "npm:^4.0.2"
     type-fest: "npm:^5.10.0"
     uint8array-extras: "npm:^1.6.0"
-  checksum: 10c1/7590efbff290d0b8e1b770ff94e6fef4c1888399a30789a02466509f7a87398deeb7b3cee51bf7604f76ced5f3f0496d929e37399156681534da40c16251be71
+  checksum: 10c1/e22b55213a15f2b5660ce0c1ba85ba523d14e010c27e9e70b7186bf6113f08eafc7b6d69d1e1fed211b9b400870046027ddf3e5e57ca229698924ba0601e6a75
   languageName: node
   linkType: hard
 
@@ -16526,9 +16526,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.43.6":
-  version: 45.43.6
-  resolution: "renovate@npm:45.43.6"
+"renovate@npm:45.43.7":
+  version: 45.43.7
+  resolution: "renovate@npm:45.43.7"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16603,7 +16603,7 @@ __metadata:
     glob: "npm:14.0.9"
     global-agent: "npm:3.0.0"
     google-auth-library: "npm:11.4.0"
-    got: "npm:16.2.0"
+    got: "npm:16.3.1"
     graph-data-structure: "npm:4.5.0"
     handlebars: "npm:4.7.10"
     ignore: "npm:7.0.17"
@@ -16662,7 +16662,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/afba255220a233b59868a8ffb1666514eee45d7759947e89b8774a8ae7a0c1658f88f9ac09ae82484427a06476080a9e8a7279c6d6fb98bed97b7c30b4a7d7bd
+  checksum: 10c1/7efe4a7e77934fa9f89a0e2e767b10963e9b5236f93e582582f42fe8476538da83613948b1a95d8ca6831b1e748469fde587331e7bfa64324fbfb3eacc80ede5
   languageName: node
   linkType: hard
 
@@ -19643,7 +19643,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.1"
-    renovate: "npm:45.43.6"
+    renovate: "npm:45.43.7"
     semver: "npm:7.8.6"
     skills: "npm:1.11.0"
     svelte-language-server: "npm:0.19.2"
