@@ -961,7 +961,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/vite-plugin@npm:1.72.3":
+"@cloudflare/vite-plugin@npm:1.72.3, @cloudflare/vite-plugin@npm:^1.50.0":
   version: 1.72.3
   resolution: "@cloudflare/vite-plugin@npm:1.72.3"
   dependencies:
@@ -1047,7 +1047,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/workers-types@npm:5.20261210.1, @cloudflare/workers-types@npm:^5.20260925.1":
+"@cloudflare/workers-types@npm:5.20261210.1":
   version: 5.20261210.1
   resolution: "@cloudflare/workers-types@npm:5.20261210.1"
   checksum: 10c1/d400130e73faa267f08e77a7a64da16f77c271c250ab7480afad9b1c324c47a8da388422ee4af7097d807bebebee318ecf419673bcb5ca95d626f8d98f0478aa
@@ -5560,16 +5560,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sveltejs/adapter-cloudflare@npm:8.0.2":
-  version: 8.0.2
-  resolution: "@sveltejs/adapter-cloudflare@npm:8.0.2"
+"@sveltejs/adapter-cloudflare@npm:8.0.4":
+  version: 8.0.4
+  resolution: "@sveltejs/adapter-cloudflare@npm:8.0.4"
   dependencies:
-    "@cloudflare/workers-types": "npm:^5.20260925.1"
+    "@cloudflare/vite-plugin": "npm:^1.50.0"
     "@rolldown/pluginutils": "npm:^1.0.1"
+    magic-string: "npm:^1.4.1"
   peerDependencies:
     "@sveltejs/kit": ^3.0.0-next.0
     wrangler: ^4.118.0
-  checksum: 10c1/4c6eb55dab040c9598a00e5892bd445c83b4ce37cadd7797ebe9d9de2c68efabc9d77e6c616d75e6ec1d52d26ea5d86d075e655f2e06aa6fae2b592d434ccaa3
+  checksum: 10c1/854dbb0d8c364dbee24cb979a475ca15b24820e4b8314b21598d3f0e33cd8d71830cb6d32cbb6cb8d7e537901c4db41d86d34e93a36c4baa2ae1bb79d92f6905
   languageName: node
   linkType: hard
 
@@ -13327,6 +13328,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"magic-string@npm:^1.4.1":
+  version: 1.5.1
+  resolution: "magic-string@npm:1.5.1"
+  dependencies:
+    "@jridgewell/sourcemap-codec": "npm:^1.6.0"
+  checksum: 10c1/6d23e3d5407107a6433557a2c0637d0e9ce2d1a62c136a3e10be5cb5dc61f1c1fa17fcfea4adab03280fa7e03ca80c81ae301f7c65ca07f7c305f8b0b2468ab6
+  languageName: node
+  linkType: hard
+
 "magicast@npm:^0.5.5":
   version: 0.5.5
   resolution: "magicast@npm:0.5.5"
@@ -18358,7 +18368,7 @@ __metadata:
     "@eslint/js": "npm:10.0.1"
     "@fontsource/fira-mono": "npm:5.3.1"
     "@neoconfetti/svelte": "npm:2.2.2"
-    "@sveltejs/adapter-cloudflare": "npm:8.0.2"
+    "@sveltejs/adapter-cloudflare": "npm:8.0.4"
     "@sveltejs/adapter-vercel": "npm:7.0.5"
     "@sveltejs/kit": "npm:3.5.3"
     "@sveltejs/mcp": "npm:0.1.31"
