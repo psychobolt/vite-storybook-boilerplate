@@ -7773,10 +7773,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"boolbase@npm:^1.0.0":
-  version: 1.0.0
-  resolution: "boolbase@npm:1.0.0"
-  checksum: 10c1/86a836f0ba5974b14175b4a4aeae239d2346c3226cc7046b292c37957610edf215204c7218d54df72130fef0b206426fc0a364e52fe06f7ec53f4bcc9e1e2e3a
+"boolbase@npm:^2.0.0":
+  version: 2.0.0
+  resolution: "boolbase@npm:2.0.0"
+  checksum: 10c1/ea66cd225e39aab05f43edd7bca17f12fff7786ff8307d0c7174be59a7510b39447dbe1623ab4201c9a11810a8f552baaab4cb6aa022865ed0d0af37cc4e54e0
   languageName: node
   linkType: hard
 
@@ -8754,16 +8754,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"css-select@npm:^5.1.0":
-  version: 5.2.2
-  resolution: "css-select@npm:5.2.2"
+"css-select@npm:^7.0.0":
+  version: 7.0.0
+  resolution: "css-select@npm:7.0.0"
   dependencies:
-    boolbase: "npm:^1.0.0"
-    css-what: "npm:^6.1.0"
-    domhandler: "npm:^5.0.2"
-    domutils: "npm:^3.0.1"
-    nth-check: "npm:^2.0.1"
-  checksum: 10c1/60e0ca0866968a3b35ca74abdc4462f4af2d330fa7201ae214f1c911461ae66f3319536d61bebec6548c2935698c6c428082eb15cfc139ce04e26d9212acba45
+    boolbase: "npm:^2.0.0"
+    css-what: "npm:^8.0.0"
+    domhandler: "npm:^6.0.1"
+    domutils: "npm:^4.0.2"
+    nth-check: "npm:^3.0.1"
+  checksum: 10c1/722832f92626f8d02cbc9b9f73738cb678d841c3b6afaf6840e8948b7b5267fe84c4a310bfa9a626e6b707fb753ae11022d0028e20c65137a8fd2b2a57671e78
   languageName: node
   linkType: hard
 
@@ -8788,10 +8788,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"css-what@npm:^6.1.0":
-  version: 6.2.2
-  resolution: "css-what@npm:6.2.2"
-  checksum: 10c1/6d614954dbf9d24662fe70e1dd363c818b716ecdc73032d0845e45f29bc8954e90c8a022ebc1876cc0a213e140b2786631dd63ac4ddd226a82612656e18ceda1
+"css-what@npm:^8.0.0":
+  version: 8.1.0
+  resolution: "css-what@npm:8.1.0"
+  checksum: 10c1/6b899a61bdb7737ff6cf9e3a388f6e6e66658f0a19682404ce1dd734e9f50707e9308bf71b9324ded45e72308463af143c11c1dab6126892ff1e7e0c9961987c
   languageName: node
   linkType: hard
 
@@ -9141,41 +9141,41 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dom-serializer@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "dom-serializer@npm:2.0.0"
+"dom-serializer@npm:^3.2.0":
+  version: 3.2.0
+  resolution: "dom-serializer@npm:3.2.0"
   dependencies:
-    domelementtype: "npm:^2.3.0"
-    domhandler: "npm:^5.0.2"
-    entities: "npm:^4.2.0"
-  checksum: 10c1/bbb48f4cf948d15ecd1943b96eabd3c07be2709d18189a4e9f525f087cd8be246f93a48e5213cc429d1b25b2268e8968ac2f1cc81f40f2948a237ea9edbb0dca
+    domelementtype: "npm:^3.0.0"
+    domhandler: "npm:^6.0.0"
+    entities: "npm:^9.0.0"
+  checksum: 10c1/4f0177fe0fe2c989b26882f3166de5dc1d3cbcb4211eedb8c3205ab575a756e112ab727813fbe0d708f99f98a6861b82243b7cff29e3bbd7daa190d3f972cfae
   languageName: node
   linkType: hard
 
-"domelementtype@npm:^2.3.0":
-  version: 2.3.0
-  resolution: "domelementtype@npm:2.3.0"
-  checksum: 10c1/28bafccd3cbddd3bdd8d56ee6a9ce0aac1fc9a06c748591a07e10799c4b65a2eec99f82a38543e20a87877fa33d82d1b8cd201a0ab30dbbc138f01df7258dcda
+"domelementtype@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "domelementtype@npm:3.0.0"
+  checksum: 10c1/5a5cc84dccd7a658f29cf878dc17902af8d3547e25e5acdafa435f26c94bad50f0ea0fd5b616b5f84a6f40db6b16f1da3e63e9c3aaca7e9b8a2f5a3faadf567e
   languageName: node
   linkType: hard
 
-"domhandler@npm:^5.0.2, domhandler@npm:^5.0.3":
-  version: 5.0.3
-  resolution: "domhandler@npm:5.0.3"
+"domhandler@npm:^6.0.0, domhandler@npm:^6.0.1":
+  version: 6.0.1
+  resolution: "domhandler@npm:6.0.1"
   dependencies:
-    domelementtype: "npm:^2.3.0"
-  checksum: 10c1/197597130e2cfd50677f1732e63c68bfb1fcc29d4533c075e956feab32cd019bae174334502680f13244e3ba5f1cc009750e69427f26315f38530e5c4ed5b7cb
+    domelementtype: "npm:^3.0.0"
+  checksum: 10c1/c48c0e3f4e84b289e77e477c46cd1521750d46f16b93171d43ef33bd125834fb019178f0cf773155819cb426eecf07c7ac56cac9ddf09c3704e8446865ff7c44
   languageName: node
   linkType: hard
 
-"domutils@npm:^3.0.1":
-  version: 3.2.2
-  resolution: "domutils@npm:3.2.2"
+"domutils@npm:^4.0.2":
+  version: 4.1.2
+  resolution: "domutils@npm:4.1.2"
   dependencies:
-    dom-serializer: "npm:^2.0.0"
-    domelementtype: "npm:^2.3.0"
-    domhandler: "npm:^5.0.3"
-  checksum: 10c1/baacbea0a4449be3010a735b8ee9621c52fbbb5644d884af11df483a197bd246dbe6b9d4519d6a6e7e1c9c9ea5fa5a12ccec09b537b9e31db2ae6e98406ac160
+    dom-serializer: "npm:^3.2.0"
+    domelementtype: "npm:^3.0.0"
+    domhandler: "npm:^6.0.0"
+  checksum: 10c1/d40d12de2a352851bdba0ae741859cbe3005331a3437f9a3f6dcfa1be6f9962e2d7995696b2cdc03f5e6558573f59e3fca2979b9f8f7ba58aefae8b8f61778a0
   languageName: node
   linkType: hard
 
@@ -9364,17 +9364,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"entities@npm:^4.2.0":
-  version: 4.5.0
-  resolution: "entities@npm:4.5.0"
-  checksum: 10c1/24059b063edf437546a1764aa06a86d1e6e9263e16783dd8309861817a386aa61aeeed780a752d28e307b72d4521349934f25824472d27419e1a3ee7f6933b41
-  languageName: node
-  linkType: hard
-
 "entities@npm:^8.0.0, entities@npm:^8.1.0":
   version: 8.1.0
   resolution: "entities@npm:8.1.0"
   checksum: 10c1/511eb47ff58642273770f94b9d84ad78e786896be5f3c6c5b46fee661165bfc40bfea38cfc391bc81044fdae7d200f26c5fec447231246ed3930a1d88660f751
+  languageName: node
+  linkType: hard
+
+"entities@npm:^9.0.0":
+  version: 9.0.0
+  resolution: "entities@npm:9.0.0"
+  checksum: 10c1/411430e672748d1d40122d62560aa83743686cede4e668189d4419312f5c26cec7a3b31af22d476a7f2b42d7992e4cee0a64ce5663f7a6d3e09d5aecfa67db65
   languageName: node
   linkType: hard
 
@@ -14762,13 +14762,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-html-parser@npm:9.0.18":
-  version: 9.0.18
-  resolution: "node-html-parser@npm:9.0.18"
+"node-html-parser@npm:9.0.20":
+  version: 9.0.20
+  resolution: "node-html-parser@npm:9.0.20"
   dependencies:
-    css-select: "npm:^5.1.0"
+    css-select: "npm:^7.0.0"
     entities: "npm:^8.0.0"
-  checksum: 10c1/6f414aaae9341bbf23d10da2c9ebe5051b04b187f5f93026aa297fc3b871114575840f10d5702b31db13558c403328b00a29d29dcca244c7a0eeaeab91c3cced
+  checksum: 10c1/5f0a7cb9438947a9ac5cf18434c4b7d5cb3995dc75dbe492851219ee17910173d9d6e903d9ec927986527100878fac88a102220ccd50ee72de106b34976f10c9
   languageName: node
   linkType: hard
 
@@ -14884,12 +14884,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nth-check@npm:^2.0.1":
-  version: 2.1.1
-  resolution: "nth-check@npm:2.1.1"
+"nth-check@npm:^3.0.1":
+  version: 3.0.1
+  resolution: "nth-check@npm:3.0.1"
   dependencies:
-    boolbase: "npm:^1.0.0"
-  checksum: 10c1/e2dac5dfcf87d5645c033aa994a9c06c4dc2abc79f3a845b1e36a4887df5c27b015a705e822716c14d12204dcae45dee2408cb6d97801eaebcb2416f8bedb9d1
+    boolbase: "npm:^2.0.0"
+  checksum: 10c1/05a050cc1d343082f45d533fdfcff4051730d34dca7074df169db06be81fd8aeff641d51840e56bcd637007b5f6e6f4c7c6b27820493b02b6efae1f5b283d18b
   languageName: node
   linkType: hard
 
@@ -16526,9 +16526,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.43.3":
-  version: 45.43.3
-  resolution: "renovate@npm:45.43.3"
+"renovate@npm:45.43.4":
+  version: 45.43.4
+  resolution: "renovate@npm:45.43.4"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16621,7 +16621,7 @@ __metadata:
     moo: "npm:0.5.3"
     ms: "npm:2.1.3"
     neotraverse: "npm:1.0.2"
-    node-html-parser: "npm:9.0.18"
+    node-html-parser: "npm:9.0.20"
     openpgp: "npm:6.3.3"
     p-all: "npm:5.0.1"
     p-map: "npm:7.1.2"
@@ -16662,7 +16662,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/84e00369df9316d209351ba11f2810413d28e1e8d8dd7bd8f5810de9da826198227604ec5f18737348f24ade3c59cccfc43497109c9060a2d9b6ada79bb393a8
+  checksum: 10c1/f1ec402d4c2479a3e34b42ddee5c24812618cfca761457b4d6267104f59d2d02cff5f03a6bae8b898b0b9b2c64bd4f81c7fb9d704f67b2c70fede75fd3918b2e
   languageName: node
   linkType: hard
 
@@ -19643,7 +19643,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.1"
-    renovate: "npm:45.43.3"
+    renovate: "npm:45.43.4"
     semver: "npm:7.8.6"
     skills: "npm:1.11.0"
     svelte-language-server: "npm:0.19.2"
