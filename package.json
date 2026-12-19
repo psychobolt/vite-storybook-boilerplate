@@ -50,7 +50,7 @@
     "skills": "1.11.0",
     "svelte-language-server": "0.19.2",
     "turbo": "2.11.17",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   },
   "dependenciesMeta": {
     "@opencode/cli": {
