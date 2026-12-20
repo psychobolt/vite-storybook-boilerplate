@@ -14223,13 +14223,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:11.0.12":
-  version: 11.0.12
-  resolution: "minimatch@npm:11.0.12"
+"minimatch@npm:11.0.13, minimatch@npm:^11.0.0, minimatch@npm:^11.0.1, minimatch@npm:^11.0.2, minimatch@npm:^11.0.5, minimatch@npm:^11.0.8, minimatch@npm:~11.0.10":
+  version: 11.0.13
+  resolution: "minimatch@npm:11.0.13"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
     brace-expansion: "npm:^5.0.12"
-  checksum: 10c1/0c2ee01ab6516e704a8c3ed56d4a81698f8fd5b804d09145b4bedb36d963a66a22f6048b005609f6a0aec337ad0523c4ba8fd1fcd3924973185becf274560316
+  checksum: 10c1/cd3053900a9d842905c0d8842827ff705758e2d5067a67aba4bd9f868b2a5ba79db9ff6fbbf61ceaa65ae5d4ae48ea15aadb998f6f7ebd814c6660af0ff2a828
   languageName: node
   linkType: hard
 
@@ -14248,16 +14248,6 @@ __metadata:
   dependencies:
     brace-expansion: "npm:^5.0.8"
   checksum: 10c1/389ee4a7ea392087d2d7d8f3e4e627ea15c113d0cf067678382782b9acbbe8faebf848f5a2e8ee798cd509f40583538a377cf3ea978610e0f206061f31a6ac9f
-  languageName: node
-  linkType: hard
-
-"minimatch@npm:^11.0.0, minimatch@npm:^11.0.1, minimatch@npm:^11.0.2, minimatch@npm:^11.0.5, minimatch@npm:^11.0.8, minimatch@npm:~11.0.10":
-  version: 11.0.13
-  resolution: "minimatch@npm:11.0.13"
-  dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
-    brace-expansion: "npm:^5.0.12"
-  checksum: 10c1/cd3053900a9d842905c0d8842827ff705758e2d5067a67aba4bd9f868b2a5ba79db9ff6fbbf61ceaa65ae5d4ae48ea15aadb998f6f7ebd814c6660af0ff2a828
   languageName: node
   linkType: hard
 
@@ -16519,9 +16509,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.44.0":
-  version: 45.44.0
-  resolution: "renovate@npm:45.44.0"
+"renovate@npm:45.44.1":
+  version: 45.44.1
+  resolution: "renovate@npm:45.44.1"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16610,7 +16600,7 @@ __metadata:
     luxon: "npm:3.7.2"
     markdown-it: "npm:15.0.3"
     markdown-table: "npm:3.1.0"
-    minimatch: "npm:11.0.12"
+    minimatch: "npm:11.0.13"
     moo: "npm:0.5.3"
     ms: "npm:2.1.3"
     neotraverse: "npm:1.0.2"
@@ -16638,7 +16628,7 @@ __metadata:
     slugify: "npm:1.6.9"
     source-map-support: "npm:0.5.21"
     strip-json-comments: "npm:5.1.0"
-    tar: "npm:8.1.7"
+    tar: "npm:8.1.8"
     toml-eslint-parser: "npm:1.0.3"
     upath: "npm:3.0.8"
     url-join: "npm:6.0.0"
@@ -16655,7 +16645,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/ccdfb6a0a1860ef66123a9c1c9ec84de4e6f191b5e32b6ee01341c1b5e3fafeed5f1c7e928276bb6397083a86e2eb2686143f2cfbbf4f4968e199da5e275eba0
+  checksum: 10c1/6c5cf0af9643191cefc11633c4a97495d3d9f33eb65c114e35b18cbed31c76b860c7e9727bca16150333f3edfd51643d0cd9d1a178988ae2e08ec79940f6a312
   languageName: node
   linkType: hard
 
@@ -18534,10 +18524,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:8.1.7":
-  version: 8.1.7
-  resolution: "tar@npm:8.1.7"
-  checksum: 10c1/5542b8d09da74dfba8e012bfbbcb11a9c3e37b0f90054e226c9ba8dd2ec2238dbf79c369331336d39e6f405c919ea814938d3296eb35f16223b046dca265bf4a
+"tar@npm:8.1.8, tar@npm:^8.0.2, tar@npm:^8.1.5":
+  version: 8.1.8
+  resolution: "tar@npm:8.1.8"
+  checksum: 10c1/4e5d55527e6584267bad8f646d35a95329470db1fc85308ff2f605beec8e55d23781cdbb0dd4aed46eb899e981c3721ad1955e2167e8745f69a600ef6e3804eb
   languageName: node
   linkType: hard
 
@@ -18551,13 +18541,6 @@ __metadata:
     minizlib: "npm:^3.1.0"
     yallist: "npm:^5.0.0"
   checksum: 10c1/8766572c2de4ed88909a1e28d80b881287792699ce3432e5a577e27be9ec72e93ddf68266e2e8971bab27340b17a09db4ea390432e1905cb4313c3624926aa0a
-  languageName: node
-  linkType: hard
-
-"tar@npm:^8.0.2, tar@npm:^8.1.5":
-  version: 8.1.8
-  resolution: "tar@npm:8.1.8"
-  checksum: 10c1/4e5d55527e6584267bad8f646d35a95329470db1fc85308ff2f605beec8e55d23781cdbb0dd4aed46eb899e981c3721ad1955e2167e8745f69a600ef6e3804eb
   languageName: node
   linkType: hard
 
@@ -19635,7 +19618,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.1"
-    renovate: "npm:45.44.0"
+    renovate: "npm:45.44.1"
     semver: "npm:7.8.6"
     skills: "npm:1.11.0"
     svelte-language-server: "npm:0.19.2"
