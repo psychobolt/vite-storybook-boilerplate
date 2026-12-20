@@ -8521,7 +8521,7 @@ __metadata:
     prettier-plugin-sh: "npm:0.20.2"
     react: "npm:19.3.1"
     react-dom: "npm:19.3.1"
-    rimraf: "npm:6.1.5"
+    rimraf: "npm:6.1.6"
     sass: "npm:2.2.0"
     sirv: "npm:3.0.2"
     storybook: "npm:10.6.11"
@@ -11251,7 +11251,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:15.0.9, glob@npm:^15.0.3":
+"glob@npm:15.0.9, glob@npm:^15.0.9":
   version: 15.0.9
   resolution: "glob@npm:15.0.9"
   dependencies:
@@ -16810,15 +16810,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rimraf@npm:6.1.5":
-  version: 6.1.5
-  resolution: "rimraf@npm:6.1.5"
+"rimraf@npm:6.1.6":
+  version: 6.1.6
+  resolution: "rimraf@npm:6.1.6"
   dependencies:
-    glob: "npm:^15.0.3"
+    glob: "npm:^15.0.9"
     package-json-from-dist: "npm:^1.0.1"
   bin:
     rimraf: dist/esm/bin.mjs
-  checksum: 10c1/027ec8fd08fddc7be30d3540d8e290b2552ba5bd0c140e62d1f1ec9490524d11328eacc4817fb3813048bebdd123e5bd5571df497b554471454929385981c4b3
+  checksum: 10c1/6f44b3abee1fc89246fb8626358bb97fc4c6932e06a181485903137e8ec4ed91168b944cad3a691ae5fb21dbe38a6816e9ead686e8041b6e0dad917a3c533723
   languageName: node
   linkType: hard
 
