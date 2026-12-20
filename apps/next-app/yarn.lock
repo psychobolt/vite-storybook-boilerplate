@@ -3899,7 +3899,7 @@ __metadata:
     eslint-plugin-storybook: "npm:10.6.11"
     glob-to-regexp: "npm:0.4.1"
     jiti: "npm:2.7.0"
-    lint-staged: "npm:17.7.0"
+    lint-staged: "npm:17.7.1"
     lodash: "npm:4.18.1"
     neostandard: "npm:0.14.2"
     open: "npm:11.0.4"
@@ -6848,9 +6848,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lint-staged@npm:17.7.0":
-  version: 17.7.0
-  resolution: "lint-staged@npm:17.7.0"
+"lint-staged@npm:17.7.1":
+  version: 17.7.1
+  resolution: "lint-staged@npm:17.7.1"
   dependencies:
     picomatch: "npm:^4.0.7"
     string-argv: "npm:^0.4.0"
@@ -6861,7 +6861,7 @@ __metadata:
       optional: true
   bin:
     lint-staged: bin/lint-staged.js
-  checksum: 10c1/1f297710a24eff156b3fae2385dbc4e0e7e8fdd6b1aa48da0e2b81698c217297a4e1fb5d9b4343be57ce4da0492cff1430a547e2003e527f4192088e5e0cab9f
+  checksum: 10c1/ef85fdd62165b8c1d12ba23437a43a1049a41608f6405dbfcba7e9e14effb4c455cf356f1fd7250548c4e3577b5c5b658fce957f23974ad2a78fc0eacbfe2318
   languageName: node
   linkType: hard
 
