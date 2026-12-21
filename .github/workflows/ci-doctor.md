@@ -52,8 +52,6 @@ safe-outputs:
     draft: false
     branch-prefix: fix/
     preserve-branch-name: true
-    allowed-branches:
-      - fix/${{ github.ref_name }}
     base-branch: ${{ github.ref_name }}
     fallback-as-issue: false
 steps:
