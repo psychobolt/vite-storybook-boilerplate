@@ -5568,16 +5568,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sveltejs/vite-plugin-svelte@npm:7.3.3":
-  version: 7.3.3
-  resolution: "@sveltejs/vite-plugin-svelte@npm:7.3.3"
+"@sveltejs/vite-plugin-svelte@npm:7.4.0":
+  version: 7.4.0
+  resolution: "@sveltejs/vite-plugin-svelte@npm:7.4.0"
   dependencies:
     obug: "npm:^3.0.0"
     vitefu: "npm:^1.1.2"
   peerDependencies:
     svelte: ^5.46.4
     vite: ^8.0.0-beta.7 || ^8.0.0
-  checksum: 10c1/bbf0718ab40d3e5fbeccfbe36ad039416d8a5e4ae5434cbcd50287721f395034d5429ddca84526b47a7e26434ccafc0d30df0890d89c4b9e0dfaeaef003c7606
+  checksum: 10c1/b461fc890ca4511818718803c2ae194d27c884bf2b0c8b625aa0dd2f49063095406ae1da4a69f6cca0f0f0d5c1c517a34bf885d7743f0575f428c3f28a94582c
   languageName: node
   linkType: hard
 
@@ -18301,7 +18301,7 @@ __metadata:
     "@sveltejs/adapter-vercel": "npm:7.0.5"
     "@sveltejs/kit": "npm:3.5.3"
     "@sveltejs/mcp": "npm:0.1.31"
-    "@sveltejs/vite-plugin-svelte": "npm:7.3.3"
+    "@sveltejs/vite-plugin-svelte": "npm:7.4.0"
     "@types/eslint": "npm:9.6.1"
     "@types/eslint-config-prettier": "npm:10.1.8"
     "@types/node": "npm:26.6.12"
