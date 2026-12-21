@@ -11271,10 +11271,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"globals@npm:17.15.0, globals@npm:^17.14.0":
-  version: 17.15.0
-  resolution: "globals@npm:17.15.0"
-  checksum: 10c1/8c62bfb82d023e383edd6f17091b1c1c701409e3e62a93955655375fd360797de222bca9fd53e3e6e56d7f8f747e7214c2e2bf130ffc3fbe56760f6739404499
+"globals@npm:17.15.1, globals@npm:^17.14.0":
+  version: 17.15.1
+  resolution: "globals@npm:17.15.1"
+  checksum: 10c1/a76f0b3dc5d8f342177efdf2321362cb450f26bea60e297369f46dbb29d03b47ec1f6ee8ef90fe1b5ab4e6455e8994126027e41b1c645355d0f02e0ddec0be85
   languageName: node
   linkType: hard
 
@@ -18310,7 +18310,7 @@ __metadata:
     eslint: "npm:10.17.0"
     eslint-config-prettier: "npm:10.2.0"
     eslint-plugin-svelte: "npm:3.24.1"
-    globals: "npm:17.15.0"
+    globals: "npm:17.15.1"
     html-ui: "workspace:*"
     postcss: "npm:8.5.35"
     postcss-scss: "npm:4.0.9"
