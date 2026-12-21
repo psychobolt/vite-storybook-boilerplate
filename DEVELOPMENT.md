@@ -5,7 +5,7 @@
 ### Local environment setup
 
 1. Install the latest v24 (Krypton) node (https://nodejs.org/en/download) from a package manager or installer
-2. Enable corepack `corepack enable` or setup Yarn manually (https://yarnpkg.com/getting-started/install)
+2. Enable corepack `corepack enable` or setup global Yarn manually (https://yarnpkg.com/getting-started/install). This project also ships `.yarn/releases/yarn-*.cjs` and can be executed with `corepack yarn [command]` or `node .yarn/releases/yarn-*.cjs [command]`
 3. Run command `yarn install` in the your project directory to bootstrap your workspace
 4. Download and install [Visual Studio Code](https://code.visualstudio.com/)
 5. Open your project in VSCode with latest v24 (Krypton) node (e.g. `nvm use 24 && code ./vite-storybook-boilerplate`)
