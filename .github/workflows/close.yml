@@ -1,0 +1,57 @@
+on:
+  pull_request:
+    types: [closed]
+
+permissions: {}
+
+jobs:
+  close:
+    if: >-
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      startsWith(github.head_ref, 'renovate/')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    concurrency:
+      group: doctor-${{ github.head_ref }}
+      cancel-in-progress: true
+    steps:
+      - name: Get token
+        id: get_token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ secrets.BOT_APP_CLIENT_ID }}
+          private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+      - name: Find and Close Fix PRs
+        if: github.event.pull_request.user.login == format('{0}[bot]', steps.get_token.outputs.app-slug)
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          github-token: ${{ steps.get_token.outputs.token }}
+          script: |
+            const {
+              repo,
+              payload: {
+                repository: { full_name },
+                pull_request: {
+                  head: { ref },
+                  user: { login }
+                }
+              }
+            } = context;
+            const fixRef = `fix/${ref}`;
+            const pulls = await github.paginate(github.rest.pulls.list, {
+              ...repo,
+              head: `${repo.owner}:${fixRef}`
+            });
+            const matches = pulls.filter(({ head, user }) =>
+              head.repo?.full_name === full_name && user?.login === login
+            );
+            await Promise.all(
+              matches.map(({ number }) =>
+                github.rest.pulls.update({ ...repo, pull_number: number, state: 'closed' })
+              )
+            );
+            if (matches.length && pulls.length === matches.length) {
+              await github.rest.git.deleteRef({ ...repo, ref: `heads/${fixRef}` });
+            }

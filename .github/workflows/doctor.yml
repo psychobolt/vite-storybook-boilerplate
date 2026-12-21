@@ -1,0 +1,195 @@
+name: doctor
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        type: number
+      run_attempt:
+        type: number
+      run_sha:
+        type: string
+      pr_number:
+        type: number
+
+permissions:
+  actions: read
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: doctor-${{ github.ref_name }}
+  cancel-in-progress: ${{ !startsWith(github.ref_name, 'renovate/') }}
+
+jobs:
+  route:
+    if: github.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      REF_NAME: ${{ github.ref_name }}
+    outputs:
+      run_id: >-
+        ${{ steps.failed_jobs.outputs.failed_jobs != '' && (steps.latest_status.outputs.run_id || inputs.run_id) || '' }}
+      run_attempt: >-
+        ${{ steps.failed_jobs.outputs.failed_jobs != '' &&
+            (steps.latest_status.outputs.run_attempt || inputs.run_attempt || steps.run_metadata.outputs.run_attempt) || '' }}
+      fix_checked: ${{ steps.fix.outcome == 'success' }}
+      fix_sha: ${{ steps.fix.outputs.sha }}
+      failed_jobs: ${{ steps.failed_jobs.outputs.failed_jobs }}
+      needs_rebase: >-
+        ${{ steps.fix.outputs.sha != '' && steps.fix.outputs.parent_sha != github.sha && 'true' || '' }}
+      pr_number: ${{ steps.verify_pr.outputs.pr_number }}
+    steps:
+      - name: Fetch latest CI status
+        id: latest_status
+        if: ${{ !join(inputs.*, '') }}
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          script: |
+            const { repo, sha } = context;
+            const { REF_NAME } = process.env;
+            const [run] = (await Promise.all(['status.yml', 'ci.yml'].map(workflow_id =>
+              github.paginate(github.rest.actions.listWorkflowRuns, {
+                ...repo,
+                workflow_id,
+                branch: REF_NAME,
+                head_sha: sha,
+                status: 'completed'
+              })
+            )))
+              .flat()
+              .filter(({ head_repository }) => head_repository?.full_name === `${repo.owner}/${repo.repo}`)
+              .sort((a, b) => Date.parse(b.created_at) - Date.parse(a.created_at) || b.id - a.id);
+            if (!run) return;
+            const { id, run_attempt, conclusion } = run;
+            core.setOutput('run_id', id);
+            core.setOutput('run_attempt', run_attempt);
+            core.setOutput('status', conclusion);
+      - name: Fetch run metadata
+        id: run_metadata
+        if: inputs.run_id && (!inputs.run_attempt || !inputs.run_sha)
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        env:
+          RUN_ID: ${{ inputs.run_id }}
+          RUN_ATTEMPT: ${{ inputs.run_attempt || '' }}
+        with:
+          script: |
+            const { repo } = context;
+            const { RUN_ID, RUN_ATTEMPT } = process.env;
+            const { getWorkflowRun, getWorkflowRunAttempt } = github.rest.actions;
+            const { data: { run_attempt, head_sha } } = RUN_ATTEMPT
+              ? await getWorkflowRunAttempt({ ...repo, run_id: Number(RUN_ID), attempt_number: Number(RUN_ATTEMPT) })
+              : await getWorkflowRun({ ...repo, run_id: Number(RUN_ID) });
+            core.setOutput('run_attempt', run_attempt);
+            core.setOutput('run_sha', head_sha);
+      - name: Reject invalid SHA
+        if: >-
+          join(inputs.*, '') &&
+          (inputs.run_sha || steps.run_metadata.outputs.run_sha) != github.sha
+        run: exit 1
+      - name: Verify the pull request head
+        id: verify_pr
+        if: inputs.pr_number
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        env:
+          PR_NUMBER: ${{ inputs.pr_number || '' }}
+        with:
+          script: |
+            const { repo, sha } = context;
+            const { REF_NAME, PR_NUMBER } = process.env;
+            let data;
+            try {
+              ({ data } = await github.rest.pulls.get({ ...repo, pull_number: Number(PR_NUMBER) }));
+            } catch (error) {
+              if (error.status === 404) return;
+              throw error;
+            }
+            const { state, head, base, number } = data;
+            const full_name = `${repo.owner}/${repo.repo}`;
+            const matches = state === 'open' && head.repo?.full_name === full_name &&
+              base.repo?.full_name === full_name && head.ref === REF_NAME && head.sha === sha;
+            core.setOutput('pr_number', matches ? number : '');
+      - name: Get failed job details
+        id: failed_jobs
+        if: >-
+          (!inputs.pr_number || steps.verify_pr.outputs.pr_number != '') &&
+          (join(inputs.*, '') ||
+           (steps.latest_status.outputs.run_id != '' && steps.latest_status.outputs.status == 'failure'))
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        env:
+          RUN_ID: ${{ steps.latest_status.outputs.run_id || inputs.run_id }}
+          RUN_ATTEMPT: ${{ steps.latest_status.outputs.run_attempt || inputs.run_attempt || steps.run_metadata.outputs.run_attempt }}
+        with:
+          script: |
+            const { repo } = context;
+            const { RUN_ID, RUN_ATTEMPT } = process.env;
+            const failedJobs = (await github.paginate(github.rest.actions.listJobsForWorkflowRunAttempt, {
+              ...repo,
+              run_id: Number(RUN_ID),
+              attempt_number: Number(RUN_ATTEMPT)
+            })).flatMap(({ conclusion, id, name, html_url = null, steps = null }) =>
+              conclusion === 'failure' ? [{ id, name, url: html_url, steps }] : []
+            );
+            if (failedJobs.length) {
+              const failedCI = failedJobs.some(({ name }) => name === 'ci' || name.startsWith('ci / '));
+              core.setOutput('failed_jobs', failedCI ? failedJobs.filter(({ name }) => name !== 'finish') : failedJobs);
+            }
+      - name: Find the fix commit
+        id: fix
+        if: >-
+          steps.latest_status.outcome == 'success' ||
+          steps.failed_jobs.outputs.failed_jobs != ''
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          script: |
+            try {
+              const branch = `fix/${process.env.REF_NAME}`;
+              const { data: { name, commit: { sha, parents } } } = await github.rest.repos.getBranch({
+                ...context.repo,
+                branch
+              });
+              if (name !== branch) return;
+              core.setOutput('sha', sha);
+              core.setOutput('parent_sha', parents.length === 1 ? parents[0].sha : '');
+            } catch (error) {
+              if (error.status === 404) return;
+              throw error;
+            }
+
+  diagnose:
+    needs: route
+    if: >-
+      needs.route.outputs.fix_checked == 'true' && needs.route.outputs.run_id != '' && needs.route.outputs.fix_sha == ''
+    permissions:
+      actions: read
+      checks: read
+      contents: write
+      id-token: write
+      issues: write
+      pull-requests: write
+    uses: ./.github/workflows/ci-doctor.lock.yml
+    with:
+      pr_number: ${{ needs.route.outputs.pr_number }}
+      run_id: ${{ needs.route.outputs.run_id }}
+      run_attempt: ${{ needs.route.outputs.run_attempt }}
+      failed_jobs: ${{ needs.route.outputs.failed_jobs }}
+    secrets: inherit
+
+  rebase:
+    needs: route
+    if: needs.route.outputs.needs_rebase == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    steps:
+      - uses: benc-uk/workflow-dispatch@d004979be141727c7a17c28f603e2facc40d0855 # v1.3.3
+        with:
+          workflow: sync.yml
+          ref: ${{ format('fix/{0}', github.ref_name) }}
+          inputs: >-
+            {
+              "mode": "rebase",
+              "base_ref": ${{ toJSON(github.ref_name) }}
+            }
