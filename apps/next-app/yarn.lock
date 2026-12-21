@@ -6970,11 +6970,11 @@ __metadata:
   linkType: hard
 
 "magic-string@npm:^1.4.5":
-  version: 1.5.1
-  resolution: "magic-string@npm:1.5.1"
+  version: 1.5.2
+  resolution: "magic-string@npm:1.5.2"
   dependencies:
     "@jridgewell/sourcemap-codec": "npm:^1.6.0"
-  checksum: 10c1/6d23e3d5407107a6433557a2c0637d0e9ce2d1a62c136a3e10be5cb5dc61f1c1fa17fcfea4adab03280fa7e03ca80c81ae301f7c65ca07f7c305f8b0b2468ab6
+  checksum: 10c1/df6bdc73c8e3e1b229696ee28323df235cf26bab41adf569e1dc97c4cfacdf540b0960bc1eb1d722124abe281117af2e15ff27974542e4f72bbbd69b7fb00627
   languageName: node
   linkType: hard
 
