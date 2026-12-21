@@ -18323,7 +18323,7 @@ __metadata:
     stylelint-config-prettier-scss: "npm:1.0.0"
     stylelint-config-standard-scss: "npm:18.0.0"
     svelte: "npm:5.63.0"
-    svelte-check: "npm:4.8.1"
+    svelte-check: "npm:4.8.2"
     svelte-eslint-parser: "npm:1.13.0"
     svelte-language-server: "npm:0.19.2"
     turbo: "npm:2.11.17"
@@ -18334,9 +18334,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"svelte-check@npm:4.8.1":
-  version: 4.8.1
-  resolution: "svelte-check@npm:4.8.1"
+"svelte-check@npm:4.8.2":
+  version: 4.8.2
+  resolution: "svelte-check@npm:4.8.2"
   dependencies:
     "@jridgewell/trace-mapping": "npm:^0.3.25"
     "@sveltejs/load-config": "npm:^0.2.4"
@@ -18349,7 +18349,7 @@ __metadata:
     typescript: ^5.0.0 || ^6.0.0 || ^7.1.0
   bin:
     svelte-check: bin/svelte-check
-  checksum: 10c1/85f9867a8718c6244d87da0ebd08dfe7927774b5255374687d7ae6821329ea842dceb74288fbfcf80dfb6c6d3c71f6bdcd9ebeb068ea18655832e13dee31bae7
+  checksum: 10c1/acbbba8e79c61d55f699df89ba093fa04b6ffb51b5b580f0238a824642d080e4f91767186d3caeeec549054807fcde0fc4ac66c101a335f37d39ad8afc2f9919
   languageName: node
   linkType: hard
 
