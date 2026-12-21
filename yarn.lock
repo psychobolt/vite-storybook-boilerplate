@@ -8481,7 +8481,7 @@ __metadata:
     turbo: "npm:2.11.17"
     type-fest: "npm:5.10.0"
     typescript: "npm:6.0.3"
-    vite: "npm:8.4.4"
+    vite: "npm:8.4.5"
     vite-tsconfig-paths: "npm:6.1.1"
     vitest: "npm:5.1.2"
     wait-on: "npm:9.5.1"
@@ -11704,7 +11704,7 @@ __metadata:
     type-fest: "npm:5.10.0"
     typescript: "npm:6.0.3"
     typescript-plugin-css-modules: "npm:5.3.1"
-    vite: "npm:8.4.4"
+    vite: "npm:8.4.5"
     vite-plugin-sass-glob-import: "npm:6.0.3"
     vitest: "npm:5.1.2"
   languageName: unknown
@@ -14515,7 +14515,7 @@ __metadata:
     turbo: "npm:2.11.17"
     typescript: "npm:6.0.3"
     vinext: "npm:1.4.9"
-    vite: "npm:8.4.4"
+    vite: "npm:8.4.5"
     wrangler: "npm:4.176.0"
   languageName: unknown
   linkType: soft
@@ -16289,7 +16289,7 @@ __metadata:
     type-fest: "npm:5.10.0"
     typescript: "npm:6.0.3"
     typescript-plugin-css-modules: "npm:5.3.1"
-    vite: "npm:8.4.4"
+    vite: "npm:8.4.5"
     vitest: "npm:5.1.2"
   peerDependencies:
     prop-types: ^15.8.1
@@ -16823,7 +16823,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rolldown@npm:1.5.1, rolldown@npm:^1.2.7, rolldown@npm:~1.5.0":
+"rolldown@npm:1.5.1, rolldown@npm:^1.2.7, rolldown@npm:~1.5.1":
   version: 1.5.1
   resolution: "rolldown@npm:1.5.1"
   dependencies:
@@ -18352,7 +18352,7 @@ __metadata:
     turbo: "npm:2.11.17"
     typescript: "npm:6.0.3"
     typescript-eslint: "npm:8.76.0"
-    vite: "npm:8.4.4"
+    vite: "npm:8.4.5"
     wrangler: "npm:4.176.0"
   languageName: unknown
   linkType: soft
@@ -19622,16 +19622,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:*, vite@npm:8.4.4":
-  version: 8.4.4
-  resolution: "vite@npm:8.4.4"
+"vite@npm:*, vite@npm:8.4.5":
+  version: 8.4.5
+  resolution: "vite@npm:8.4.5"
   dependencies:
     fsevents: "npm:~2.3.3"
     lightningcss: "npm:^1.33.0"
     napi-windows-process-start-time: "npm:^0.1.0"
     picomatch: "npm:^4.0.7"
     postcss: "npm:^8.5.35"
-    rolldown: "npm:~1.5.0"
+    rolldown: "npm:~1.5.1"
     tinyglobby: "npm:^0.2.17"
   peerDependencies:
     "@types/node": ^20.19.0 || >=22.12.0
@@ -19678,7 +19678,7 @@ __metadata:
       optional: true
   bin:
     vite: bin/vite.js
-  checksum: 10c1/f1c7e2aa0ff69d79e837b92d77be85e9cb1c9c833cbe9aae16739e3a6aafcebcc676546a69074950378cd3f691245e662bb3751a4614cbc88f33c8d9ebe274d6
+  checksum: 10c1/fb47fa701cf70dcc5586e983a2717b6fb1368a314f4974ebd84038ea747db77e0a3ded9bf7577abba8dfe128c78c6880dc4a96f4a59f63ec97bbf479a766c6bb
   languageName: node
   linkType: hard
 
