@@ -38,8 +38,11 @@ network:
 checkout:
   pull-request: false
   ref: ${{ github.sha }}
+  fetch:
+    - ${{ github.event.repository.default_branch }}
 safe-outputs:
   threat-detection: false
+  report-issues: false
   create-issue: false
   create-pull-request:
     github-app:
@@ -54,6 +57,10 @@ safe-outputs:
     base-branch: ${{ github.ref_name }}
     fallback-as-issue: false
 steps:
+  - name: Check out the default branch
+    env:
+      DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+    run: git checkout --detach "origin/$DEFAULT_BRANCH"
   - name: Set Yarn global folder
     shell: bash
     env:
@@ -109,6 +116,8 @@ steps:
         );
         if (failures.length === results.length) core.setFailed(failures.join('\n'));
         else failures.forEach(message => core.warning(message));
+  - name: Check out the target revision
+    run: git checkout --detach "$TARGET_SHA"
 ---
 
 # Diagnose a workflow failure
