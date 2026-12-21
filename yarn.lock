@@ -14203,12 +14203,12 @@ __metadata:
   linkType: hard
 
 "minimatch@npm:^11.0.0, minimatch@npm:^11.0.1, minimatch@npm:^11.0.19, minimatch@npm:^11.0.2, minimatch@npm:^11.0.5, minimatch@npm:^11.0.8, minimatch@npm:~11.0.10":
-  version: 11.0.19
-  resolution: "minimatch@npm:11.0.19"
+  version: 11.0.20
+  resolution: "minimatch@npm:11.0.20"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.8"
     brace-expansion: "npm:^5.0.12"
-  checksum: 10c1/99c6d1e7458816f10fda56afdd90e747ae24c22c4001bc3efc6c93f10731b4ae2a66d68ab6f03ad003c59e715bd92c6b28ba49d5240b8e62b4ad1fd54e5b11cc
+  checksum: 10c1/24fd54c9078966e993ad61f98453e38dbf29ace9ac86a535fc39674f66b041c6340b3f84d8dfe1821ea5c0552b7c0bc4b5886077a3ad1e175b830a8a5238204a
   languageName: node
   linkType: hard
 
