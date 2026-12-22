@@ -33,7 +33,7 @@
   "devDependencies": {
     "@dotenvx/dotenvx": "2.38.2",
     "@microsoft/agentrc": "2.0.1-107",
-    "@opencode/cli": "2.6.6",
+    "@opencode/cli": "2.6.7",
     "@swc-node/register": "1.12.1",
     "@swc/core": "1.16.32",
     "@types/node": "26.6.12",
