@@ -5539,9 +5539,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sveltejs/kit@npm:3.6.0":
-  version: 3.6.0
-  resolution: "@sveltejs/kit@npm:3.6.0"
+"@sveltejs/kit@npm:3.7.0":
+  version: 3.7.0
+  resolution: "@sveltejs/kit@npm:3.7.0"
   dependencies:
     "@jridgewell/trace-mapping": "npm:^0.3.31"
     "@rolldown/pluginutils": "npm:^1.0.1"
@@ -5565,7 +5565,7 @@ __metadata:
       optional: true
   bin:
     svelte-kit: svelte-kit.js
-  checksum: 10c1/b1cc9f5971eb681ef02e3e5de857eef079782f7d9c24458885e723429c0ecf754363884261198373ea1939113005bb01141ed4e4b9226ec95787c6508d3806d7
+  checksum: 10c1/86fdd5b3064eaeea1e2db73462240b108c60fc5aabe0ddc72a6353161ae805e8437130ebc682e592b77d927e414c02b8a9b56010ed9c1def591272f84f4bf90f
   languageName: node
   linkType: hard
 
@@ -18323,7 +18323,7 @@ __metadata:
     "@neoconfetti/svelte": "npm:2.2.2"
     "@sveltejs/adapter-cloudflare": "npm:8.0.2"
     "@sveltejs/adapter-vercel": "npm:7.0.5"
-    "@sveltejs/kit": "npm:3.6.0"
+    "@sveltejs/kit": "npm:3.7.0"
     "@sveltejs/mcp": "npm:0.1.31"
     "@sveltejs/vite-plugin-svelte": "npm:7.4.0"
     "@types/eslint": "npm:9.6.1"
