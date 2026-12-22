@@ -218,17 +218,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@chromatic-com/storybook@npm:5.6.1":
-  version: 5.6.1
-  resolution: "@chromatic-com/storybook@npm:5.6.1"
+"@chromatic-com/storybook@npm:5.6.2":
+  version: 5.6.2
+  resolution: "@chromatic-com/storybook@npm:5.6.2"
   dependencies:
     "@neoconfetti/react": "npm:^1.0.0"
     chromatic: "npm:^18.12.1"
     jsonfile: "npm:^6.1.0"
     strip-ansi: "npm:^7.1.0"
   peerDependencies:
-    storybook: ^0.0.0-0 || ^10.1.0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0 || ^11.1.0-0
-  checksum: 10c1/77decf2beae1c40b710b0f6c179193c5d94987d95cb601a4333b29f1aac4c9d3dbc3bfa31b01fbbf3c10f8ae813978fdf1a4a23f47aebe76203ccacd909abf38
+    storybook: ^0.0.0-0 || ^10.1.0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0 || ^11.1.0-0 || ^11.2.0-0 || ^11.5.0-0 || ^11.6.0-0
+  checksum: 10c1/b37237b0de85b3511ffddceaad6a48f715630db16f4c8a580fcb2b9f05608c1c19a3138f358e6c7bfc8f6f5ada2895456debcf320f7e5ba7f71d8158773bceb6
   languageName: node
   linkType: hard
 
@@ -3886,7 +3886,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "commons@portal:../../packages/commons::locator=next-app%40workspace%3A."
   dependencies:
-    "@chromatic-com/storybook": "npm:5.6.1"
+    "@chromatic-com/storybook": "npm:5.6.2"
     "@storybook/builder-vite": "npm:10.6.11"
     "@types/eslint": "npm:9.6.1"
     "@types/lodash": "npm:4.17.28"
