@@ -16458,9 +16458,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.48.5":
-  version: 45.48.5
-  resolution: "renovate@npm:45.48.5"
+"renovate@npm:45.49.0":
+  version: 45.49.0
+  resolution: "renovate@npm:45.49.0"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16594,7 +16594,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/73f9db58bb86e6752e7de7301d75af8187c3970a938c8b48f504fe7500a198b08e8f014020f0f87015503961b2c51ba71852ce9bb94d30083c137b63a3ddcc2a
+  checksum: 10c1/51feadfa7ce40c64ee0d033a44be60d908a47a2ca12cc9f48a7ca62a6805958d0475d947dee5a586b24bfc0a97c13a0fd48306e665eb4cae683d953a9d2f22b6
   languageName: node
   linkType: hard
 
@@ -19581,7 +19581,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.1"
-    renovate: "npm:45.48.5"
+    renovate: "npm:45.49.0"
     semver: "npm:7.8.6"
     skills: "npm:1.12.2"
     svelte-language-server: "npm:0.19.3"
