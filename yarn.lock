@@ -2671,6 +2671,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@isaacs/nonrecursive-glob-match@npm:^1.1.10":
+  version: 1.1.10
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.10"
+  checksum: 10c1/0f9254065877c6eda81813bf8d0bf3a7fe576f86b73b3a6144a2f0e2505c988338d7601cbf83cce1fd113540f5c62dd38b5c5c0f3fc00bc089adddf987a50107
+  languageName: node
+  linkType: hard
+
 "@joshwooding/vite-plugin-react-docgen-typescript@npm:^0.7.0":
   version: 0.7.0
   resolution: "@joshwooding/vite-plugin-react-docgen-typescript@npm:0.7.0"
@@ -7761,7 +7768,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"brace-expansion@npm:^5.0.12, brace-expansion@npm:^5.0.2, brace-expansion@npm:^5.0.8":
+"brace-expansion@npm:^5.0.12, brace-expansion@npm:^5.0.2, brace-expansion@npm:^5.0.8, brace-expansion@npm:^5.1.6":
   version: 5.1.6
   resolution: "brace-expansion@npm:5.1.6"
   dependencies:
@@ -11200,13 +11207,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:15.0.9, glob@npm:^15.0.9":
-  version: 15.0.9
-  resolution: "glob@npm:15.0.9"
+"glob@npm:15.0.10, glob@npm:^15.0.9":
+  version: 15.0.10
+  resolution: "glob@npm:15.0.10"
   dependencies:
-    minimatch: "npm:^11.0.19"
-    path-scurry: "npm:^4.1.4"
-  checksum: 10c1/3a3bea46357964c98ff190c416c6233880d5000926badde42195268044f390353e2061148f4313a0885df144ebbc5ebcc3d0c95b688d0dfecc4cb696ada39bd8
+    minimatch: "npm:^11.0.22"
+    path-scurry: "npm:^4.1.5"
+  checksum: 10c1/990dbc5be256be4bf09a7ed3d20aef072ce893d9b7a6ba651edd17cba2cea74b4c826cecaea47e55ddd950ef1aa7a656a79266bb3a10c791bc333b0d932d4000
   languageName: node
   linkType: hard
 
@@ -11689,7 +11696,7 @@ __metadata:
     classnames: "npm:2.5.1"
     commons: "workspace:*"
     eslint: "npm:10.17.0"
-    glob: "npm:15.0.9"
+    glob: "npm:15.0.10"
     lit: "npm:3.3.3"
     prettier: "npm:3.10.3"
     react: "npm:19.3.1"
@@ -14209,13 +14216,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.0, minimatch@npm:^11.0.1, minimatch@npm:^11.0.19, minimatch@npm:^11.0.2, minimatch@npm:^11.0.5, minimatch@npm:^11.0.8, minimatch@npm:~11.0.10":
+"minimatch@npm:^11.0.0, minimatch@npm:^11.0.1, minimatch@npm:^11.0.2, minimatch@npm:^11.0.5, minimatch@npm:^11.0.8, minimatch@npm:~11.0.10":
   version: 11.0.20
   resolution: "minimatch@npm:11.0.20"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.8"
     brace-expansion: "npm:^5.0.12"
   checksum: 10c1/24fd54c9078966e993ad61f98453e38dbf29ace9ac86a535fc39674f66b041c6340b3f84d8dfe1821ea5c0552b7c0bc4b5886077a3ad1e175b830a8a5238204a
+  languageName: node
+  linkType: hard
+
+"minimatch@npm:^11.0.22":
+  version: 11.0.22
+  resolution: "minimatch@npm:11.0.22"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.10"
+    brace-expansion: "npm:^5.1.6"
+  checksum: 10c1/549d0fe38aef2f6e6234b9fea16ff39ea4910d7018ca1db4b6fbf8a00a05d47deaffce55f7d1efd39e2f18e6a21936f5c53b2227ab88f33744b8133d77f0dbbb
   languageName: node
   linkType: hard
 
@@ -15550,10 +15567,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^4.1.4":
-  version: 4.1.4
-  resolution: "path-scurry@npm:4.1.4"
-  checksum: 10c1/0288b82f4c0a60cc790f90040aa0f8f394b71179e426b57cadd90081701a7c541769ff610a33a9610a9e811506cad04c8ac8bb92f58f3dfbb53dceba35ea84b3
+"path-scurry@npm:^4.1.5":
+  version: 4.1.5
+  resolution: "path-scurry@npm:4.1.5"
+  checksum: 10c1/2f0697e0b787e4a26a0b3e9048b275f6ff02c1755892e5934dfbc51d8df80e31d2fef23ad9546675f39b6d0a9e1d5cbcd5cdaafdfa15b5c7688210c49df56434
   languageName: node
   linkType: hard
 
@@ -16257,7 +16274,7 @@ __metadata:
     commons: "workspace:*"
     eslint: "npm:10.17.0"
     eslint-plugin-react-hooks: "npm:7.1.1"
-    glob: "npm:15.0.9"
+    glob: "npm:15.0.10"
     html-ui: "workspace:*"
     lodash: "npm:4.18.1"
     prop-types: "npm:15.8.1"
