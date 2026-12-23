@@ -21,7 +21,7 @@
     "arg": "5.0.2",
     "commons": "workspace:*",
     "eslint": "10.17.0",
-    "stylelint": "18.2.0",
+    "stylelint": "18.3.0",
     "turbo": "2.11.17",
     "typescript": "6.0.3"
   },
