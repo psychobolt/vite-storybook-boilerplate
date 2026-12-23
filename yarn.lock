@@ -8358,7 +8358,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"colord@npm:^2.13.0":
+"colord@npm:^2.14.1":
   version: 2.14.1
   resolution: "colord@npm:2.14.1"
   checksum: 10c1/b1ec68dfc4feef70a4f7276ae2a9739280f00ec4f5205cbf99f55b9cdd5547e65fd5ceb7e8c834d69ae202d917fe36eaa1097451e2b3c2d0aa2f84653e6310c0
@@ -8483,7 +8483,7 @@ __metadata:
     storybook: "npm:10.6.11"
     storybook-multilevel-sort: "npm:2.1.0"
     storybook-zeplin: "npm:4.1.0"
-    stylelint: "npm:18.2.0"
+    stylelint: "npm:18.3.0"
     ts-enum-util: "npm:4.1.0"
     turbo: "npm:2.11.17"
     type-fest: "npm:5.10.0"
@@ -11705,7 +11705,7 @@ __metadata:
     rollup-plugin-no-emit: "npm:1.3.0"
     sass: "npm:2.3.0"
     storybook: "npm:10.6.11"
-    stylelint: "npm:18.2.0"
+    stylelint: "npm:18.3.0"
     stylelint-config: "workspace:*"
     turbo: "npm:2.11.17"
     type-fest: "npm:5.10.0"
@@ -11845,7 +11845,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ignore@npm:7.0.18, ignore@npm:^7.0.0, ignore@npm:^7.0.14, ignore@npm:^7.0.5":
+"ignore@npm:7.0.18, ignore@npm:^7.0.0, ignore@npm:^7.0.18, ignore@npm:^7.0.5":
   version: 7.0.18
   resolution: "ignore@npm:7.0.18"
   checksum: 10c1/30240e15d669c92199adbee4c72a0ee06054b6f18a7201bda1287dbba8ce88c01080ce270e2f332eefe3c78688abd071449bd000230ec828ee5f85ed7c890d6f
@@ -15844,7 +15844,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:8.5.35, postcss@npm:^8.0.0, postcss@npm:^8.4.49, postcss@npm:^8.5.10, postcss@npm:^8.5.31, postcss@npm:^8.5.33, postcss@npm:^8.5.34, postcss@npm:^8.5.35":
+"postcss@npm:8.5.35, postcss@npm:^8.0.0, postcss@npm:^8.4.49, postcss@npm:^8.5.10, postcss@npm:^8.5.31, postcss@npm:^8.5.33, postcss@npm:^8.5.35":
   version: 8.5.35
   resolution: "postcss@npm:8.5.35"
   dependencies:
@@ -16284,7 +16284,7 @@ __metadata:
     rolldown: "npm:1.5.1"
     sass: "npm:2.3.0"
     storybook: "npm:10.6.11"
-    stylelint: "npm:18.2.0"
+    stylelint: "npm:18.3.0"
     stylelint-config: "workspace:*"
     turbo: "npm:2.11.17"
     type-fest: "npm:5.10.0"
@@ -18194,7 +18194,7 @@ __metadata:
     eslint: "npm:10.17.0"
     flat: "npm:6.0.1"
     postcss: "npm:8.5.35"
-    stylelint: "npm:18.2.0"
+    stylelint: "npm:18.3.0"
     stylelint-config-hudochenkov: "npm:14.0.0"
     stylelint-config-prettier-scss: "npm:1.0.0"
     stylelint-config-standard-scss: "npm:18.0.0"
@@ -18239,9 +18239,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stylelint@npm:18.2.0":
-  version: 18.2.0
-  resolution: "stylelint@npm:18.2.0"
+"stylelint@npm:18.3.0":
+  version: 18.3.0
+  resolution: "stylelint@npm:18.3.0"
   dependencies:
     "@csstools/css-calc": "npm:^3.4.4"
     "@csstools/css-parser-algorithms": "npm:^4.0.2"
@@ -18250,13 +18250,13 @@ __metadata:
     "@csstools/media-query-list-parser": "npm:^5.0.3"
     "@csstools/selector-resolve-nested": "npm:^4.0.2"
     "@csstools/selector-specificity": "npm:^6.0.1"
-    colord: "npm:^2.13.0"
+    colord: "npm:^2.14.1"
     cosmiconfig: "npm:^10.0.1"
     css-tree: "npm:^3.2.1"
-    ignore: "npm:^7.0.14"
+    ignore: "npm:^7.0.18"
     import-meta-resolve: "npm:^4.2.0"
     picomatch: "npm:^4.0.7"
-    postcss: "npm:^8.5.34"
+    postcss: "npm:^8.5.35"
     postcss-safe-parser: "npm:^7.1.0"
     postcss-selector-parser: "npm:^7.2.1"
     postcss-value-parser: "npm:^4.2.0"
@@ -18264,7 +18264,7 @@ __metadata:
     write-file-atomic: "npm:^8.0.0"
   bin:
     stylelint: bin/stylelint.mjs
-  checksum: 10c1/849828b4c541740ef06b20e2937cba948188aafb536aef48e41e4769b22ef404e0bc6306ffcbe28dbcbcc3c609c0fe68689dabe2af934fd4b84cb9b5a42bfba5
+  checksum: 10c1/a1d54bd497f73781dbd9bdda65d1d4d17528cf550e10bce876c229c9c00af264a0ccda32fb0756f91815992bf5439deb81fe0ed0c498b32b0bfc209ac8d35679
   languageName: node
   linkType: hard
 
@@ -18343,7 +18343,7 @@ __metadata:
     prettier-plugin-sh: "npm:0.20.2"
     prettier-plugin-svelte: "npm:4.2.0"
     sass: "npm:2.3.0"
-    stylelint: "npm:18.2.0"
+    stylelint: "npm:18.3.0"
     stylelint-config-prettier-scss: "npm:1.0.0"
     stylelint-config-standard-scss: "npm:18.0.0"
     svelte: "npm:5.63.0"
