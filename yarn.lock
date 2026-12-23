@@ -4871,15 +4871,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@renovatebot/good-enough-parser@npm:4.0.3":
-  version: 4.0.3
-  resolution: "@renovatebot/good-enough-parser@npm:4.0.3"
+"@renovatebot/good-enough-parser@npm:4.0.4":
+  version: 4.0.4
+  resolution: "@renovatebot/good-enough-parser@npm:4.0.4"
   dependencies:
-    "@thi.ng/zipper": "npm:2.1.181"
+    "@thi.ng/zipper": "npm:2.1.183"
     "@types/moo": "npm:0.5.10"
     klona: "npm:2.0.6"
     moo: "npm:0.5.3"
-  checksum: 10c1/4a102a2c13075327ba214da590070ec900bf6a0a054e7a1aa6d220219fa9c1df08fe52e7d7f5bb77d191a6a8aa36334b548e193582b0377df33cbff5f51075d1
+  checksum: 10c1/2fcfa5a8689c390dc1d5f3324ec8523dac47eca2d3df9e24ba7e448a295e2c8c8286c8a3df6391aba10f94d8af96956f90a7739dd4f509c61aa7c4d5b57efcf6
   languageName: node
   linkType: hard
 
@@ -5970,14 +5970,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/api@npm:^8.12.28, @thi.ng/api@npm:^8.12.29":
+"@thi.ng/api@npm:^8.12.29":
   version: 8.12.29
   resolution: "@thi.ng/api@npm:8.12.29"
   checksum: 10c1/685e706942e2e18bebb3fddd006e616216eee351f290bdea096d867524ed7043bcfb1b107bed6d37662f23c265329f311a7da265e3f446f1b1e8b9a3df594b0f
   languageName: node
   linkType: hard
 
-"@thi.ng/arrays@npm:^2.14.26":
+"@thi.ng/arrays@npm:^2.14.28":
   version: 2.14.28
   resolution: "@thi.ng/arrays@npm:2.14.28"
   dependencies:
@@ -5991,7 +5991,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/checks@npm:^3.11.1, @thi.ng/checks@npm:^3.11.3":
+"@thi.ng/checks@npm:^3.11.3":
   version: 3.11.3
   resolution: "@thi.ng/checks@npm:3.11.3"
   checksum: 10c1/88bc0a179c23523bbc77838837b5079ba97fa3e636e0a211743932490b6fac1cf6ae60966672eefffbf191648b488b69bb8f4f899df7ef35773b01592415d5fa
@@ -6014,7 +6014,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/errors@npm:^2.6.17, @thi.ng/errors@npm:^2.6.19":
+"@thi.ng/errors@npm:^2.6.19":
   version: 2.6.19
   resolution: "@thi.ng/errors@npm:2.6.19"
   checksum: 10c1/1bf6e49811c39cf4e601844da835afa334c04cc5cc3418cff1d3c83a9702cc7464a9cba77fcb9c7bdc1d62ab87bf7cee9324ace1befcfbbed41bbf1a75535944
@@ -6031,15 +6031,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@thi.ng/zipper@npm:2.1.181":
-  version: 2.1.181
-  resolution: "@thi.ng/zipper@npm:2.1.181"
+"@thi.ng/zipper@npm:2.1.183":
+  version: 2.1.183
+  resolution: "@thi.ng/zipper@npm:2.1.183"
   dependencies:
-    "@thi.ng/api": "npm:^8.12.28"
-    "@thi.ng/arrays": "npm:^2.14.26"
-    "@thi.ng/checks": "npm:^3.11.1"
-    "@thi.ng/errors": "npm:^2.6.17"
-  checksum: 10c1/c86036d060a0dcd0f6f01686ab7e51e30337ac76bc034b3d6fac63010020cc3bd7aa9c9d0764e1a98897bf2052c4747e63d7bdf38eae7765a1ddf48852cf3740
+    "@thi.ng/api": "npm:^8.12.29"
+    "@thi.ng/arrays": "npm:^2.14.28"
+    "@thi.ng/checks": "npm:^3.11.3"
+    "@thi.ng/errors": "npm:^2.6.19"
+  checksum: 10c1/434b117e6bd33ce2b2cd04f8953b8151f7df2a0d36f2cf0258461a22a836e24b0127f2717c451357d348bdd6a6923667b8b3b765a1c928b55ebb6e09a70184e8
   languageName: node
   linkType: hard
 
@@ -16596,9 +16596,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.49.7":
-  version: 45.49.7
-  resolution: "renovate@npm:45.49.7"
+"renovate@npm:45.49.8":
+  version: 45.49.8
+  resolution: "renovate@npm:45.49.8"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16633,7 +16633,7 @@ __metadata:
     "@redis/client": "npm:6.4.0"
     "@renovatebot/base-image": "npm:14.18.9"
     "@renovatebot/detect-tools": "npm:5.0.0"
-    "@renovatebot/good-enough-parser": "npm:4.0.3"
+    "@renovatebot/good-enough-parser": "npm:4.0.4"
     "@renovatebot/osv-offline": "npm:4.5.13"
     "@renovatebot/pep440": "npm:6.0.1"
     "@renovatebot/pgp": "npm:2.0.7"
@@ -16732,7 +16732,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/066fc15421df6e6d54ff019f32e7f77ebcbec2cb6baffccc7f8675c29f44b5ca9bdbc49e725c007c31b23ff30965a8b2f97c6c51db01b4db652b44ac48de6748
+  checksum: 10c1/7ed470739d9c3b700c0cbe20df818a6cc1b79e2d8703e0fe3e86189e8f1b289f90cc1ab96d09eca244a5c3e8a1996a360862915d4f10536e40c72fa658eb15c4
   languageName: node
   linkType: hard
 
@@ -19780,7 +19780,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.1"
-    renovate: "npm:45.49.7"
+    renovate: "npm:45.49.8"
     semver: "npm:7.8.6"
     skills: "npm:1.12.2"
     svelte-language-server: "npm:0.19.3"
