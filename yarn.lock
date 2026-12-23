@@ -16493,9 +16493,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.49.9":
-  version: 45.49.9
-  resolution: "renovate@npm:45.49.9"
+"renovate@npm:45.49.10":
+  version: 45.49.10
+  resolution: "renovate@npm:45.49.10"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16603,7 +16603,7 @@ __metadata:
     remark-gfm: "npm:4.0.1"
     remark-github: "npm:12.0.0"
     safe-stable-stringify: "npm:2.5.0"
-    sax: "npm:1.6.2"
+    sax: "npm:1.7.0"
     semver: "npm:7.8.6"
     semver-stable: "npm:3.0.0"
     semver-utils: "npm:1.1.4"
@@ -16629,7 +16629,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/f239c1989c1baf24c18938ace31e4be359b54f4418ea781b726342d88f751338f2102f54a774ae9f8954d899747245beeddedd0ef2d2e90daff88a1772985b03
+  checksum: 10c1/f53fbf249f71c4c683f7afd55cc74f82e418f901b8c507ed19a5febbec40ddfb188322c636202ec1882424d3529b7e8f55535865559b8e563378d61c927a4a2e
   languageName: node
   linkType: hard
 
@@ -17147,10 +17147,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sax@npm:1.6.2":
-  version: 1.6.2
-  resolution: "sax@npm:1.6.2"
-  checksum: 10c1/578765d4b8b434548a0f2ed8ad2d53dd0cce793f62ca9043aa3d20480bca40cd0e91313128a6261860805c373e626453e197ad922542eef2112be32f1634a771
+"sax@npm:1.7.0":
+  version: 1.7.0
+  resolution: "sax@npm:1.7.0"
+  checksum: 10c1/4f9487fbad5e0a2ec3732fe4a6d792c8a444ffc7d6617fac3a8bf5382587548260368fd06115ecaa1c6063eef146efcb95f7c4a276e4be434874191bec233e04
   languageName: node
   linkType: hard
 
@@ -19654,7 +19654,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.1"
-    renovate: "npm:45.49.9"
+    renovate: "npm:45.49.10"
     semver: "npm:7.8.6"
     skills: "npm:1.12.2"
     svelte-language-server: "npm:0.19.3"
