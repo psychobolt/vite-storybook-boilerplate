@@ -2591,17 +2591,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/nonrecursive-glob-match@npm:^1.1.0, @isaacs/nonrecursive-glob-match@npm:^1.1.8":
-  version: 1.1.9
-  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.9"
-  checksum: 10c1/9540c4b08ef67d1ee04a912ac701acf9347909ddd1d556c6441d43ab05b3e18756bf21603cd3a369bdfa4c6413c8bf3dbef06c3f90df3e33d623f7a8f9dbe3ee
-  languageName: node
-  linkType: hard
-
-"@isaacs/nonrecursive-glob-match@npm:^1.1.10":
+"@isaacs/nonrecursive-glob-match@npm:^1.1.10, @isaacs/nonrecursive-glob-match@npm:^1.1.4":
   version: 1.1.10
   resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.10"
   checksum: 10c1/0f9254065877c6eda81813bf8d0bf3a7fe576f86b73b3a6144a2f0e2505c988338d7601cbf83cce1fd113540f5c62dd38b5c5c0f3fc00bc089adddf987a50107
+  languageName: node
+  linkType: hard
+
+"@isaacs/nonrecursive-glob-match@npm:^1.1.8":
+  version: 1.1.9
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.9"
+  checksum: 10c1/9540c4b08ef67d1ee04a912ac701acf9347909ddd1d556c6441d43ab05b3e18756bf21603cd3a369bdfa4c6413c8bf3dbef06c3f90df3e33d623f7a8f9dbe3ee
   languageName: node
   linkType: hard
 
@@ -8524,10 +8524,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"croner@npm:11.1.0":
-  version: 11.1.0
-  resolution: "croner@npm:11.1.0"
-  checksum: 10c1/5b32ee2c24cdb5ca3a018cfbd651a1575d359b8d7054bf86f8ce13485380499529b7dfc8ab8a5c8ccb4928ca86a1dde370a179ea9daaac91dc3852d055c79031
+"croner@npm:11.2.0":
+  version: 11.2.0
+  resolution: "croner@npm:11.2.0"
+  checksum: 10c1/462eca86959a7e845359b655c0f7324a9bcc48be0827449cfc3197d8798468cff59866f9e47fbc1300c47f374003025d6b03162f315b4fe21358333583a54542
   languageName: node
   linkType: hard
 
@@ -13970,13 +13970,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:11.0.13":
-  version: 11.0.13
-  resolution: "minimatch@npm:11.0.13"
+"minimatch@npm:11.0.15":
+  version: 11.0.15
+  resolution: "minimatch@npm:11.0.15"
   dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.4"
     brace-expansion: "npm:^5.0.12"
-  checksum: 10c1/cd3053900a9d842905c0d8842827ff705758e2d5067a67aba4bd9f868b2a5ba79db9ff6fbbf61ceaa65ae5d4ae48ea15aadb998f6f7ebd814c6660af0ff2a828
+  checksum: 10c1/8aa27ef63b3f314eea7bb706fa5d73ae2f016eaa5da31b5bcd5f434469d4a911f6866f522cdd5d9eee759fb0a0b667877d4788025dc61c064806a28651827ee9
   languageName: node
   linkType: hard
 
@@ -16224,9 +16224,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.51.0":
-  version: 45.51.0
-  resolution: "renovate@npm:45.51.0"
+"renovate@npm:45.51.1":
+  version: 45.51.1
+  resolution: "renovate@npm:45.51.1"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16281,7 +16281,7 @@ __metadata:
     clean-git-ref: "npm:2.0.1"
     commander: "npm:15.1.0"
     common-tags: "npm:1.8.2"
-    croner: "npm:11.1.0"
+    croner: "npm:11.2.0"
     cronstrue: "npm:3.70.0"
     deepmerge: "npm:4.3.1"
     dequal: "npm:2.0.3"
@@ -16315,7 +16315,7 @@ __metadata:
     luxon: "npm:3.7.2"
     markdown-it: "npm:15.1.0"
     markdown-table: "npm:3.1.0"
-    minimatch: "npm:11.0.13"
+    minimatch: "npm:11.0.15"
     moo: "npm:0.5.3"
     ms: "npm:2.1.3"
     neotraverse: "npm:1.0.2"
@@ -16360,7 +16360,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/6539268737d76b12cbd42bee6af0b01c62acdaa6ca521f29592a12a42d5963d74a5bc26885a0ceb3280a76d1e19aace2a8e57f36e6f4154af8f326b023ced0d4
+  checksum: 10c1/3064a8598b25e807dd16b290ed0a9e1a57f3758a0cdc1905523e2ed0cef3b385eb88dabfbbd2475a8c242698dbf51ecb106f0fd36f285c574809051ecf152364
   languageName: node
   linkType: hard
 
@@ -19295,7 +19295,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.1"
-    renovate: "npm:45.51.0"
+    renovate: "npm:45.51.1"
     semver: "npm:7.8.6"
     skills: "npm:1.12.2"
     svelte-language-server: "npm:0.19.3"
