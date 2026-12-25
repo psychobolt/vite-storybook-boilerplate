@@ -103,7 +103,7 @@ type Refs = ExtractPlainObject<StorybookConfig['refs']>;
 export type StorybookViteCommonConfig = Omit<StorybookConfig, 'core'> &
   Required<Pick<StorybookConfig, 'addons'>> & {
     core?: CoreConfig | Exclude<Core, CoreConfig>;
-  } & Required<StorybookConfigVite>;
+  } & Required<Pick<StorybookConfigVite, 'viteFinal'>>;
 
 export default {
   stories: [...stories, `../${mainDir}/**/*.mdx`],
