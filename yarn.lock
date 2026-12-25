@@ -2591,14 +2591,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/nonrecursive-glob-match@npm:^1.1.10":
-  version: 1.1.10
-  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.10"
-  checksum: 10c1/0f9254065877c6eda81813bf8d0bf3a7fe576f86b73b3a6144a2f0e2505c988338d7601cbf83cce1fd113540f5c62dd38b5c5c0f3fc00bc089adddf987a50107
-  languageName: node
-  linkType: hard
-
-"@isaacs/nonrecursive-glob-match@npm:^1.1.7":
+"@isaacs/nonrecursive-glob-match@npm:^1.1.11, @isaacs/nonrecursive-glob-match@npm:^1.1.7":
   version: 1.1.11
   resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.11"
   checksum: 10c1/50c5ec8f7c55ea01b4eb37cdb52c8048444634266b810446d13406f52e986a8dc0b9ebe1ba8f88be8652aa55b3f11fcb2ee9f9c0552b0049d1ee3147e2f44ba5
@@ -11053,13 +11046,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:15.0.11, glob@npm:^15.0.9":
-  version: 15.0.11
-  resolution: "glob@npm:15.0.11"
+"glob@npm:15.0.12, glob@npm:^15.0.9":
+  version: 15.0.12
+  resolution: "glob@npm:15.0.12"
   dependencies:
-    minimatch: "npm:^11.0.22"
+    minimatch: "npm:^11.0.23"
     path-scurry: "npm:^4.1.5"
-  checksum: 10c1/20aa39db63970a4170f22effd1480df3a37468d294965824dd69c3e073a17e3efd2cc320526e5647251603cac751d7ff52dd1e2d86142581d9b7cd011a3c61a4
+  checksum: 10c1/1ddb65e3ac4659149d6701aadd237ba3cbd2af258a3a8d4044962ebd6b2d80f7cfa96daa2b7f54a921ca709815bf68178dd4b7030ccc213b1e9c9bb35d4e2b5c
   languageName: node
   linkType: hard
 
@@ -11512,7 +11505,7 @@ __metadata:
     classnames: "npm:2.5.1"
     commons: "workspace:*"
     eslint: "npm:10.17.0"
-    glob: "npm:15.0.11"
+    glob: "npm:15.0.12"
     lit: "npm:3.3.3"
     prettier: "npm:3.10.3"
     react: "npm:19.3.1"
@@ -14015,13 +14008,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.22":
-  version: 11.0.22
-  resolution: "minimatch@npm:11.0.22"
+"minimatch@npm:^11.0.23":
+  version: 11.0.23
+  resolution: "minimatch@npm:11.0.23"
   dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.1.10"
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.11"
     brace-expansion: "npm:^5.1.6"
-  checksum: 10c1/549d0fe38aef2f6e6234b9fea16ff39ea4910d7018ca1db4b6fbf8a00a05d47deaffce55f7d1efd39e2f18e6a21936f5c53b2227ab88f33744b8133d77f0dbbb
+  checksum: 10c1/48d66a95834caaae88d1c262704e850827d5faa50171138054e704559a78f2438c84e83d9851cf1a55f9da2ca5c4624a4821607728eb18908e4e9e0689ce2824
   languageName: node
   linkType: hard
 
@@ -16030,7 +16023,7 @@ __metadata:
     commons: "workspace:*"
     eslint: "npm:10.17.0"
     eslint-plugin-react-hooks: "npm:7.1.1"
-    glob: "npm:15.0.11"
+    glob: "npm:15.0.12"
     html-ui: "workspace:*"
     lodash: "npm:4.18.1"
     prop-types: "npm:15.8.1"
