@@ -25,7 +25,7 @@ engine:
           OPENCODE_CONFIG_CONTENT='{"agents":{"build":{"steps":'"$GH_AW_MAX_TURNS"'}}}'
           YARN_HTTP_PROXY="$HTTP_PROXY"
           YARN_HTTPS_PROXY="$HTTPS_PROXY"
-          yarn opencode run --standalone --format json --agent build --print-logs --model "$OPENCODE_MODEL" "$@"
+          yarn opencode run --standalone --format json --agent build --print-logs --model "$OPENCODE_MODEL" "$@" </dev/null
         - '-' # forward args from the compiled workflow to "$@"
       model-env-var: OPENCODE_MODEL
       mcp-config-env-var: OPENCODE_CONFIG
