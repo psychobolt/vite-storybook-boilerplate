@@ -34,8 +34,7 @@ jobs:
               payload: {
                 repository: { full_name },
                 pull_request: {
-                  head: { ref },
-                  user: { login }
+                  head: { ref }
                 }
               }
             } = context;
@@ -44,9 +43,7 @@ jobs:
               ...repo,
               head: `${repo.owner}:${fixRef}`
             });
-            const matches = pulls.filter(({ head, user }) =>
-              head.repo?.full_name === full_name && user?.login === login
-            );
+            const matches = pulls.filter(({ head }) => head.repo?.full_name === full_name);
             await Promise.all(
               matches.map(({ number }) =>
                 github.rest.pulls.update({ ...repo, pull_number: number, state: 'closed' })

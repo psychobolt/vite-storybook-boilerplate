@@ -15,28 +15,23 @@ engine:
         - .opencode/
     network:
       defaults:
-        - host.docker.internal
-        - github.com
-        - raw.githubusercontent.com
         - opencode.ai
     execution:
       step-name: Execute OpenCode CLI
-      command-name: yarn # need to verify if sandbox pre-setup yarn project checkout properly
+      command-name: bash
       args:
-        [
-          opencode,
-          run,
-          --standalone,
-          --format,
-          json,
-          --agent,
-          build,
-          --print-logs
-        ]
+        - -c
+        - >-
+          OPENCODE_CONFIG_CONTENT='{"agents":{"build":{"steps":'"$GH_AW_MAX_TURNS"'}}}'
+          YARN_HTTP_PROXY="$HTTP_PROXY"
+          YARN_HTTPS_PROXY="$HTTPS_PROXY"
+          yarn opencode run --standalone --format json --agent build --print-logs --model "$OPENCODE_MODEL" "$@"
+        - '-' # forward args from the compiled workflow to "$@"
       model-env-var: OPENCODE_MODEL
       mcp-config-env-var: OPENCODE_CONFIG
       write-timestamp: true
       env:
+        NODE_USE_ENV_PROXY: '1'
         OPENCODE_DISABLE_MODELS_FETCH: '1'
     mcp:
       config-path: /tmp/gh-aw/opencode-mcp.json
@@ -60,54 +55,17 @@ engine:
             { action: "tool.use", resource: "question:*", effect: "deny" },
           ],
         }));
-    harness-script: |
-      const { readFile } = require("node:fs/promises");
-      const { getOpenCodeMCPFailures, isOpenCodeEvent } = require("./parse_opencode_log.cjs");
-      const { runProcess } = require("./process_runner.cjs");
-
-      async function main() {
-        const [command, ...args] = process.argv.slice(2);
-        const { GH_AW_PROMPT, GH_AW_MAX_TURNS, OPENCODE_MODEL } = process.env;
-        // OpenCode loads the project opencode.json natively; add only the step limit.
-        const env = { ...process.env, PWD: undefined };
-        if (GH_AW_MAX_TURNS) {
-          env.OPENCODE_CONFIG_CONTENT = JSON.stringify({ agents: { build: { steps: Number(GH_AW_MAX_TURNS) } } });
-        }
-
-        // OpenCode can report model or gateway errors even when the CLI exits successfully.
-        const failures = new Set();
-        let sessionID;
-        const { exitCode } = await runProcess({
-          command,
-          args: [...args, "--model", OPENCODE_MODEL],
-          stdin: await readFile(GH_AW_PROMPT, "utf8"),
-          env,
-          attempt: 0,
-          log: console.error,
-          maxCollectedOutputBytes: 1024 * 1024,
-          onStderrLine(line) {
-            for (const server of getOpenCodeMCPFailures(line)) failures.add(server);
-          },
-          onStdoutLine(line) {
-            let event;
-            try { event = JSON.parse(line); } catch { return; }
-            if (!isOpenCodeEvent(event)) return;
-            sessionID ||= event.sessionID;
-            if (event.type === "error") failures.add("OpenCode");
-          },
-        });
-        if (exitCode !== 0) process.exitCode = exitCode || 1;
-        if (failures.size) throw new Error(`OpenCode failure: ${[...failures].join(", ")}`);
-        if (!sessionID) throw new Error("OpenCode produced no session events");
-      }
-
-      main().catch(error => {
-        console.error(error.message);
-        process.exitCode ||= 1;
-      });
     log-parser: |
       function parseLog(logContent) {
-        return require("./parse_opencode_log.cjs").parseOpenCodeLog(logContent);
+        const result = require("./parse_opencode_log.cjs").parseOpenCodeLog(logContent);
+        const { logEntries, mcpFailures } = result;
+        if (!logEntries.some(({ type }) => type === "session.init"))
+          core.setFailed("OpenCode produced no session events");
+        if (logEntries.some(({ type }) => type === "session.error"))
+          core.setFailed("OpenCode execution failed");
+        if (mcpFailures.length)
+          core.setFailed(`MCP failures: ${mcpFailures.join(", ")}`);
+        return result;
       }
 ---
 
