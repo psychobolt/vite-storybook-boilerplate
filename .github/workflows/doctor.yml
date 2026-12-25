@@ -29,12 +29,8 @@ jobs:
     env:
       REF_NAME: ${{ github.ref_name }}
     outputs:
-      run_id: >-
-        ${{ steps.failed_jobs.outputs.failed_jobs != '' && (steps.latest_status.outputs.run_id || inputs.run_id) || '' }}
-      run_attempt: >-
-        ${{ steps.failed_jobs.outputs.failed_jobs != '' &&
-            (steps.latest_status.outputs.run_attempt || inputs.run_attempt || steps.run_metadata.outputs.run_attempt) || '' }}
-      fix_checked: ${{ steps.fix.outcome == 'success' }}
+      run_id: ${{ steps.failed_jobs.outputs.run_id }}
+      run_attempt: ${{ steps.failed_jobs.outputs.run_attempt }}
       fix_sha: ${{ steps.fix.outputs.sha }}
       failed_jobs: ${{ steps.failed_jobs.outputs.failed_jobs }}
       needs_rebase: >-
@@ -128,11 +124,13 @@ jobs:
               ...repo,
               run_id: Number(RUN_ID),
               attempt_number: Number(RUN_ATTEMPT)
-            })).flatMap(({ conclusion, id, name, html_url = null, steps = null }) =>
-              conclusion === 'failure' ? [{ id, name, url: html_url, steps }] : []
+            })).flatMap(({ conclusion, id, name }) =>
+              conclusion === 'failure' ? [{ id, name }] : []
             );
             if (failedJobs.length) {
               const failedCI = failedJobs.some(({ name }) => name === 'ci' || name.startsWith('ci / '));
+              core.setOutput('run_id', RUN_ID);
+              core.setOutput('run_attempt', RUN_ATTEMPT);
               core.setOutput('failed_jobs', failedCI ? failedJobs.filter(({ name }) => name !== 'finish') : failedJobs);
             }
       - name: Find the fix commit
@@ -159,8 +157,7 @@ jobs:
 
   diagnose:
     needs: route
-    if: >-
-      needs.route.outputs.fix_checked == 'true' && needs.route.outputs.run_id != '' && needs.route.outputs.fix_sha == ''
+    if: needs.route.outputs.run_id && !needs.route.outputs.fix_sha
     permissions:
       actions: read
       checks: read
@@ -176,9 +173,11 @@ jobs:
       failed_jobs: ${{ needs.route.outputs.failed_jobs }}
     secrets: inherit
 
-  rebase:
-    needs: route
-    if: needs.route.outputs.needs_rebase == 'true'
+  dispatch:
+    needs: [route, diagnose]
+    if: >-
+      !cancelled() && !failure() &&
+      (needs.route.outputs.needs_rebase || needs.diagnose.outputs.created_pr_number)
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
@@ -186,10 +185,10 @@ jobs:
     steps:
       - uses: benc-uk/workflow-dispatch@d004979be141727c7a17c28f603e2facc40d0855 # v1.3.3
         with:
-          workflow: sync.yml
+          workflow: ${{ needs.route.outputs.needs_rebase && 'sync.yml' || 'status.yml' }}
           ref: ${{ format('fix/{0}', github.ref_name) }}
           inputs: >-
             {
-              "mode": "rebase",
+              ${{ needs.route.outputs.needs_rebase && '"mode": "rebase",' || '' }}
               "base_ref": ${{ toJSON(github.ref_name) }}
             }

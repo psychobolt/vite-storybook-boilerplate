@@ -1,5 +1,5 @@
 lockfile_version: '4'
-generated_at: '2026-12-21T17:15:27.271982+00:00'
+generated_at: '2026-12-25T00:41:36.459982+00:00'
 apm_version: 1.0.0
 manifest_targets:
 - claude
@@ -152,7 +152,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:e0028ae08379ba86c1820ff15be7d47b1e080aabb17a991400cf5f6e3a6fd9d8
+  content_hash: sha256:a8acd64ab01f52f0c596bfa731efddcc69c61c2943df803e5c152d82461553ed
 - kind: project-relative
   target: claude
   value: .claude/skills/fork
@@ -566,7 +566,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:e0028ae08379ba86c1820ff15be7d47b1e080aabb17a991400cf5f6e3a6fd9d8
+  content_hash: sha256:a8acd64ab01f52f0c596bfa731efddcc69c61c2943df803e5c152d82461553ed
 - kind: project-relative
   target: codex
   value: .agents/skills/fork
@@ -1261,7 +1261,7 @@ local_deployed_file_hashes:
   .agents/skills/app-package/SKILL.md: sha256:c3ebeb405668cb83e54dd2d008a3e7cfd9c74c97199728d9a8437b2b98f45d20
   .agents/skills/app-package/references/routing.md: sha256:e634e5ddd61b525d32cc6fe8bf266479a5ef8db3c8a1d31af7f3aae31a3448d3
   .agents/skills/bootstrap/SKILL.md: sha256:1589a069442fb4205bd0f60d65dbb3065b9d3aeb0116ae364f192591f06f7443
-  .agents/skills/ci/SKILL.md: sha256:e0028ae08379ba86c1820ff15be7d47b1e080aabb17a991400cf5f6e3a6fd9d8
+  .agents/skills/ci/SKILL.md: sha256:a8acd64ab01f52f0c596bfa731efddcc69c61c2943df803e5c152d82461553ed
   .agents/skills/fork/SKILL.md: sha256:6225693e41d31230b2fc4c7531c30e30957c00aec72170bc6be3d31789926a18
   .agents/skills/keys/SKILL.md: sha256:7ccf5b744b814592abe00ac8afe8424a997714f948db1db620890ca662ca9364
   .agents/skills/keys/references/.env.ci: sha256:3093065d0cda361f7092b2ca86e67d3d0e4996bc4548f78bd41d6c1315e3e4c0
@@ -1299,7 +1299,7 @@ local_deployed_file_hashes:
   .claude/skills/app-package/SKILL.md: sha256:c3ebeb405668cb83e54dd2d008a3e7cfd9c74c97199728d9a8437b2b98f45d20
   .claude/skills/app-package/references/routing.md: sha256:e634e5ddd61b525d32cc6fe8bf266479a5ef8db3c8a1d31af7f3aae31a3448d3
   .claude/skills/bootstrap/SKILL.md: sha256:1589a069442fb4205bd0f60d65dbb3065b9d3aeb0116ae364f192591f06f7443
-  .claude/skills/ci/SKILL.md: sha256:e0028ae08379ba86c1820ff15be7d47b1e080aabb17a991400cf5f6e3a6fd9d8
+  .claude/skills/ci/SKILL.md: sha256:a8acd64ab01f52f0c596bfa731efddcc69c61c2943df803e5c152d82461553ed
   .claude/skills/fork/SKILL.md: sha256:6225693e41d31230b2fc4c7531c30e30957c00aec72170bc6be3d31789926a18
   .claude/skills/keys/SKILL.md: sha256:7ccf5b744b814592abe00ac8afe8424a997714f948db1db620890ca662ca9364
   .claude/skills/keys/references/.env.ci: sha256:3093065d0cda361f7092b2ca86e67d3d0e4996bc4548f78bd41d6c1315e3e4c0
