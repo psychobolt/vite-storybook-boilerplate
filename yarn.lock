@@ -2591,10 +2591,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/nonrecursive-glob-match@npm:^1.1.10, @isaacs/nonrecursive-glob-match@npm:^1.1.4":
+"@isaacs/nonrecursive-glob-match@npm:^1.1.10":
   version: 1.1.10
   resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.10"
   checksum: 10c1/0f9254065877c6eda81813bf8d0bf3a7fe576f86b73b3a6144a2f0e2505c988338d7601cbf83cce1fd113540f5c62dd38b5c5c0f3fc00bc089adddf987a50107
+  languageName: node
+  linkType: hard
+
+"@isaacs/nonrecursive-glob-match@npm:^1.1.7":
+  version: 1.1.11
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.11"
+  checksum: 10c1/50c5ec8f7c55ea01b4eb37cdb52c8048444634266b810446d13406f52e986a8dc0b9ebe1ba8f88be8652aa55b3f11fcb2ee9f9c0552b0049d1ee3147e2f44ba5
   languageName: node
   linkType: hard
 
@@ -4735,9 +4742,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@renovatebot/base-image@npm:14.20.0":
-  version: 14.20.0
-  resolution: "@renovatebot/base-image@npm:14.20.0"
+"@renovatebot/base-image@npm:14.20.1":
+  version: 14.20.1
+  resolution: "@renovatebot/base-image@npm:14.20.1"
   dependencies:
     "@containerbase/base": "npm:15.1.58"
   peerDependencies:
@@ -4745,7 +4752,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10c1/e443c9beaf03bd7aaf75c9eac9c6f316084f0798949035e6850a2e9a07e2291fdc9e977459882c9ffdfc8f05f08def3d1443d49c7e403d31569772c1654cc43e
+  checksum: 10c1/dd70efce628e9c64b9cc5d7cdfe4d07d3a6ab77290b5077824f37e5f78375cddd294daeddb7f16d763627fb7ace053dad82b0bb15183213da5a85ec4252512cd
   languageName: node
   linkType: hard
 
@@ -13970,13 +13977,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:11.0.15":
-  version: 11.0.15
-  resolution: "minimatch@npm:11.0.15"
+"minimatch@npm:11.0.16":
+  version: 11.0.16
+  resolution: "minimatch@npm:11.0.16"
   dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.1.4"
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.7"
     brace-expansion: "npm:^5.0.12"
-  checksum: 10c1/8aa27ef63b3f314eea7bb706fa5d73ae2f016eaa5da31b5bcd5f434469d4a911f6866f522cdd5d9eee759fb0a0b667877d4788025dc61c064806a28651827ee9
+  checksum: 10c1/3a8bf7c5db08f33173068e798725e4cb8d25c880c49ef9a504bb2ff08ab27fe01c47b25f781cdf5cd43d6d12f46c4ba2aac27e08af67d029c68efac845e3fa2a
   languageName: node
   linkType: hard
 
@@ -16224,9 +16231,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.51.1":
-  version: 45.51.1
-  resolution: "renovate@npm:45.51.1"
+"renovate@npm:45.51.2":
+  version: 45.51.2
+  resolution: "renovate@npm:45.51.2"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16259,7 +16266,7 @@ __metadata:
     "@pnpm/parse-overrides": "npm:1001.0.4"
     "@qnighy/marshal": "npm:0.1.3"
     "@redis/client": "npm:6.4.0"
-    "@renovatebot/base-image": "npm:14.20.0"
+    "@renovatebot/base-image": "npm:14.20.1"
     "@renovatebot/detect-tools": "npm:5.0.0"
     "@renovatebot/good-enough-parser": "npm:4.0.4"
     "@renovatebot/osv-offline": "npm:4.5.13"
@@ -16315,7 +16322,7 @@ __metadata:
     luxon: "npm:3.7.2"
     markdown-it: "npm:15.1.0"
     markdown-table: "npm:3.1.0"
-    minimatch: "npm:11.0.15"
+    minimatch: "npm:11.0.16"
     moo: "npm:0.5.3"
     ms: "npm:2.1.3"
     neotraverse: "npm:1.0.2"
@@ -16360,7 +16367,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/3064a8598b25e807dd16b290ed0a9e1a57f3758a0cdc1905523e2ed0cef3b385eb88dabfbbd2475a8c242698dbf51ecb106f0fd36f285c574809051ecf152364
+  checksum: 10c1/d496b5eb4e251e0593bf07f7611f38e3010d3708ab58c009a696d0cac46ee4f1dc4d7bd26eeccb1f9524461889667600c77ffdf418a5cf20ee329de5131695ae
   languageName: node
   linkType: hard
 
@@ -19295,7 +19302,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.1"
-    renovate: "npm:45.51.1"
+    renovate: "npm:45.51.2"
     semver: "npm:7.8.6"
     skills: "npm:1.12.2"
     svelte-language-server: "npm:0.19.3"
