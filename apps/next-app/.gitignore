@@ -2,4 +2,5 @@
 .output/
 .vinext/
 .wrangler/
+.cloudflare/
 next-env.d.ts
