@@ -1583,10 +1583,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource/fira-mono@npm:5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource/fira-mono@npm:5.3.1"
-  checksum: 10c1/9c8b1898f0c327a958fde7929eb8d16ad66215e27a029a19589bd7f8f41adec07a93da02b6a97dd0cccffdf44275cb3c72a4cd24764e75fbb7e3dd33663519a7
+"@fontsource/fira-mono@npm:6.0.0":
+  version: 6.0.0
+  resolution: "@fontsource/fira-mono@npm:6.0.0"
+  checksum: 10c1/a4c670139fbb73baa78512dc50d807ef9fb3c0121153f957a9ba15c12e006e85da83d337817baf2fb221fad784a434d2a80da7b24578e91a89fefdf78390f262
   languageName: node
   linkType: hard
 
@@ -18032,7 +18032,7 @@ __metadata:
   dependencies:
     $app: "link:./node_modules/$app"
     "@eslint/js": "npm:10.0.1"
-    "@fontsource/fira-mono": "npm:5.3.1"
+    "@fontsource/fira-mono": "npm:6.0.0"
     "@neoconfetti/svelte": "npm:2.2.2"
     "@sveltejs/adapter-cloudflare": "npm:8.0.2"
     "@sveltejs/adapter-vercel": "npm:7.0.5"
