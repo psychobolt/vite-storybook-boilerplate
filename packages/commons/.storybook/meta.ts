@@ -19,9 +19,9 @@ export class MetaProxy<
   }
 
   protected extend<TOverride extends object>(overrides?: TOverride) {
-    return (
-      overrides ? mergeConfig(this.input, overrides) : this.input
-    ) as Merge<TInput, TOverride>;
+    return (overrides
+      ? mergeConfig(this.input, overrides)
+      : this.input) as unknown as Merge<TInput, TOverride>;
   }
 
   protected type<T extends object>() {
