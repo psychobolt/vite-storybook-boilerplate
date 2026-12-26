@@ -11042,13 +11042,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:15.0.14, glob@npm:^15.0.9":
-  version: 15.0.14
-  resolution: "glob@npm:15.0.14"
+"glob@npm:15.0.15, glob@npm:^15.0.9":
+  version: 15.0.15
+  resolution: "glob@npm:15.0.15"
   dependencies:
-    minimatch: "npm:^11.0.26"
-    path-scurry: "npm:^4.1.5"
-  checksum: 10c1/2c724ac3f52e8bcbf0de9dba5e8db40ea8fde1f1cd13257b7002e4a36c446077246fd3af05eca4c38bdeb4cc058c74a7ffa012e5ea8dd320af9f8ffcbd0922ae
+    minimatch: "npm:^11.0.27"
+    path-scurry: "npm:^4.1.6"
+  checksum: 10c1/cb2a8651c97ee3e6b400a18e6a92482ce3ce1a4d668fd94d9acbdfbcf2adefdda0add9e7a59c6cbb83c7ed36896c770c8b2ca378a9feacfb1ad13afe474a897a
   languageName: node
   linkType: hard
 
@@ -11501,7 +11501,7 @@ __metadata:
     classnames: "npm:2.5.1"
     commons: "workspace:*"
     eslint: "npm:10.17.0"
-    glob: "npm:15.0.14"
+    glob: "npm:15.0.15"
     lit: "npm:3.3.3"
     prettier: "npm:3.10.3"
     react: "npm:19.3.1"
@@ -14004,13 +14004,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.26":
-  version: 11.0.26
-  resolution: "minimatch@npm:11.0.26"
+"minimatch@npm:^11.0.27":
+  version: 11.0.27
+  resolution: "minimatch@npm:11.0.27"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.13"
     brace-expansion: "npm:^5.1.6"
-  checksum: 10c1/6d8644fde14b78eaf1cdee7244a36efdc509fa29dc61c0e68abcf0dc02e15f2067a67edded8e1f1c55ecc0680ae5291eea1ceaaef1143d6450dbb2bafc2bec8c
+  checksum: 10c1/3e1d46d8fcb814b6b69ddaa7ca5417bb55519d111222b25da707f1205a8d8a7fa03ee60daaee5c73d06c42eefde65d1470cf6a0b3082343a3587b5b8b4395c65
   languageName: node
   linkType: hard
 
@@ -15312,10 +15312,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^4.1.5":
-  version: 4.1.5
-  resolution: "path-scurry@npm:4.1.5"
-  checksum: 10c1/2f0697e0b787e4a26a0b3e9048b275f6ff02c1755892e5934dfbc51d8df80e31d2fef23ad9546675f39b6d0a9e1d5cbcd5cdaafdfa15b5c7688210c49df56434
+"path-scurry@npm:^4.1.6":
+  version: 4.1.6
+  resolution: "path-scurry@npm:4.1.6"
+  checksum: 10c1/6b311fab97fced28a687d230ad1e10f2f9ddb2b55f0a6f37a02e7471c66b011be1367b9c76cbf3473dfe4bd598d5e8e86d0261ab798e534ddaa368e98dd48606
   languageName: node
   linkType: hard
 
@@ -16019,7 +16019,7 @@ __metadata:
     commons: "workspace:*"
     eslint: "npm:10.17.0"
     eslint-plugin-react-hooks: "npm:7.1.1"
-    glob: "npm:15.0.14"
+    glob: "npm:15.0.15"
     html-ui: "workspace:*"
     lodash: "npm:4.18.1"
     prop-types: "npm:15.8.1"
