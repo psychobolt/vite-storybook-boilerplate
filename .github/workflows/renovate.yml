@@ -84,6 +84,9 @@ jobs:
         env:
           RENOVATE_REPOSITORIES: ${{ github.repository }}
           RENOVATE_BASE_DIR: ${{ env.DOCKER_USER_HOME }}
+          RENOVATE_GIT_AUTHOR: 'github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>'
+          RENOVATE_GIT_IGNORED_AUTHORS: ${{ vars.RENOVATE_GIT_IGNORED_AUTHORS }}
+          RENOVATE_PLATFORM_COMMIT: disabled
           RENOVATE_PRINT_CONFIG: true
           LOG_LEVEL: debug
         with:

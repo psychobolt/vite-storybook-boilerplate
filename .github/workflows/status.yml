@@ -4,10 +4,6 @@ on:
       - main
       - 'release-*'
   pull_request:
-  workflow_dispatch:
-    inputs:
-      base_ref:
-        type: string
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
@@ -19,8 +15,6 @@ permissions:
 jobs:
   ci:
     uses: ./.github/workflows/ci.yml
-    with:
-      base_ref: ${{ inputs.base_ref }}
     permissions:
       contents: write
       deployments: write

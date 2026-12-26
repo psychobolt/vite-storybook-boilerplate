@@ -49,9 +49,7 @@ safe-outputs:
   report-issues: false
   create-issue: false
   create-pull-request:
-    github-token: ${{ secrets.GITHUB_TOKEN }}
-    head-repo: ${{ github.repository }}
-    head-github-app:
+    github-app:
       client-id: ${{ secrets.BOT_APP_CLIENT_ID }}
       private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
     github-token-for-extra-empty-commit: none
