@@ -79,7 +79,7 @@
     "chromatic": "19.0.3",
     "eslint": "10.17.0",
     "eslint-plugin-jsonc": "3.4.2",
-    "eslint-plugin-package-json": "1.15.1",
+    "eslint-plugin-package-json": "1.15.2",
     "playwright": "1.66.1",
     "prettier": "3.10.3",
     "prettier-config-standard": "7.0.0",
