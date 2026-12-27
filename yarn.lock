@@ -11034,13 +11034,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:15.0.16, glob@npm:^15.0.9":
-  version: 15.0.16
-  resolution: "glob@npm:15.0.16"
+"glob@npm:15.0.17, glob@npm:^15.0.9":
+  version: 15.0.17
+  resolution: "glob@npm:15.0.17"
   dependencies:
     minimatch: "npm:^11.0.28"
     path-scurry: "npm:^4.1.6"
-  checksum: 10c1/7d2ca510d44f1b9abefb7315e5a2ca93514195f158b1d881ba7cd57a4c099368c874b09d1574465bf408af5306dfcb990bc14362cef02f74857d3d620b92e11f
+  checksum: 10c1/a223a42e21dfc4c995e682ed8e090766982e7ac6b05ca1a5755dece925b7c8170202f3b8ad85524e710ad636ff52ec5a71e104b1ad514f84979e221d62992d0e
   languageName: node
   linkType: hard
 
@@ -11493,7 +11493,7 @@ __metadata:
     classnames: "npm:2.5.1"
     commons: "workspace:*"
     eslint: "npm:10.17.0"
-    glob: "npm:15.0.16"
+    glob: "npm:15.0.17"
     lit: "npm:3.3.3"
     prettier: "npm:3.10.3"
     react: "npm:19.3.1"
@@ -16011,7 +16011,7 @@ __metadata:
     commons: "workspace:*"
     eslint: "npm:10.17.0"
     eslint-plugin-react-hooks: "npm:7.1.1"
-    glob: "npm:15.0.16"
+    glob: "npm:15.0.17"
     html-ui: "workspace:*"
     lodash: "npm:4.18.1"
     prop-types: "npm:15.8.1"
