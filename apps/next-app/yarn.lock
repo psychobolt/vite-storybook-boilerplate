@@ -7624,7 +7624,7 @@ __metadata:
     prettier: "npm:3.10.3"
     prettier-config-standard: "npm:7.0.0"
     prettier-plugin-packagejson: "npm:3.1.0"
-    prettier-plugin-sh: "npm:0.20.2"
+    prettier-plugin-sh: "npm:0.21.0"
     prop-types: "npm:15.8.1"
     react: "npm:19.3.1"
     react-dom: "npm:19.3.1"
@@ -8373,15 +8373,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier-plugin-sh@npm:0.20.2":
-  version: 0.20.2
-  resolution: "prettier-plugin-sh@npm:0.20.2"
+"prettier-plugin-sh@npm:0.21.0":
+  version: 0.21.0
+  resolution: "prettier-plugin-sh@npm:0.21.0"
   dependencies:
     "@reteps/dockerfmt": "npm:^0.5.4"
-    sh-syntax: "npm:^0.7.0"
+    sh-syntax: "npm:^0.8.7"
   peerDependencies:
     prettier: ^3.6.0
-  checksum: 10c1/08c1211d5c811ce7120cc6167728cc84e48b723c60cbd474e2c03a691b90de751dac6e9a9ac7c9cde4a3c1ba80f60ed4fa34d3f8e41df1de6bde5d0de872380e
+  checksum: 10c1/229e7a7a5fcd1a37945d46edab869edb22f522211de213afc0d79c6f993b875d43bb35fbba7b1eacf0c713a705689af29738df88f10bf67ca772d5cf9dbc06e5
   languageName: node
   linkType: hard
 
@@ -8985,10 +8985,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sh-syntax@npm:^0.7.0":
-  version: 0.7.0
-  resolution: "sh-syntax@npm:0.7.0"
-  checksum: 10c1/515d313418cb17c52681fb40bcd2b0be5b977f00b04901e12e84679b79be6277fe4b4c88be24bce9aefb2760bb4e8400837bb0ca81c6603fa68c839f33888d4f
+"sh-syntax@npm:^0.8.7":
+  version: 0.8.7
+  resolution: "sh-syntax@npm:0.8.7"
+  checksum: 10c1/b55e207a91914529940594d50e521b77d1d23e2f8597c67e7880a37264a491e3c049d71cebaf0a650fcabf53603365827c23554a5e07f8fcdc5f9add5dc5fbf7
   languageName: node
   linkType: hard
 
