@@ -968,7 +968,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@containerbase/base@npm:15.1.63, @containerbase/base@npm:^15.0.0":
+"@containerbase/base@npm:15.1.63":
   version: 15.1.63
   resolution: "@containerbase/base@npm:15.1.63"
   dependencies:
@@ -979,6 +979,20 @@ __metadata:
     zod:
       optional: true
   checksum: 10c1/ce6a1044905066cda6c2452a40b5c7bbdd63aee6c5254220b152cd45aba105e39a57e57a0d2bd7cee723f183144c0149b796cc41bb61d366e83ecbd224aacf64
+  languageName: node
+  linkType: hard
+
+"@containerbase/base@npm:^15.0.0":
+  version: 15.1.64
+  resolution: "@containerbase/base@npm:15.1.64"
+  dependencies:
+    semver: "npm:^7.8.5"
+  peerDependencies:
+    zod: ^4.0.0
+  peerDependenciesMeta:
+    zod:
+      optional: true
+  checksum: 10c1/ab89b60f6b366d68924d6cdbffd637a1729d78a038ea884a6cd581e818bd4a91f8a3213be10e711a908e4b3382ec0cb8f087c154703fb0dbec80f1834766761a
   languageName: node
   linkType: hard
 
