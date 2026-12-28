@@ -79,6 +79,22 @@ jobs:
           yarn workspace commons turbo run build
           yarn run-script renovate.config.ts > renovate.config.json
           yarn node -p "'version=' + require('renovate/package.json').version" >> "$GITHUB_OUTPUT"
+      - name: Get gh-aw version
+        id: gh_aw
+        run: |
+          version=$(sed -n '1s/^# gh-aw-metadata: //p' .github/workflows/ci-doctor.lock.yml | jq -er '.compiler_version')
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - name: Cache gh-aw
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ runner.temp }}/gh/extensions/gh-aw
+          key: gh-aw-${{ runner.os }}-${{ runner.arch }}-${{ steps.gh_aw.outputs.version }}
+      - name: Install gh-aw
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_AW_VERSION: ${{ steps.gh_aw.outputs.version }}
+          XDG_DATA_HOME: ${{ runner.temp }}
+        run: gh extension install github/gh-aw --pin "$GH_AW_VERSION"
       - name: Self-hosted Renovate
         uses: renovatebot/github-action@6207c0d561960041bfbfef7521f6603c895b286a # v48.0.4
         env:
@@ -95,5 +111,6 @@ jobs:
           token: ${{ steps.get_token.outputs.token }}
           docker-user: ${{ env.DOCKER_USER }}
           docker-volumes: |
-            ${{ steps.yarn_global_folder.outputs.YARN_GLOBAL_FOLDER }}:${{ env.DOCKER_USER_HOME }}/.yarn/berry
+            ${{ steps.yarn_global_folder.outputs.YARN_GLOBAL_FOLDER }}:${{ env.DOCKER_USER_HOME }}/.yarn/berry;
+            ${{ runner.temp }}/gh/extensions/gh-aw/gh-aw:/usr/local/bin/gh-aw:ro
           env-regex: "^(?:(RENOVATE_|YARN_)\\w+|LOG_LEVEL)$"

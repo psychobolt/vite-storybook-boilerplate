@@ -5,5 +5,7 @@
 apps
 packages
 *.pem
-apm.lock.yaml
-yarn.lock
+*-lock.json
+*.lock.yml
+*.lock.yaml
+*.lock

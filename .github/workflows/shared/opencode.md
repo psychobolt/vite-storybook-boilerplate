@@ -49,6 +49,7 @@ engine:
         // CI starts only the gateway servers, not the project's local MCP servers, and cannot answer questions.
         writeSecureOutput("/tmp/gh-aw/opencode-mcp.json", JSON.stringify({
           mcp: { servers: gateway },
+          websearch: { provider: "tinyfish" },
           policies: [
             { action: "mcp.use", resource: "*", effect: "deny" },
             ...Object.keys(gateway).map(resource => ({ action: "mcp.use", resource, effect: "allow" })),

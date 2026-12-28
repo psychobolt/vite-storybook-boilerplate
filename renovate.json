@@ -2,7 +2,27 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "baseBranchPatterns": ["$default", "bitbucket"],
   "useBaseBranchConfig": "merge",
+  "github-actions": {
+    "managerFilePatterns": [".github/workflows/*.md"]
+  },
   "packageRules": [
+    {
+      "matchManagers": ["github-actions"],
+      "matchFileNames": [".github/workflows/*.lock.yml"],
+      "enabled": false
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "matchFileNames": [".github/workflows/*.md"],
+      "postUpgradeTasks": {
+        "commands": ["gh-aw compile --no-check-update"],
+        "fileFilters": [
+          ".github/workflows/*.lock.yml",
+          ".github/aw/actions-lock.json"
+        ],
+        "executionMode": "branch"
+      }
+    },
     {
       "matchPackageNames": ["actions/node-versions"],
       "allowedVersions": "< 25"

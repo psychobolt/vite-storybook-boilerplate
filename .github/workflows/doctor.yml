@@ -33,8 +33,6 @@ jobs:
       run_attempt: ${{ steps.failed_jobs.outputs.run_attempt }}
       fix_sha: ${{ steps.fix.outputs.sha }}
       failed_jobs: ${{ steps.failed_jobs.outputs.failed_jobs }}
-      needs_rebase: >-
-        ${{ steps.fix.outputs.sha != '' && steps.fix.outputs.parent_sha != github.sha && 'true' || '' }}
       pr_number: ${{ steps.verify_pr.outputs.pr_number }}
     steps:
       - name: Fetch latest CI status
@@ -136,20 +134,19 @@ jobs:
       - name: Find the fix commit
         id: fix
         if: >-
-          steps.latest_status.outcome == 'success' ||
-          steps.failed_jobs.outputs.failed_jobs != ''
+          vars.DOCTOR_REBASE != 'false' &&
+          (!join(inputs.*, '') || steps.failed_jobs.outputs.failed_jobs)
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
             try {
               const branch = `fix/${process.env.REF_NAME}`;
-              const { data: { name, commit: { sha, parents } } } = await github.rest.repos.getBranch({
+              const { data: { name, commit: { sha } } } = await github.rest.repos.getBranch({
                 ...context.repo,
                 branch
               });
               if (name !== branch) return;
               core.setOutput('sha', sha);
-              core.setOutput('parent_sha', parents.length === 1 ? parents[0].sha : '');
             } catch (error) {
               if (error.status === 404) return;
               throw error;
@@ -175,7 +172,7 @@ jobs:
 
   rebase:
     needs: route
-    if: needs.route.outputs.needs_rebase
+    if: needs.route.outputs.fix_sha
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:

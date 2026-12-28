@@ -17,13 +17,10 @@ on:
     inputs:
       base_ref:
         type: string
-        description: The base ref to compare against for changes.
       head_ref:
         type: string
-        description: The head ref to compare changes against for changes. If specified, it overrides the base_ref.
       diff_count:
         type: string
-        description: The number of commits to consider for the diff.
 
 concurrency:
   group: ${{ github.workflow != 'ci' && 'ci-' || '' }}${{ github.workflow }}-${{ inputs.ref_name || github.head_ref || github.ref_name }}
@@ -102,9 +99,9 @@ jobs:
       contents: read
       pull-requests: read
     env:
-      BASE_REF: ${{ inputs.base_ref || github.base_ref }}
       TURBO_GLOBAL_WARNING_DISABLED: 1
     outputs:
+      base_ref: ${{ steps.base.outputs.ref }}
       package_names: ${{ steps.changes.outputs.package_names }}
       apps: ${{ steps.filter.outputs.apps }}
       commons: ${{ steps.filter.outputs.commons }}
@@ -117,8 +114,16 @@ jobs:
           fetch-depth: ${{ inputs.diff_count || 2 }}
           ref: ${{ inputs.ref_name || github.ref }}
       - name: Fetch base branch
-        if: env.BASE_REF != ''
-        run: git fetch --depth=1 -- origin "$BASE_REF:base_branch"
+        id: base
+        if: inputs.base_ref || github.event_name != 'push'
+        env:
+          BASE_REF: ${{ inputs.base_ref }}
+        run: |
+          if [[ -z "$BASE_REF" ]]; then
+            BASE_REF=$(sed -nE 's|^BASE_REF=(origin/)?||p' .env.defaults)
+          fi
+          git fetch --depth=1 origin "refs/heads/$BASE_REF:base_branch"
+          echo "ref=$BASE_REF" >> "$GITHUB_OUTPUT"
       - name: Setup Node.js environment
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
@@ -141,7 +146,7 @@ jobs:
               - '.github/workflows/ci.yml'
               - '.github/workflows/packages.yml'
               - '.github/workflows/package.yml'
-          base: ${{ inputs.head_ref || (env.BASE_REF && 'base_branch') || '' }}
+          base: ${{ inputs.head_ref || (steps.base.outputs.ref && 'base_branch') || '' }}
           ref: ${{ inputs.ref_name }}
           initial-fetch-depth: ${{ inputs.diff_count || 2 }}
       - name: Resolve package diff base
@@ -169,7 +174,7 @@ jobs:
         env:
           TURBO_TELEMETRY_DISABLED: 1
         with:
-          from: ${{ inputs.head_ref || (env.BASE_REF && 'base_branch') || steps.diff_base.outputs.ref }}
+          from: ${{ inputs.head_ref || (steps.base.outputs.ref && 'base_branch') || steps.diff_base.outputs.ref }}
 
   apps:
     needs: diff
@@ -182,7 +187,7 @@ jobs:
     secrets: inherit
     with:
       ref_name: ${{ inputs.ref_name }}
-      base_ref: ${{ inputs.base_ref || github.base_ref }}
+      base_ref: ${{ needs.diff.outputs.base_ref }}
       package_names: ${{ needs.diff.outputs.package_names }}
       force: ${{ needs.diff.outputs.apps == 'true' }}
 

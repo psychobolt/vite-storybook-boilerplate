@@ -63,7 +63,7 @@ jobs:
         id: checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          fetch-depth: ${{ inputs.mode == 'rebase' && 2 || 0 }}
+          fetch-depth: 0
           ref: refs/heads/${{ env.REF_NAME }}
       - name: Load environment variables
         id: dotenv
@@ -123,7 +123,7 @@ jobs:
           user_id=$(gh api "/users/$APP_SLUG[bot]" --jq .id)
           git config --global user.name "$APP_SLUG[bot]"
           git config --global user.email "$user_id+$APP_SLUG[bot]@users.noreply.github.com"
-      - name: Rebase head commit
+      - name: Rebase head commits
         id: rebase
         if: >-
           inputs.mode == 'rebase' && steps.base.outputs.sha != '' &&
@@ -133,11 +133,11 @@ jobs:
           HEAD_SHA: ${{ steps.checkout.outputs.commit }}
           BASE_SHA: ${{ steps.base.outputs.sha }}
         run: |
-          parent=$(git show -s --format=%P "$HEAD_SHA")
-          [[ -n "$parent" ]] || exit 1
-          [[ "$parent" != "$BASE_SHA" ]] || exit 0
-          git switch --detach "$BASE_SHA"
-          git cherry-pick --empty=drop "$HEAD_SHA"
+          author=$(git show -s --format=%ae "$BASE_SHA")
+          old_base=$(git log -1 --first-parent --fixed-strings --author="<$author>" --format=%H "$HEAD_SHA")
+          [[ -n "$old_base" && "$old_base" != "$HEAD_SHA" ]]
+          [[ "$old_base" != "$BASE_SHA" ]] || exit 0
+          git rebase --onto "$BASE_SHA" "$old_base" "$HEAD_SHA"
           sha=$(git rev-parse HEAD)
           printf 'sha=%s\n' "$sha" >> "$GITHUB_OUTPUT"
       - name: Set Yarn global folder
