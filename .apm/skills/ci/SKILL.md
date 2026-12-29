@@ -21,8 +21,8 @@ Use the procedure below to diagnose failures and the [workflow practices](#workf
 5. **Classify the cause.** Classify the failure as an environment/setup issue, dependency-resolution issue, flaky or external failure, or a genuine code/configuration regression.
 6. **Reproduce the failure.** Run the smallest relevant check in the existing checkout. Reuse installed dependencies and follow documented workspace setup only as needed.
 7. **Propose the smallest fix.** Prioritize a reliable diagnosis. When a fix is in scope and supported by the evidence, keep it narrow and do not weaken, skip, or conceal CI checks. Leave the checkout unchanged when no safe fix is supported.
-8. **Validate the change.** Format changed files before rerunning the relevant lint and validation commands.
-9. **Report findings.** Summarize the cause and evidence, reproduction commands and results, any proposed change and its validation, and missing evidence or CI-only limitations. Distinguish a validated local fix from an unverified proposal; a local check does not establish that CI passed.
+8. **Validate the change.** Format changed files before rerunning the relevant lint and validation commands. Once the upstream failure is resolved, rerun the affected downstream checks it blocked. For deployment jobs, validate build and other prerequisites without publishing or deploying.
+9. **Report findings.** Summarize the cause, evidence, reproduction commands and results, and any proposed change and its validation. List remaining failures and unverified checks, explaining any missing evidence or CI-only limitations. Distinguish a validated local fix from an unverified proposal; a local check does not establish that CI passed.
 
 ## Workflow practices
 

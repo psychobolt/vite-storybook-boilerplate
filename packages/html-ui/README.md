@@ -1,7 +1,5 @@
 # HTML UI
 
-[<img src="https://codecov.io/gh/psychobolt/vite-storybook-boilerplate/branch/main/graph/badge.svg?flag=html-ui&component-id=html-ui" alt>](https://codecov.io/gh/psychobolt/vite-storybook-boilerplate/tree/main/packages/html-ui)
-
 UI Components used for the [svelte-app demo](https://bitbucket.org/psychobolt/vite-storybook-boilerplate/src/main/apps/svelte-app).
 
 Powered by:
