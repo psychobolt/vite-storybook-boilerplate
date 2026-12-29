@@ -13976,13 +13976,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:11.0.20":
-  version: 11.0.20
-  resolution: "minimatch@npm:11.0.20"
+"minimatch@npm:11.0.21":
+  version: 11.0.21
+  resolution: "minimatch@npm:11.0.21"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.8"
     brace-expansion: "npm:^5.0.12"
-  checksum: 10c1/24fd54c9078966e993ad61f98453e38dbf29ace9ac86a535fc39674f66b041c6340b3f84d8dfe1821ea5c0552b7c0bc4b5886077a3ad1e175b830a8a5238204a
+  checksum: 10c1/bdeb5e0908f3e31b77937104045c1ea19a06954eb936a5014703fb5e4a49cb11e55dc106770488c712d51f2eb202de469ad7fd286437ec032542524d08352783
   languageName: node
   linkType: hard
 
@@ -16230,9 +16230,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.57.1":
-  version: 45.57.1
-  resolution: "renovate@npm:45.57.1"
+"renovate@npm:45.57.2":
+  version: 45.57.2
+  resolution: "renovate@npm:45.57.2"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16321,7 +16321,7 @@ __metadata:
     luxon: "npm:3.7.2"
     markdown-it: "npm:15.1.1"
     markdown-table: "npm:3.1.0"
-    minimatch: "npm:11.0.20"
+    minimatch: "npm:11.0.21"
     moo: "npm:0.5.3"
     ms: "npm:2.1.3"
     neotraverse: "npm:1.0.2"
@@ -16366,7 +16366,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/16e3a56f847b4509bd862f4464442320ba99343e3b82d687f290de34d38432ec37c4479dce161c1d42f80adef6a65cf0afa665f4b4aa5bab1983ca6f6a50db0d
+  checksum: 10c1/83b5369fc008c00e52bc201953c051673b94a9a7587c403d6235415eebd4ba0a50094cbf63b290d3c1f6e7a815d5b47bf53ddd5934fbe0b5e62779f3ff966197
   languageName: node
   linkType: hard
 
@@ -19300,7 +19300,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.1"
-    renovate: "npm:45.57.1"
+    renovate: "npm:45.57.2"
     semver: "npm:7.8.6"
     skills: "npm:1.13.1"
     svelte-language-server: "npm:0.19.3"
