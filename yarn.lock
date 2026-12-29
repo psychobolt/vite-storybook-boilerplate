@@ -17281,9 +17281,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"skills@npm:1.13.0":
-  version: 1.13.0
-  resolution: "skills@npm:1.13.0"
+"skills@npm:1.13.1":
+  version: 1.13.1
+  resolution: "skills@npm:1.13.1"
   dependencies:
     nostics: "npm:^1.4.0"
     tar: "npm:^8.1.5"
@@ -17291,7 +17291,7 @@ __metadata:
   bin:
     add-skill: bin/cli.mjs
     skills: bin/cli.mjs
-  checksum: 10c1/0a8cc21b4a69959e785638c5e010100f482abfa40aac33a3d46dc9d4a1f6f158e2262eb26afdaecfc304ba95cb1e5cef5ca91f0b13249bf31f16ab48b8c9a6ac
+  checksum: 10c1/7b45f3cde0d9bf59720b192142d2680dc1ff0458c181a8f1c6379803f3dbdd094df84ad69464e73900634ade187ef45dcc55ef56e0294c4f696f76c59e4ed4d2
   languageName: node
   linkType: hard
 
@@ -19302,7 +19302,7 @@ __metadata:
     playwright: "npm:1.66.1"
     renovate: "npm:45.57.0"
     semver: "npm:7.8.6"
-    skills: "npm:1.13.0"
+    skills: "npm:1.13.1"
     svelte-language-server: "npm:0.19.3"
     turbo: "npm:2.11.18"
     typescript: "npm:6.0.3"
