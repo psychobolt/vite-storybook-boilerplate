@@ -13098,9 +13098,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"markdown-it@npm:15.1.1":
-  version: 15.1.1
-  resolution: "markdown-it@npm:15.1.1"
+"markdown-it@npm:15.2.0":
+  version: 15.2.0
+  resolution: "markdown-it@npm:15.2.0"
   dependencies:
     argparse: "npm:^3.0.4"
     entities: "npm:^8.1.0"
@@ -13110,7 +13110,7 @@ __metadata:
     uc.micro: "npm:^3.0.0"
   bin:
     markdown-it: bin/markdown-it.mjs
-  checksum: 10c1/5c864116f843cb63fe80cf5aa08ca2a5c3ad79f6d6cd8142d40057da3d44f7d2741f12f358c47dcc79779deec8891c021dc3001f9d211b467bd7f5a1b92ae497
+  checksum: 10c1/897f095199bb98b437e5bcce6f5572114703865a3d417bf4507c858925f0265cd05193ef57105e8c3f0bab511354794909035e147953721137d163d3b573a26f
   languageName: node
   linkType: hard
 
@@ -16230,9 +16230,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.57.2":
-  version: 45.57.2
-  resolution: "renovate@npm:45.57.2"
+"renovate@npm:45.57.3":
+  version: 45.57.3
+  resolution: "renovate@npm:45.57.3"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16319,7 +16319,7 @@ __metadata:
     jsonc-weaver: "npm:0.3.1"
     klona: "npm:2.0.6"
     luxon: "npm:3.7.2"
-    markdown-it: "npm:15.1.1"
+    markdown-it: "npm:15.2.0"
     markdown-table: "npm:3.1.0"
     minimatch: "npm:11.0.21"
     moo: "npm:0.5.3"
@@ -16366,7 +16366,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/83b5369fc008c00e52bc201953c051673b94a9a7587c403d6235415eebd4ba0a50094cbf63b290d3c1f6e7a815d5b47bf53ddd5934fbe0b5e62779f3ff966197
+  checksum: 10c1/3a79c22dacd536084d9c1e69580c7d62293938de2367ac1f9f2aab8c02249af1f612ce8879922c8c349c50143fb93d8606378d05c6605b73274510b744f3219f
   languageName: node
   linkType: hard
 
@@ -19300,7 +19300,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.1"
-    renovate: "npm:45.57.2"
+    renovate: "npm:45.57.3"
     semver: "npm:7.8.6"
     skills: "npm:1.13.1"
     svelte-language-server: "npm:0.19.3"
