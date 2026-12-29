@@ -7253,13 +7253,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"aria-query@npm:5.3.1":
-  version: 5.3.1
-  resolution: "aria-query@npm:5.3.1"
-  checksum: 10c1/412c7cb01bf4727b21f4ccfd7eb87d61d1b1e61cffa4107829d03f58bb02722b89cf341707e6e236144dca06c87f86131dd7578d2827b7aa30d6166dc8bebfe7
-  languageName: node
-  linkType: hard
-
 "aria-query@npm:^5.0.0, aria-query@npm:^5.3.2":
   version: 5.3.2
   resolution: "aria-query@npm:5.3.2"
@@ -18065,7 +18058,7 @@ __metadata:
     stylelint: "npm:18.3.0"
     stylelint-config-prettier-scss: "npm:1.0.0"
     stylelint-config-standard-scss: "npm:18.0.0"
-    svelte: "npm:5.63.0"
+    svelte: "npm:5.63.1"
     svelte-check: "npm:4.8.2"
     svelte-eslint-parser: "npm:1.13.0"
     svelte-language-server: "npm:0.19.3"
@@ -18161,17 +18154,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"svelte@npm:5.63.0":
-  version: 5.63.0
-  resolution: "svelte@npm:5.63.0"
+"svelte@npm:5.63.1":
+  version: 5.63.1
+  resolution: "svelte@npm:5.63.1"
   dependencies:
     "@jridgewell/remapping": "npm:^2.3.5"
     "@jridgewell/sourcemap-codec": "npm:^1.6.0"
     "@sveltejs/acorn-typescript": "npm:^1.0.13"
     "@types/estree": "npm:^1.0.9"
     acorn: "npm:^8.18.0"
-    aria-query: "npm:5.3.1"
-    axobject-query: "npm:^4.1.0"
     devalue: "npm:^6.0.4"
     esm-env: "npm:^1.2.1"
     esrap: "npm:^2.4.2"
@@ -18179,7 +18170,7 @@ __metadata:
     locate-character: "npm:^3.0.0"
     magic-string: "npm:^0.30.11"
     zimmerframe: "npm:^1.1.2"
-  checksum: 10c1/5a7d98d10d2717c4bf8c415a0cab6b9123e8ca131fc35127b25f4bdaa74561ca52bb8efa607ccdee9d7b969574e33e86c932e54ba989e21f6606775f64ffe1ff
+  checksum: 10c1/b6097655f80326f0b8b574368ec28a5d3e3f7d3959c8e7e32a6c57cdb589cc0f8603d16042548dd08ddf6f072289caa08c62999911468e522bdbe8da31277b5f
   languageName: node
   linkType: hard
 
