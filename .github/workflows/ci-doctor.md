@@ -45,24 +45,32 @@ network:
 checkout:
   pull-request: false
   ref: ${{ github.sha }}
+  fetch-depth: 2
   fetch:
     - ${{ github.event.repository.default_branch }}
 safe-outputs:
-  github-app:
-    client-id: ${{ secrets.BOT_APP_CLIENT_ID }}
-    private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
   threat-detection: false
   report-issues: false
   create-issue:
+    github-app:
+      client-id: ${{ secrets.BOT_APP_CLIENT_ID }}
+      private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
     deduplicate-by-title: true
     title-prefix: '[CI Doctor PR #${{ inputs.pr_number }}] '
     body-footer: 'Parent PR #${{ inputs.pr_number }}'
   update-issue:
+    github-app:
+      client-id: ${{ secrets.BOT_APP_CLIENT_ID }}
+      private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
     target: '*'
     required-title-prefix: '[CI Doctor PR #${{ inputs.pr_number }}] '
     operation: append
   create-pull-request:
-    allow-workflows: true
+    github-app:
+      client-id: ${{ secrets.BOT_APP_CLIENT_ID }}
+      private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
+      permissions:
+        workflows: write
     github-token-for-extra-empty-commit: none
     stacked: false
     draft: false
