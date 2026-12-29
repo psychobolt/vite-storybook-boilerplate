@@ -53,5 +53,5 @@ export default defineConfig(
 			'package-json/valid-devDependencies': 0
 		}
 	},
-	globalIgnores(['.svelte-kit/', '.vercel/', '.wrangler/'])
+	globalIgnores(['.svelte-kit/', '.vercel/', '.cloudflare/'])
 );
