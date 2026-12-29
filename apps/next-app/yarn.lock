@@ -2132,15 +2132,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/builder-vite@npm:10.6.11":
-  version: 10.6.11
-  resolution: "@storybook/builder-vite@npm:10.6.11"
-  dependencies:
-    ts-dedent: "npm:^2.0.0"
+"@storybook/builder-vite@npm:11.1.2":
+  version: 11.1.2
+  resolution: "@storybook/builder-vite@npm:11.1.2"
   peerDependencies:
-    storybook: ^10.6.11
-    vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
-  checksum: 10c1/cfadb9f2b068ccc26718962e3daea318b8eb16f05edf4ac256b9ee7376633e6da79293007a20a116f58c219cccb4a76dff403f58f026cba317983df511d48304
+    storybook: ^11.1.2
+    vite: ^6.3.0 || ^7.0.0 || ^8.0.0
+  checksum: 10c1/d6f8d5679251e0faa33026eb476727648894e5407ba08b74563c4cf394bdabf79a99b4b1d722b4d5e1ec4847e5c5039b51126326e78b78946af735cf161650bf
   languageName: node
   linkType: hard
 
@@ -3821,7 +3819,7 @@ __metadata:
   resolution: "commons@portal:../../packages/commons::locator=next-app%40workspace%3A."
   dependencies:
     "@chromatic-com/storybook": "npm:5.6.2"
-    "@storybook/builder-vite": "npm:10.6.11"
+    "@storybook/builder-vite": "npm:11.1.2"
     "@types/eslint": "npm:9.6.1"
     "@types/lodash": "npm:4.17.28"
     "@types/react": "npm:19.3.4"
@@ -3833,7 +3831,7 @@ __metadata:
     chokidar: "npm:6.0.1"
     cors: "npm:2.8.6"
     eslint-plugin-mdx: "npm:3.10.2"
-    eslint-plugin-storybook: "npm:10.6.11"
+    eslint-plugin-storybook: "npm:11.1.2"
     glob-to-regexp: "npm:0.4.1"
     jiti: "npm:2.7.0"
     lint-staged: "npm:17.7.1"
@@ -4913,15 +4911,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-storybook@npm:10.6.11":
-  version: 10.6.11
-  resolution: "eslint-plugin-storybook@npm:10.6.11"
+"eslint-plugin-storybook@npm:11.1.2":
+  version: 11.1.2
+  resolution: "eslint-plugin-storybook@npm:11.1.2"
   dependencies:
     "@typescript-eslint/types": "npm:^8.60.0"
     "@typescript-eslint/utils": "npm:^8.60.0"
   peerDependencies:
     eslint: ">=8"
-  checksum: 10c1/c8fa774a48d6a8df077dc70090a11878b379ff401c5d1fd9d890b02ab073da5ba32c825cf39c00c7deb6d428d474b341dc0253302d32f754dc076f23032c61f5
+  checksum: 10c1/53abd0289fe709f506e8a716ea90d7bba3fc1edc7c59b578b6650df31e9ed2d64cb29e931cdd1b6d6d97f0206aa24aa09448ecad19493172a50f149593ace72b
   languageName: node
   linkType: hard
 
@@ -9719,13 +9717,6 @@ __metadata:
   peerDependencies:
     typescript: ">=4.8.4"
   checksum: 10c1/ea35dee0d33fa186a481d68f0e15a2bfae37ff8a5d9e000e94225f358385aa57b09ab36b2e2b2281ff5825a92b99e02b0730538d6db0bdf512d2f31c69e6b18a
-  languageName: node
-  linkType: hard
-
-"ts-dedent@npm:^2.0.0":
-  version: 2.3.0
-  resolution: "ts-dedent@npm:2.3.0"
-  checksum: 10c1/8735bdffdfb5cdeee6d2ad2fd0bbee731b3a50a76962f1d1af89bb6f5caaa8eb658b3b11363f492510fa4ca85c77cd274ff3d9e25f85a2a7a5b369a78b6ad30e
   languageName: node
   linkType: hard
 
