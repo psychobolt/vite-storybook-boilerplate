@@ -22,6 +22,7 @@ jobs:
           client-id: ${{ secrets.BOT_APP_CLIENT_ID }}
           private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
           permission-contents: write
+          permission-issues: write
           permission-pull-requests: write
       - name: Find and Close Fix PRs
         if: github.event.pull_request.user.login == format('{0}[bot]', steps.get_token.outputs.app-slug)
@@ -52,3 +53,31 @@ jobs:
             if (matches.length && pulls.length === matches.length) {
               await github.rest.git.deleteRef({ ...repo, ref: `heads/${fixRef}` });
             }
+      - name: Find and Close Tracking Issues
+        if: >-
+          !cancelled() &&
+          github.event.pull_request.user.login == format('{0}[bot]', steps.get_token.outputs.app-slug)
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        with:
+          github-token: ${{ steps.get_token.outputs.token }}
+          script: |
+            const {
+              repo,
+              payload: {
+                pull_request: {
+                  number,
+                  user: { login }
+                }
+              }
+            } = context;
+            const authors = [login, 'github-actions[bot]'];
+            const issues = await github.paginate(github.rest.issues.listForRepo, { ...repo, state: 'open' });
+            const matches = issues.filter(
+              ({ pull_request, title, user }) =>
+                !pull_request && authors.includes(user?.login) && title.startsWith(`[CI Doctor PR #${number}] `)
+            );
+            await Promise.all(
+              matches.map(({ number: issue_number }) =>
+                github.rest.issues.update({ ...repo, issue_number, state: 'closed' })
+              )
+            );
