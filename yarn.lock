@@ -2584,6 +2584,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@isaacs/nonrecursive-glob-match@npm:^1.1.14":
+  version: 1.1.14
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.14"
+  checksum: 10c1/f31b5e73ddf57da643ca1e0cb24a237f67fa1aa50191e54e7c0f3cff47a149852abff5d250b30f7332f4feac0a53499bffdeda26016b5a4ec947b45ccc29dab7
+  languageName: node
+  linkType: hard
+
 "@joshwooding/vite-plugin-react-docgen-typescript@npm:^0.7.0":
   version: 0.7.0
   resolution: "@joshwooding/vite-plugin-react-docgen-typescript@npm:0.7.0"
@@ -11036,13 +11043,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:15.0.18, glob@npm:^15.0.9":
-  version: 15.0.18
-  resolution: "glob@npm:15.0.18"
+"glob@npm:15.0.19, glob@npm:^15.0.9":
+  version: 15.0.19
+  resolution: "glob@npm:15.0.19"
   dependencies:
-    minimatch: "npm:^11.0.29"
+    minimatch: "npm:^11.0.30"
     path-scurry: "npm:^4.1.8"
-  checksum: 10c1/4ff638af5e5340630b1985db26da8ce136059cc6aa59bbfe1b4d58873619b171c46522c7f95d328c850b45e99fb9c7d374529cbe0c891e286dc32c967f049222
+  checksum: 10c1/1c0be27a50025e6339fe2e55f0bd7937c3a295fe97df82d984f89914f7f7ed3ceddea19e7a86b042c597d03d75d26dc507c323b95b2e2a72d02a1c4105507a6d
   languageName: node
   linkType: hard
 
@@ -11495,7 +11502,7 @@ __metadata:
     classnames: "npm:2.5.1"
     commons: "workspace:*"
     eslint: "npm:10.17.0"
-    glob: "npm:15.0.18"
+    glob: "npm:15.0.19"
     lit: "npm:3.3.3"
     prettier: "npm:3.10.3"
     react: "npm:19.3.1"
@@ -14007,13 +14014,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.29":
-  version: 11.0.29
-  resolution: "minimatch@npm:11.0.29"
+"minimatch@npm:^11.0.30":
+  version: 11.0.30
+  resolution: "minimatch@npm:11.0.30"
   dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.1.13"
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.14"
     brace-expansion: "npm:^5.1.6"
-  checksum: 10c1/cff82f5c994d79276dd35b600491e56b8d5772fa49e756f701fd75656bcf18c378c09f1ab25c8a22913592bcfcaae19c32e3e86d9bb5492f24a987c2d9f11053
+  checksum: 10c1/99b8e410e1d82d1a9e8019e302922302d8a4705351892296c54c66d12a209c54ebe9200858717099dc8cded04bbfcb81cd221c40e3b54dc956e24b6bb2d14c30
   languageName: node
   linkType: hard
 
@@ -16022,7 +16029,7 @@ __metadata:
     commons: "workspace:*"
     eslint: "npm:10.17.0"
     eslint-plugin-react-hooks: "npm:7.1.1"
-    glob: "npm:15.0.18"
+    glob: "npm:15.0.19"
     html-ui: "workspace:*"
     lodash: "npm:4.18.1"
     prop-types: "npm:15.8.1"
