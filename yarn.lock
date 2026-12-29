@@ -14465,7 +14465,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-gyp@npm:^13.1.0, node-gyp@npm:latest":
+"node-gyp@npm:^13.2.0, node-gyp@npm:latest":
   version: 13.2.0
   resolution: "node-gyp@npm:13.2.0"
   dependencies:
@@ -15915,14 +15915,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"re2@npm:1.27.2":
-  version: 1.27.2
-  resolution: "re2@npm:1.27.2"
+"re2@npm:1.27.3":
+  version: 1.27.3
+  resolution: "re2@npm:1.27.3"
   dependencies:
     install-artifact-from-github: "npm:^1.8.1"
     nan: "npm:^2.30.0"
-    node-gyp: "npm:^13.1.0"
-  checksum: 10c1/1d08c0008b5ce954f142c1b1e70bada9d0d279e3e1d604421f28de66aba2be8bb61e9791008fdbaa357e2c49f14947bd4b7c535d4a3e69ec4cf97ed4c09dc808
+    node-gyp: "npm:^13.2.0"
+  checksum: 10c1/987c3e542faeb213a1453a005b200e791f0732741ca34e5695ea2d1a4928a7322bf87307c41f2808a7ef42ffff9474542de23276665fe3e55fd1714920e9c210
   languageName: node
   linkType: hard
 
@@ -16230,9 +16230,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.58.1":
-  version: 45.58.1
-  resolution: "renovate@npm:45.58.1"
+"renovate@npm:45.58.2":
+  version: 45.58.2
+  resolution: "renovate@npm:45.58.2"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16335,7 +16335,7 @@ __metadata:
     prettier: "npm:3.10.3"
     protobufjs: "npm:8.8.1"
     punycode: "npm:2.3.1"
-    re2: "npm:1.27.2"
+    re2: "npm:1.27.3"
     remark: "npm:15.0.1"
     remark-gfm: "npm:4.0.1"
     remark-github: "npm:12.0.0"
@@ -16366,7 +16366,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/2207851a7a04bea094e3e42d889d00ef3110cdbc5dba9c54a0ae464237c3ff439731e5cd086cc0212dc60735eba331d38a0295dc6b19d1c115b103f7bc6ff4f1
+  checksum: 10c1/96bb1ce853176f442f37c1a4f733265277155cc423f4bb19ef2751136408e07bbc39e7dab4c269ea8018ba3f0b43741ae1f79c45d430fd156fe7b7fe5e6061bf
   languageName: node
   linkType: hard
 
@@ -19300,7 +19300,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.1"
-    renovate: "npm:45.58.1"
+    renovate: "npm:45.58.2"
     semver: "npm:7.8.6"
     skills: "npm:1.13.1"
     svelte-language-server: "npm:0.19.3"
