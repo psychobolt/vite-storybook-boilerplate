@@ -18058,7 +18058,7 @@ __metadata:
     stylelint: "npm:18.3.0"
     stylelint-config-prettier-scss: "npm:1.0.0"
     stylelint-config-standard-scss: "npm:18.0.0"
-    svelte: "npm:5.63.1"
+    svelte: "npm:5.64.0"
     svelte-check: "npm:4.8.2"
     svelte-eslint-parser: "npm:1.13.0"
     svelte-language-server: "npm:0.19.3"
@@ -18154,9 +18154,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"svelte@npm:5.63.1":
-  version: 5.63.1
-  resolution: "svelte@npm:5.63.1"
+"svelte@npm:5.64.0":
+  version: 5.64.0
+  resolution: "svelte@npm:5.64.0"
   dependencies:
     "@jridgewell/remapping": "npm:^2.3.5"
     "@jridgewell/sourcemap-codec": "npm:^1.6.0"
@@ -18170,7 +18170,7 @@ __metadata:
     locate-character: "npm:^3.0.0"
     magic-string: "npm:^0.30.11"
     zimmerframe: "npm:^1.1.2"
-  checksum: 10c1/b6097655f80326f0b8b574368ec28a5d3e3f7d3959c8e7e32a6c57cdb589cc0f8603d16042548dd08ddf6f072289caa08c62999911468e522bdbe8da31277b5f
+  checksum: 10c1/f5e461edb86364cb36b08ef9c7f525f0b990e22d95e07ec5a5c36ff85f8493ac4f12a41e60612b9b0ffc8f42b7e8d8f77cbe957f9abc28d22cca7b15ed9b6d24
   languageName: node
   linkType: hard
 
