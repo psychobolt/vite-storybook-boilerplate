@@ -3832,7 +3832,7 @@ __metadata:
     autoprefixer: "npm:10.7.1"
     chokidar: "npm:6.0.1"
     cors: "npm:2.8.6"
-    eslint-plugin-mdx: "npm:3.10.2"
+    eslint-plugin-mdx: "npm:3.10.3"
     eslint-plugin-storybook: "npm:10.6.11"
     glob-to-regexp: "npm:0.4.1"
     jiti: "npm:2.7.0"
@@ -4704,9 +4704,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-mdx@npm:^3.10.2":
-  version: 3.10.2
-  resolution: "eslint-mdx@npm:3.10.2"
+"eslint-mdx@npm:^3.10.3":
+  version: 3.10.3
+  resolution: "eslint-mdx@npm:3.10.3"
   dependencies:
     acorn: "npm:^8.19.2"
     acorn-jsx: "npm:^5.3.2"
@@ -4731,7 +4731,7 @@ __metadata:
   peerDependenciesMeta:
     "@types/estree":
       optional: true
-  checksum: 10c1/04c87d0d66abdbeabc48f339287f003cd4d646e53accf01aef78e497afe8b31a59df2bf6381d9146ff4fdce9fdf07ae0ed18efbd27feaf1671fa3efc7cf9c16e
+  checksum: 10c1/18b2d71a516b0292b4d94d4d8482fb2d9c9d4d9a65d77da863a2c2f6d8af1d6eb37b3e82a5131babd17dd22cca3131d2286701f981a11dd7a17f7d1b0421dec5
   languageName: node
   linkType: hard
 
@@ -4814,12 +4814,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-mdx@npm:3.10.2":
-  version: 3.10.2
-  resolution: "eslint-plugin-mdx@npm:3.10.2"
+"eslint-plugin-mdx@npm:3.10.3":
+  version: 3.10.3
+  resolution: "eslint-plugin-mdx@npm:3.10.3"
   dependencies:
     collapse-white-space: "npm:^2.1.0"
-    eslint-mdx: "npm:^3.10.2"
+    eslint-mdx: "npm:^3.10.3"
     mdast-util-mdx: "npm:^3.0.0"
     micromark-util-normalize-identifier: "npm:^2.0.1"
     prettier-linter-helpers: "npm:^1.0.1"
@@ -4829,7 +4829,7 @@ __metadata:
     vfile: "npm:^6.0.3"
   peerDependencies:
     eslint: ">=8.0.0"
-  checksum: 10c1/2859dc63dcfce48e2f3eaafbdc0031dbb3a6c8107dd83e9e2b58b974782c6fec30f121421e9144585b0918d6b8162770176f14a5a9985efd424de1fefb94c447
+  checksum: 10c1/243dd6c1a560cc005a36b0f45c7fc0086a53c195194711a13ba10cdcd04026e10791df09272e427a8a9e4dcc22012e153c7f75217c64a842d5f5fcc256a6ff68
   languageName: node
   linkType: hard
 
