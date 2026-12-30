@@ -14284,7 +14284,7 @@ __metadata:
     html-ui: "workspace:*"
     next: "npm:16.5.3"
     next-devtools-mcp: "npm:0.4.2"
-    nitro: "npm:3.0.26122300"
+    nitro: "npm:3.0.26123000"
     prettier: "npm:3.10.3"
     prettier-config-standard: "npm:7.0.0"
     prettier-plugin-packagejson: "npm:3.1.0"
@@ -14378,9 +14378,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nitro@npm:3.0.26122300":
-  version: 3.0.26122300
-  resolution: "nitro@npm:3.0.26122300"
+"nitro@npm:3.0.26123000":
+  version: 3.0.26123000
+  resolution: "nitro@npm:3.0.26123000"
   dependencies:
     crossws: "npm:^0.4.17"
     env-runner: "npm:^0.3.15"
@@ -14390,7 +14390,7 @@ __metadata:
     srvx: "npm:^1.0.11"
   bin:
     nitro: dist/cli/index.mjs
-  checksum: 10c1/db0e133b961060608557a2aec5c6c583e61e9f421798fab8474f3ff9dcc0bcf139c0225372283d69712da4a912cbbad606c3c2b1835689ff7a75045e6534106e
+  checksum: 10c1/f1c8f84bf31aeaf5cff5f4fd1db68e17ea24f8f49af2aac727f7cc7b6ffff6c50918534a744d56673d971b6223d0e61067467cb2173e45a62b1c8eb56f04a54b
   languageName: node
   linkType: hard
 
