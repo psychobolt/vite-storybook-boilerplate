@@ -4721,9 +4721,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@renovatebot/base-image@npm:14.27.6":
-  version: 14.27.6
-  resolution: "@renovatebot/base-image@npm:14.27.6"
+"@renovatebot/base-image@npm:14.27.7":
+  version: 14.27.7
+  resolution: "@renovatebot/base-image@npm:14.27.7"
   dependencies:
     "@containerbase/base": "npm:15.1.72"
   peerDependencies:
@@ -4731,7 +4731,7 @@ __metadata:
   peerDependenciesMeta:
     zod:
       optional: true
-  checksum: 10c1/2a76a622885c6ede2bb862ce44e0672b5906246e8a17ee938764fb822dd831ab94cfa892676a29105916b8998c941c743920c476181fc6da74977ae181aa40aa
+  checksum: 10c1/57d3826e211484f1bdcd2add1055f5dd103ab4970e8f6235eb09b29ac6352e4e9a5f31483bc9e44afa1736e155c594aee99f76b9883ddd0f4220c035125c94a4
   languageName: node
   linkType: hard
 
@@ -16223,9 +16223,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"renovate@npm:45.60.5":
-  version: 45.60.5
-  resolution: "renovate@npm:45.60.5"
+"renovate@npm:45.60.6":
+  version: 45.60.6
+  resolution: "renovate@npm:45.60.6"
   dependencies:
     "@aws-sdk/client-codecommit": "npm:3.1176.0"
     "@aws-sdk/client-ec2": "npm:3.1176.0"
@@ -16258,7 +16258,7 @@ __metadata:
     "@pnpm/parse-overrides": "npm:1001.0.4"
     "@qnighy/marshal": "npm:0.1.3"
     "@redis/client": "npm:6.4.0"
-    "@renovatebot/base-image": "npm:14.27.6"
+    "@renovatebot/base-image": "npm:14.27.7"
     "@renovatebot/detect-tools": "npm:5.0.0"
     "@renovatebot/good-enough-parser": "npm:4.0.5"
     "@renovatebot/osv-offline": "npm:4.5.13"
@@ -16359,7 +16359,7 @@ __metadata:
   bin:
     renovate: dist/renovate.js
     renovate-config-validator: dist/config-validator.js
-  checksum: 10c1/6a8e226f114362ff4bb39b5ab3f6820444dda19b719409cde2feb0d04f4a9bdbbfb45f5d2e0847f6d04b8de4e5436b5e8d79a0bbfea80c7c05a67573d7085ff2
+  checksum: 10c1/6ec4b14f5bb166526edbd2d8462a495ade41558965323b4ba765a2ed4b0ea335eaf5e6c53e9b1ff372a4b730e5944242bd1e1e519dad98d108529d12638d5c1f
   languageName: node
   linkType: hard
 
@@ -19291,7 +19291,7 @@ __metadata:
     eslint: "npm:10.17.0"
     husky: "npm:9.1.7"
     playwright: "npm:1.66.1"
-    renovate: "npm:45.60.5"
+    renovate: "npm:45.60.6"
     semver: "npm:7.8.6"
     skills: "npm:1.13.1"
     svelte-language-server: "npm:0.19.3"
