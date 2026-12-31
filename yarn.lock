@@ -9941,9 +9941,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-svelte@npm:3.25.0":
-  version: 3.25.0
-  resolution: "eslint-plugin-svelte@npm:3.25.0"
+"eslint-plugin-svelte@npm:3.26.0":
+  version: 3.26.0
+  resolution: "eslint-plugin-svelte@npm:3.26.0"
   dependencies:
     "@eslint-community/eslint-utils": "npm:^4.6.1"
     "@jridgewell/sourcemap-codec": "npm:^1.5.0"
@@ -9961,7 +9961,7 @@ __metadata:
   peerDependenciesMeta:
     svelte:
       optional: true
-  checksum: 10c1/0615ef2e18c873e208d10171feaddf49c7e3f0454470c25a3d1987a5427ec1e541cfada8ec34a2f83d55c23aa1b824741b2312077f5374b0badf0ff864b7c4a2
+  checksum: 10c1/574733b88d19e74749b66a778248c03f3f0184ba8e8d6563fb442bd643dc2eafe35622de11bd139d24a23e3c4077c73ddad58ed481fb158a56189020bed62efb
   languageName: node
   linkType: hard
 
@@ -18045,7 +18045,7 @@ __metadata:
     commons: "workspace:*"
     eslint: "npm:10.17.0"
     eslint-config-prettier: "npm:10.3.0"
-    eslint-plugin-svelte: "npm:3.25.0"
+    eslint-plugin-svelte: "npm:3.26.0"
     globals: "npm:17.15.1"
     html-ui: "workspace:*"
     postcss: "npm:8.5.35"
