@@ -9615,14 +9615,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-prettier@npm:*, eslint-config-prettier@npm:10.2.0":
-  version: 10.2.0
-  resolution: "eslint-config-prettier@npm:10.2.0"
+"eslint-config-prettier@npm:*, eslint-config-prettier@npm:10.3.0":
+  version: 10.3.0
+  resolution: "eslint-config-prettier@npm:10.3.0"
   peerDependencies:
     eslint: ">=7.0.0"
   bin:
     eslint-config-prettier: bin/cli.js
-  checksum: 10c1/f971eedc5b8fbcd6c8e543e0035d18addce62832ea73c1ae0979951f25a2fe8527397613edd1c1749f177e3374ebfa635e42c681b621bf0a5f30b3c57890bcce
+  checksum: 10c1/1c07fb4a0a4e86e8f2ddf91933d92fb44cbda88629df36fe6f0037533dafdaaea337d36f4d953b4a359819859aa6590a640febc4692349b6e4b6aab6f0f9eed2
   languageName: node
   linkType: hard
 
@@ -18044,7 +18044,7 @@ __metadata:
     "@typescript-eslint/utils": "npm:8.79.0"
     commons: "workspace:*"
     eslint: "npm:10.17.0"
-    eslint-config-prettier: "npm:10.2.0"
+    eslint-config-prettier: "npm:10.3.0"
     eslint-plugin-svelte: "npm:3.25.0"
     globals: "npm:17.15.1"
     html-ui: "workspace:*"
