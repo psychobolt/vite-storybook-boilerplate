@@ -5412,14 +5412,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@sveltejs/adapter-vercel@npm:7.0.5":
-  version: 7.0.5
-  resolution: "@sveltejs/adapter-vercel@npm:7.0.5"
+"@sveltejs/adapter-vercel@npm:7.0.6":
+  version: 7.0.6
+  resolution: "@sveltejs/adapter-vercel@npm:7.0.6"
   dependencies:
     "@vercel/nft": "npm:^1.10.2"
   peerDependencies:
     "@sveltejs/kit": ^3.0.0-next.0
-  checksum: 10c1/85ad0a2c7f3fd724ab6481536bb1b84d7bb2312b530fd151c6871b01b83414837fc1f676bee9159ac14153e198410190b3867e9aef57b9a3af47140ae2e0d659
+  checksum: 10c1/867e4effae7b744dfcd255b5bb7951575ae6628978e151c12c106f54fffc9893ac0d2f56ca84c0371c8a24b2be0ea75763c4e397bf8198227a53c20fa6cfff4a
   languageName: node
   linkType: hard
 
@@ -18034,7 +18034,7 @@ __metadata:
     "@fontsource/fira-mono": "npm:6.0.1"
     "@neoconfetti/svelte": "npm:2.2.2"
     "@sveltejs/adapter-cloudflare": "npm:8.0.4"
-    "@sveltejs/adapter-vercel": "npm:7.0.5"
+    "@sveltejs/adapter-vercel": "npm:7.0.6"
     "@sveltejs/kit": "npm:3.7.0"
     "@sveltejs/mcp": "npm:0.1.31"
     "@sveltejs/vite-plugin-svelte": "npm:7.4.0"
