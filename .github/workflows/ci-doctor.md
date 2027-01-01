@@ -51,6 +51,22 @@ checkout:
 safe-outputs:
   threat-detection: false
   report-issues: false
+  steps:
+    - name: Check base branch tip
+      if: contains(needs.agent.outputs.output_types, 'create_pull_request')
+      uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+      with:
+        script: |
+          try {
+            const { data } = await github.rest.git.getRef({
+              ...context.repo,
+              ref: context.ref.slice('refs/'.length)
+            });
+            if (data.object.sha === context.sha) return;
+          } catch (error) {
+            if (error.status !== 404) throw error;
+          }
+          core.exportVariable('STALE_TARGET', 'true');
   create-issue:
     github-app:
       client-id: ${{ secrets.BOT_APP_CLIENT_ID }}
@@ -66,6 +82,7 @@ safe-outputs:
     required-title-prefix: '[CI Doctor PR #${{ inputs.pr_number }}] '
     operation: append
   create-pull-request:
+    staged: ${{ env.STALE_TARGET }}
     github-app:
       client-id: ${{ secrets.BOT_APP_CLIENT_ID }}
       private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}

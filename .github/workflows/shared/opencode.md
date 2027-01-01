@@ -42,8 +42,6 @@ engine:
           type: "remote",
           url: rewriteUrl(url, urlPrefix),
           headers,
-          disabled: false,
-          codemode: false,
           oauth: false,
         }));
         // CI starts only the gateway servers, not the project's local MCP servers, and cannot answer questions.

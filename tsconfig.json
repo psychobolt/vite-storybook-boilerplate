@@ -8,6 +8,6 @@
     "resolveJsonModule": true,
     "types": ["node"]
   },
-  "include": ["**/*"],
+  "include": ["**/*", ".opencode/**/*.ts"],
   "exclude": ["apps", "packages", "apm_modules"]
 }

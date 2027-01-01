@@ -34,8 +34,6 @@ concurrency:
 
 env:
   REF_NAME: ${{ inputs.mode == 'rebase' && github.ref_name || inputs.ref_name || vars.FORK_REF_NAME }}
-  BASE_REF: ${{ inputs.base_ref }}
-  BASE_URL: ${{ inputs.base_url }}
 
 permissions:
   contents: read
@@ -53,6 +51,8 @@ jobs:
       commit_sha: ${{ steps.checkout.outputs.commit }}
       head_sha: ${{ steps.head.outputs.sha }}
     env:
+      REMOTE: ${{ inputs.mode == 'rebase' && (inputs.base_url || 'origin') || 'base' }}
+      REF: refs/heads/${{ inputs.mode == 'rebase' && inputs.base_ref || 'main' }}
       TURBO_LOG_VERBOSITY: ${{ vars.TURBO_LOG_VERBOSITY || 'warn' }}
       TURBO_ENV_MODE: ${{ vars.TURBO_ENV_MODE || 'strict' }}
       TURBO_TELEMETRY_DISABLED: 1
@@ -68,7 +68,7 @@ jobs:
       - name: Load environment variables
         id: dotenv
         if: >-
-          env.BASE_URL && !inputs.environment &&
+          inputs.base_url && !inputs.environment &&
           env.DOTENV_PRIVATE_KEY_CI && hashFiles('.env.ci') != ''
         uses: andreijiroh-dev/dotenvx-action@0ac31ac01536b0ed0f3ce29a833b47894c96d6ba # main
         env:
@@ -80,7 +80,7 @@ jobs:
         if: steps.dotenv.outputs.DOTENV_DECRYPTION_FAILURE == 'true'
         run: exit 1
       - name: Install SSH key
-        if: env.BASE_URL && env.BASE_SSH_KEY != ''
+        if: inputs.base_url && env.BASE_SSH_KEY != ''
         uses: shimataro/ssh-key-action@87a8f067114a8ce263df83e9ed5c849953548bc3 # v2.8.1
         env:
           BASE_SSH_KEY: ${{ steps.dotenv.outputs.BASE_SSH_KEY || secrets.BASE_SSH_KEY }}
@@ -91,17 +91,15 @@ jobs:
         if: inputs.mode != 'rebase'
         shell: bash
         env:
-          BASE_URL: ${{ env.BASE_URL || format('{0}/{1}', github.server_url, github.repository) }}
+          BASE_URL: ${{ inputs.base_url || format('{0}/{1}', github.server_url, github.repository) }}
         run: git remote add base "$BASE_URL"
       - name: Fetch upstream
         id: base
-        if: inputs.mode != 'rebase' || env.BASE_URL || env.BASE_REF != env.REF_NAME
+        if: inputs.mode != 'rebase' || inputs.base_url || inputs.base_ref != env.REF_NAME
         shell: bash
         env:
           GIT_PROTOCOL_FROM_USER: 0
           FETCH_DEPTH: ${{ inputs.mode == 'rebase' && 1 || '' }}
-          REMOTE: ${{ inputs.mode == 'rebase' && (env.BASE_URL || 'origin') || 'base' }}
-          REF: refs/heads/${{ inputs.mode == 'rebase' && env.BASE_REF || 'main' }}
         run: |
           git fetch ${FETCH_DEPTH:+--depth=$FETCH_DEPTH} -- "$REMOTE" "${REF}:"
           sha=$(git rev-parse --verify FETCH_HEAD)
@@ -212,6 +210,16 @@ jobs:
           fi
           git add .
           git commit --no-edit
+      - name: Check base branch tip
+        if: inputs.mode == 'rebase' && steps.base.outputs.sha != ''
+        shell: bash
+        env:
+          GIT_PROTOCOL_FROM_USER: 0
+          BASE_SHA: ${{ steps.base.outputs.sha }}
+        run: |
+          sha=$(git ls-remote -- "$REMOTE" "$REF" |
+            awk '$2 == ENVIRON["REF"] { print $1 }')
+          [[ "$sha" == "$BASE_SHA" ]]
       - name: Get push token
         id: get_push_token
         if: >-
