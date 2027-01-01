@@ -39,7 +39,7 @@ permissions:
   contents: read
 
 jobs:
-  sync:
+  bundle:
     if: >-
       github.ref_type == 'branch' &&
       ((inputs.mode == 'rebase' && github.ref_name != 'main') ||
@@ -49,7 +49,8 @@ jobs:
     timeout-minutes: 5
     outputs:
       commit_sha: ${{ steps.checkout.outputs.commit }}
-      head_sha: ${{ steps.head.outputs.sha }}
+      base_sha: ${{ steps.base.outputs.sha }}
+      artifact_id: ${{ steps.artifact.outputs.artifact-id }}
     env:
       REMOTE: ${{ inputs.mode == 'rebase' && (inputs.base_url || 'origin') || 'base' }}
       REF: refs/heads/${{ inputs.mode == 'rebase' && inputs.base_ref || 'main' }}
@@ -220,60 +221,100 @@ jobs:
           sha=$(git ls-remote -- "$REMOTE" "$REF" |
             awk '$2 == ENVIRON["REF"] { print $1 }')
           [[ "$sha" == "$BASE_SHA" ]]
-      - name: Get push token
-        id: get_push_token
+      - name: Bundle changes
+        id: bundle
         if: >-
           inputs.mode != 'rebase' ||
           (steps.rebase.outputs.sha != '' && steps.rebase.outputs.sha != steps.base.outputs.sha)
+        shell: bash
+        env:
+          COMMIT_SHA: ${{ steps.checkout.outputs.commit }}
+        run: |
+          [[ "$(git rev-parse HEAD)" != "$COMMIT_SHA" ]] || exit 0
+          git bundle create "$RUNNER_TEMP/changes.bundle" "$COMMIT_SHA..HEAD"
+          printf 'path=%s\n' "$RUNNER_TEMP/changes.bundle" >> "$GITHUB_OUTPUT"
+      - name: Upload bundle
+        id: artifact
+        if: steps.bundle.outputs.path != ''
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: changes
+          path: ${{ steps.bundle.outputs.path }}
+          if-no-files-found: error
+          retention-days: 1
+
+  push:
+    needs: bundle
+    if: needs.bundle.outputs.artifact_id != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      contents: write
+    steps:
+      - name: Check out code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+          ref: refs/heads/${{ env.REF_NAME }}
+          persist-credentials: false
+      - name: Download bundle
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: changes
+          path: ${{ runner.temp }}
+      - name: Load changes
+        run: git fetch "$RUNNER_TEMP/changes.bundle" HEAD
+      - name: Check workflow changes
+        id: workflows
+        if: inputs.mode == 'rebase'
+        shell: bash
+        env:
+          BASE_SHA: ${{ needs.bundle.outputs.base_sha }}
+        run: |
+          git diff --quiet "$BASE_SHA" FETCH_HEAD -- .github && changed=false || changed=true
+          printf 'changed=%s\n' "$changed" >> "$GITHUB_OUTPUT"
+      - name: Get push token
+        id: get_push_token
+        if: steps.workflows.outputs.changed != 'true'
         uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           private-key: ${{ secrets.BOT_APP_PRIVATE_KEY }}
           client-id: ${{ secrets.BOT_APP_CLIENT_ID }}
           permission-contents: write
-      - name: Configure Git credentials
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh auth setup-git
-      - name: Reset checkout auth header
-        run: git config --add "http.$GITHUB_SERVER_URL/.extraHeader" ''
       - name: Push branch
-        if: steps.get_push_token.outputs.token != ''
-        shell: bash
         env:
-          GH_TOKEN: ${{ steps.get_push_token.outputs.token }}
-          REBASE: ${{ inputs.mode == 'rebase' && 1 || '' }}
-        run: git push ${REBASE:+--force-with-lease} origin "${REBASE:+HEAD:}refs/heads/$REF_NAME"
-      - name: Check HEAD
-        id: head
-        if: failure() && github.event_name == 'push' && steps.checkout.outputs.commit != ''
-        shell: bash
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REF: refs/heads/${{ env.REF_NAME }}
+          GH_TOKEN: ${{ steps.get_push_token.outputs.token || github.token }}
+          COMMIT_SHA: ${{ needs.bundle.outputs.commit_sha }}
         run: |
-          sha=$(git ls-remote origin "$REF" |
-            awk '$2 == ENVIRON["REF"] { print $1 }')
-          printf 'sha=%s\n' "$sha" >> "$GITHUB_OUTPUT"
+          gh auth setup-git
+          git push --force-with-lease="refs/heads/$REF_NAME:$COMMIT_SHA" origin "FETCH_HEAD:refs/heads/$REF_NAME"
 
   rerun:
-    needs: sync
-    if: >-
-      failure() && github.event_name == 'push' &&
-      needs.sync.outputs.head_sha != '' &&
-      needs.sync.outputs.head_sha != needs.sync.outputs.commit_sha
+    needs: [bundle, push]
+    if: failure() && github.event_name == 'push' && needs.bundle.outputs.commit_sha != ''
     runs-on: ubuntu-latest
     timeout-minutes: 2
     permissions:
       actions: write
+      contents: read
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
+      - name: Check HEAD
+        id: head
+        shell: bash
+        run: |
+          sha=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/$REF_NAME" --jq .object.sha)
+          printf 'sha=%s\n' "$sha" >> "$GITHUB_OUTPUT"
       - name: Dispatch Sync
-        env:
-          GH_TOKEN: ${{ github.token }}
+        if: steps.head.outputs.sha != needs.bundle.outputs.commit_sha
         run: gh workflow run sync.yml --repo "$GITHUB_REPOSITORY" --ref main -f mirror=true
 
   mirror:
-    needs: sync
-    if: ${{ github.ref_name == 'main' && (inputs.mirror || (github.event_name == 'push' && vars.FORK_REF_NAME)) }}
+    needs: [bundle, push]
+    if: >-
+      !failure() && !cancelled() && needs.bundle.result == 'success' &&
+      github.ref_name == 'main' && (inputs.mirror || (github.event_name == 'push' && vars.FORK_REF_NAME))
     runs-on: ubuntu-latest
     timeout-minutes: 2
     permissions: {}
