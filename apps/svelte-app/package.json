@@ -30,6 +30,7 @@
 		"@types/eslint-config-prettier": "10.1.8",
 		"@types/node": "26.6.12",
 		"@typescript-eslint/utils": "8.79.0",
+		"cf": "1.4.0",
 		"commons": "workspace:*",
 		"eslint": "10.17.0",
 		"eslint-config-prettier": "10.3.0",
