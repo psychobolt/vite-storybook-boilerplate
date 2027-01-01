@@ -17,6 +17,8 @@ Use the procedure below to diagnose failures and the [workflow practices](#workf
 
    Ignore unfinished downloads (including `.partial` files), failed downloads, and empty files, regardless of who collected them. Reuse complete logs or clearly identified excerpts that answer the diagnostic question. Skip downstream aggregation logs when upstream failures fully explain the result. Resolve metadata as needed and fetch only missing, stale, or insufficient evidence without overwriting existing logs.
 
+   Batch independent lookups in one model turn when supported. Use targeted searches to filter results before returning them to the model. Preserve full logs at the source and keep failure signals visible in the filtered results.
+
 4. **Trace the configuration.** Read the configuration that defines the job and follow any reusable workflow, pipeline, script, or local action it calls.
 5. **Classify the cause.** Classify the failure as an environment/setup issue, dependency-resolution issue, flaky or external failure, or a genuine code/configuration regression.
 6. **Reproduce the failure.** Run the smallest relevant check in the existing checkout. Reuse installed dependencies and follow documented workspace setup only as needed. Here and during validation, use the task runner's cache; bypass it, for example with `--force`, only when a stale cached result is suspected. Do not run separate commands at the same time when they build the same workspace or a shared dependency; combine compatible tasks in one task-runner invocation or run them in sequence.
