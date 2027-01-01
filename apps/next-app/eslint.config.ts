@@ -31,6 +31,7 @@ const eslintConfig = defineConfig(
     '.next/**',
     '.vinext/**',
     '.wrangler/**',
+    '.cloudflare/**',
     'dist/**',
     'out/**',
     'build/**',

@@ -3,12 +3,12 @@
   "extends": ["//"],
   "tasks": {
     "build": {
-      "env": ["DEPLOY_TARGET"],
+      "env": ["DEPLOY_TARGET", "CLOUDFLARE_PREVIEW_BUILD"],
       "outputs": [
         ".next/**",
         "!.next/cache/**",
         ".vinext/**",
-        ".wrangler/deploy/**",
+        ".cloudflare/**",
         ".output/**",
         "dist/**"
       ]
