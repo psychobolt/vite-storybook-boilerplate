@@ -1168,10 +1168,38 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@cloudflare/build-output-utils@npm:1.0.5":
+  version: 1.0.5
+  resolution: "@cloudflare/build-output-utils@npm:1.0.5"
+  dependencies:
+    "@cloudflare/config": "npm:1.3.1"
+  checksum: 10c1/3ea4fbcc7a32749aea8b0647e6c52cbdb64ae365c4f3ac679ba66a03dcf1dc4f03cbe424d2db36e050b4768e9f173697bb7b27cc234fa6336b0241c59e87bd2b
+  languageName: node
+  linkType: hard
+
+"@cloudflare/config@npm:1.3.1":
+  version: 1.3.1
+  resolution: "@cloudflare/config@npm:1.3.1"
+  dependencies:
+    zod: "npm:4.6.6"
+  checksum: 10c1/e6ed079a2e38562424fac268578f674e76230f71d2264ab5b78e100ae1ffdb0d168d512840c0a8d1edf27fbc62e6c0d8e0e81b8d747335916e30ce0169cc510c
+  languageName: node
+  linkType: hard
+
 "@cloudflare/kv-asset-handler@npm:0.5.1":
   version: 0.5.1
   resolution: "@cloudflare/kv-asset-handler@npm:0.5.1"
   checksum: 10c1/08fa4001c33528e350e7661c82385c9bd3b80169b6ee82dbbf974579131b7b584d088ac2148db96bc0bfa7ad5c6e6144d903ab1cf3cb74a140fc5b1b0c4b560e
+  languageName: node
+  linkType: hard
+
+"@cloudflare/runtime-types@npm:1.0.8":
+  version: 1.0.8
+  resolution: "@cloudflare/runtime-types@npm:1.0.8"
+  dependencies:
+    miniflare: "npm:5.20261217.1"
+    workerd: "npm:1.20261217.1"
+  checksum: 10c1/55a921f030dbd92875bb1e30b221175fb4f37f789d61c77344ae1c77f9dc1d54571596439358bc05533df478a1b238bc7feb8508969dc041f2200015241c8594
   languageName: node
   linkType: hard
 
@@ -1188,7 +1216,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/vite-plugin@npm:1.72.4, @cloudflare/vite-plugin@npm:^1.50.0":
+"@cloudflare/vite-plugin@npm:2.2.3":
+  version: 2.2.3
+  resolution: "@cloudflare/vite-plugin@npm:2.2.3"
+  dependencies:
+    "@cloudflare/build-output-utils": "npm:1.0.5"
+    "@cloudflare/config": "npm:1.3.1"
+    "@cloudflare/runtime-types": "npm:1.0.8"
+    "@cloudflare/unenv-preset": "npm:2.16.2"
+    miniflare: "npm:5.20261217.1"
+    unenv: "npm:2.0.0-rc.24"
+    ws: "npm:8.23.1"
+  peerDependencies:
+    vite: ^7.0.0 || ^8.0.0
+  checksum: 10c1/bcadca563b2ca0ab8589b8859072a0ae1d388f623a3364c48b414a48ded011f3d8e7100b781ae53844868e89829bd1ee3534b92a7d8b4a9e9ad2c19ab3a33a88
+  languageName: node
+  linkType: hard
+
+"@cloudflare/vite-plugin@npm:^1.50.0":
   version: 1.72.4
   resolution: "@cloudflare/vite-plugin@npm:1.72.4"
   dependencies:
@@ -15355,7 +15400,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "next-app@workspace:apps/next-app"
   dependencies:
-    "@cloudflare/vite-plugin": "npm:1.72.4"
+    "@cloudflare/vite-plugin": "npm:2.2.3"
     "@dotenvx/dotenvx": "npm:2.38.2"
     "@types/node": "npm:26.6.12"
     "@types/prop-types": "npm:15.7.15"
