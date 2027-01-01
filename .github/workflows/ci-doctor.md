@@ -28,7 +28,6 @@ permissions:
 engine:
   id: opencode
   model: opencode/deepseek-v4.1-flash-free
-  max-turns: 150
 imports:
   - shared/opencode.md
 timeout-minutes: 20
