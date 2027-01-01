@@ -2761,7 +2761,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/nonrecursive-glob-match@npm:^1.1.10, @isaacs/nonrecursive-glob-match@npm:^1.1.14":
+"@isaacs/nonrecursive-glob-match@npm:^1.1.10":
   version: 1.1.14
   resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.14"
   checksum: 10c1/f31b5e73ddf57da643ca1e0cb24a237f67fa1aa50191e54e7c0f3cff47a149852abff5d250b30f7332f4feac0a53499bffdeda26016b5a4ec947b45ccc29dab7
@@ -2772,6 +2772,13 @@ __metadata:
   version: 1.1.13
   resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.13"
   checksum: 10c1/5b0e5e0b97fa4aaf8ad32dfeb3e13819b6fb4aea978d1337d6c812ac54364ab9aa94bab13078c96877771cea9b818ce9e2825cb29465ca411a473d675b7754f6
+  languageName: node
+  linkType: hard
+
+"@isaacs/nonrecursive-glob-match@npm:^1.1.15":
+  version: 1.1.15
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.15"
+  checksum: 10c1/3819e55d380358e5ac9c6fae65a5c5b9d9f11798bf157e293c583bd626a0fe3f73b698d598736e29cdcdffdbdbe84484680b81ad24335c86a99d9dd4d51065dd
   languageName: node
   linkType: hard
 
@@ -11250,13 +11257,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:15.0.20, glob@npm:^15.0.19":
-  version: 15.0.20
-  resolution: "glob@npm:15.0.20"
+"glob@npm:15.0.21, glob@npm:^15.0.19":
+  version: 15.0.21
+  resolution: "glob@npm:15.0.21"
   dependencies:
-    minimatch: "npm:^11.0.31"
+    minimatch: "npm:^11.0.33"
     path-scurry: "npm:^4.1.8"
-  checksum: 10c1/614ce133c254a04410b57b327e58e211f5ae6b184a09d3ef4c8d61cbbc056c8cf22f0bdefef6a20510f4e64896de686ea1c9a28fa17052108cd57a47acf5a194
+  checksum: 10c1/1c5189cddb7cd383748d90d394f42279aff5cc884ef30e1a02d1422493255817e787425e5cd23b1781572a6e6eebb9383c64a8c74527622e063fced10d9d60a4
   languageName: node
   linkType: hard
 
@@ -11709,7 +11716,7 @@ __metadata:
     classnames: "npm:2.5.1"
     commons: "workspace:*"
     eslint: "npm:10.17.0"
-    glob: "npm:15.0.20"
+    glob: "npm:15.0.21"
     lit: "npm:3.3.3"
     prettier: "npm:3.10.3"
     react: "npm:19.3.1"
@@ -14221,13 +14228,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^11.0.31":
-  version: 11.0.31
-  resolution: "minimatch@npm:11.0.31"
+"minimatch@npm:^11.0.33":
+  version: 11.0.33
+  resolution: "minimatch@npm:11.0.33"
   dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.1.14"
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.15"
     brace-expansion: "npm:^5.1.6"
-  checksum: 10c1/a3efaed36fea518397475dd66a6bc2261072a3937d84b3a6b12376489cc314e6af0d386c8e1cf694b0957921ad00c31c022b55efab54f070768f3f2e599dfe19
+  checksum: 10c1/d8ed26bf6168ccb7d0d483bff1b15a80d74ffbd61f75dced6ed8a410aab34f450106c89a7f6db8c6b844ee3709b60a8b4facd86c0903bc4b0b00c3060238bffd
   languageName: node
   linkType: hard
 
@@ -16236,7 +16243,7 @@ __metadata:
     commons: "workspace:*"
     eslint: "npm:10.17.0"
     eslint-plugin-react-hooks: "npm:7.1.1"
-    glob: "npm:15.0.20"
+    glob: "npm:15.0.21"
     html-ui: "workspace:*"
     lodash: "npm:4.18.1"
     prop-types: "npm:15.8.1"
