@@ -18460,6 +18460,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"storybook-zeplin@patch:storybook-zeplin@npm%3A4.1.0#~/.yarn/patches/storybook-zeplin-npm-4.1.0-be2ca81478.patch":
+  version: 4.1.0
+  resolution: "storybook-zeplin@patch:storybook-zeplin@npm%3A4.1.0#~/.yarn/patches/storybook-zeplin-npm-4.1.0-be2ca81478.patch::version=4.1.0&hash=027afb"
+  dependencies:
+    "@storybook/icons": "npm:^2.0.1"
+    "@zeplin/sdk": "npm:^1.9.0"
+    query-string: "npm:^6.12.1"
+  peerDependencies:
+    react: ">=18"
+    react-dom: ">=18"
+    storybook: ^10.0.0 || ^11.0.0-0
+  checksum: 10c1/66a4b42c896c3dee36769aa24efd8fb7149fa1abbaef0301d0450882a81d69e496bde6f65c2c3f7ddda89169c6c43ab7ad890f8d4980e7d919bb54edaf378415
+  languageName: node
+  linkType: hard
+
 "storybook@npm:11.1.2":
   version: 11.1.2
   resolution: "storybook@npm:11.1.2"

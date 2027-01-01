@@ -1,0 +1,120 @@
+diff --git a/dist/components/HeaderButtons.js b/dist/components/HeaderButtons.js
+index dfeaa575bb815d3361adfa093e3a0a0d3f52da8d..3648c8b8312be80b0a82ff924ac127d08df833d0 100644
+--- a/dist/components/HeaderButtons.js
++++ b/dist/components/HeaderButtons.js
+@@ -1,9 +1,17 @@
+ import React from "react";
+-import { Button, TooltipMessage, WithTooltip, } from "storybook/internal/components";
++import { ActionList, Button, PopoverProvider, } from "storybook/internal/components";
+ import { UserIcon, ZoomIcon, ZoomOutIcon, ZoomResetIcon, } from "@storybook/icons";
+-import { styled } from "storybook/theming";
+-const ProfileTooltip = ({ username, onLogout, }) => (React.createElement(TooltipWrapper, null,
+-    React.createElement(TooltipMessage, { title: username && React.createElement(TooltipTitle, null, username), links: [{ onClick: onLogout, title: "Log out" }] })));
++import { styled } from "storybook/theming/emotion";
++const ProfilePopover = ({ username, onLogout, onHide, }) => (React.createElement(ActionList, null,
++    username && React.createElement(ActionList.Item, null,
++        React.createElement(ActionList.Action, { as: "label", readOnly: true, ariaLabel: false },
++            React.createElement(ActionList.Text, null, username))),
++    React.createElement(ActionList.Item, null,
++        React.createElement(ActionList.Action, { ariaLabel: false, onClick: () => {
++                onLogout();
++                onHide();
++            } },
++            React.createElement(ActionList.Text, null, "Log out")))));
+ export default function HeaderButtons({ username, onZoomIn, onZoomOut, onZoomReset, onLogout, }) {
+     return (React.createElement(Container, null,
+         React.createElement(Button, { onClick: onZoomIn, ariaLabel: "Zoom in" },
+@@ -12,20 +20,12 @@ export default function HeaderButtons({ username, onZoomIn, onZoomOut, onZoomRes
+             React.createElement(ZoomOutIcon, null)),
+         React.createElement(Button, { onClick: onZoomReset, ariaLabel: "Reset zoom" },
+             React.createElement(ZoomResetIcon, null)),
+-        React.createElement(WithTooltip, { placement: "bottom", trigger: "click", tooltip: React.createElement(ProfileTooltip, { username: username, onLogout: onLogout }) },
++        React.createElement(PopoverProvider, { ariaLabel: "Profile", placement: "bottom", padding: 0, popover: ({ onHide }) => React.createElement(ProfilePopover, { username: username, onLogout: onLogout, onHide: onHide }) },
+             React.createElement(Button, { ariaLabel: "Profile" },
+                 React.createElement(UserIcon, null)))));
+ }
+-const TooltipTitle = styled.div `
+-    text-align: center;
+-`;
+ const Container = styled.div `
+     display: flex;
+     gap: 6px;
+     margin-left: 15px;
+ `;
+-const TooltipWrapper = styled.div `
+-    & > div {
+-        width: auto;
+-    }
+-`;
+diff --git a/dist/components/MainPanel.js b/dist/components/MainPanel.js
+index cd065f63613199ed8276906459080df2fa54743b..42e70499bbe621d14714e67d43c80975d37cfb27 100644
+--- a/dist/components/MainPanel.js
++++ b/dist/components/MainPanel.js
+@@ -1,5 +1,5 @@
+ import React, { useState } from "react";
+-import { styled } from "storybook/theming";
++import { styled } from "storybook/theming/emotion";
+ import ZeplinPanel from "./ZeplinPanel";
+ import { PATForm } from "./PATForm";
+ import { isLoggedIn, login, logout } from "../utils/api";
+diff --git a/dist/components/OverlayButtons.js b/dist/components/OverlayButtons.js
+index 2eb29f6ddb151a485030774fdcf69f5acc05eed1..f7a95a74187463ddf4802bd088e5913aa677b00f 100644
+--- a/dist/components/OverlayButtons.js
++++ b/dist/components/OverlayButtons.js
+@@ -1,7 +1,7 @@
+ import React from "react";
+ import { ToggleButton } from "storybook/internal/components";
+ import { EyeCloseIcon, EyeIcon, LockIcon, MirrorIcon, UnlockIcon, } from "@storybook/icons";
+-import { styled } from "storybook/theming";
++import { styled } from "storybook/theming/emotion";
+ export default function OverlayButtons(props) {
+     const { onToggleOverlay, onToggleLock, onToggleDifference, overlayIsOpen, overlayIsLocked, showDifference, } = props;
+     const additionalOptions = overlayIsOpen && (React.createElement(React.Fragment, null,
+diff --git a/dist/components/OverlayImage.js b/dist/components/OverlayImage.js
+index ab75549f945f9703fa6e96c7c2d2c53e2aa970c7..0842ba6921df365e324639afea612410da40d86c 100644
+--- a/dist/components/OverlayImage.js
++++ b/dist/components/OverlayImage.js
+@@ -1,6 +1,6 @@
+ import React, { useState, useEffect, useReducer } from "react";
+ import { useParameter } from "storybook/manager-api";
+-import { styled } from "storybook/theming";
++import { styled } from "storybook/theming/emotion";
+ const movementReducer = (state, offset) => {
+     return {
+         x: state.x + offset.x,
+diff --git a/dist/components/OverlayPanel.js b/dist/components/OverlayPanel.js
+index 5504a1310b0ffd4c6fd1a2bc5ea5c80282c49dad..88ae1e1356148aabcc9ab48bdf45feb8817a82ee 100644
+--- a/dist/components/OverlayPanel.js
++++ b/dist/components/OverlayPanel.js
+@@ -1,6 +1,6 @@
+ import React, { useCallback, useReducer } from "react";
+ import { Form } from "storybook/internal/components";
+-import { styled } from "storybook/theming";
++import { styled } from "storybook/theming/emotion";
+ import OverlayPortal from "./OverlayPortal";
+ import OverlayButtons from "./OverlayButtons";
+ import OverlayImage from "./OverlayImage";
+diff --git a/dist/components/PATForm.js b/dist/components/PATForm.js
+index 3121fc93cd22d18ceabc28a0717a936a4addaa78..4e22222c98955c2ed0b3f001ede8dbb28cde5d38 100644
+--- a/dist/components/PATForm.js
++++ b/dist/components/PATForm.js
+@@ -1,6 +1,6 @@
+ import React, { useState, } from "react";
+ import { Button, Form, Link } from "storybook/internal/components";
+-import { styled } from "storybook/theming";
++import { styled } from "storybook/theming/emotion";
+ export const PATForm = ({ onSubmit }) => {
+     const [token, setToken] = useState("");
+     const handleSubmit = (e) => {
+diff --git a/dist/components/ZeplinPanel.js b/dist/components/ZeplinPanel.js
+index 0e0cd82b7971ea505d6d8cc3691ce7fc0fab2baa..c41829c5a3623babe5f480a564510560d524c13e 100644
+--- a/dist/components/ZeplinPanel.js
++++ b/dist/components/ZeplinPanel.js
+@@ -1,6 +1,6 @@
+ import React, { useEffect, useCallback, useReducer } from "react";
+ import { Form, Link } from "storybook/internal/components";
+-import { styled } from "storybook/theming";
++import { styled } from "storybook/theming/emotion";
+ import HeaderButtons from "./HeaderButtons";
+ import { getUser, getZeplinResource } from "../utils/api";
+ import { relativeDate } from "../utils/date";

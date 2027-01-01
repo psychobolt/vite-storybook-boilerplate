@@ -63,12 +63,7 @@ export type Parameters = NonNullable<
   _ProjectAnnotations<ReactTypes & { csf4: true }>['parameters']
 >;
 
-const parameters = {
-  options: {
-    // @ts-expect-error See issue: https://github.com/storybookjs/storybook/issues/30429
-    storySort: (a, b) => globalThis['storybook-multilevel-sort:storySort'](a, b)
-  }
-} satisfies Parameters;
+const parameters = {} satisfies Parameters;
 
 export type Preview = {
   parameters: Parameters;
