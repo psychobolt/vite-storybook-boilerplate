@@ -21,6 +21,8 @@ engine:
       args:
         - -c
         - >-
+          curl -qfsS --max-time 5 https://opencode.ai/cdn-cgi/trace |
+          sed -nE 's/^ip=([[:xdigit:].:]+)$/OpenCode outbound IP: \1/p' >&2 || true;
           YARN_HTTP_PROXY="$HTTP_PROXY"
           YARN_HTTPS_PROXY="$HTTPS_PROXY"
           yarn opencode run --standalone --format json --agent build --print-logs --model "$OPENCODE_MODEL" "$@" </dev/null
