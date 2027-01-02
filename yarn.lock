@@ -11972,13 +11972,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:15.0.21, glob@npm:^15.0.19":
-  version: 15.0.21
-  resolution: "glob@npm:15.0.21"
+"glob@npm:15.0.22, glob@npm:^15.0.19":
+  version: 15.0.22
+  resolution: "glob@npm:15.0.22"
   dependencies:
     minimatch: "npm:^11.0.33"
-    path-scurry: "npm:^4.1.8"
-  checksum: 10c1/1c5189cddb7cd383748d90d394f42279aff5cc884ef30e1a02d1422493255817e787425e5cd23b1781572a6e6eebb9383c64a8c74527622e063fced10d9d60a4
+    path-scurry: "npm:^4.1.9"
+  checksum: 10c1/42d25e59b906b31b9185ba288bf40db81942bb39d248f61343aff26ecd11d034265847d2c32305fb60ebed1549e2e5589a916b396f2c2eeb6fd22b1bf87ef374
   languageName: node
   linkType: hard
 
@@ -12459,7 +12459,7 @@ __metadata:
     classnames: "npm:2.5.1"
     commons: "workspace:*"
     eslint: "npm:10.17.0"
-    glob: "npm:15.0.21"
+    glob: "npm:15.0.22"
     lit: "npm:3.3.3"
     prettier: "npm:3.10.3"
     react: "npm:19.3.1"
@@ -16559,10 +16559,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^4.1.8":
-  version: 4.1.8
-  resolution: "path-scurry@npm:4.1.8"
-  checksum: 10c1/6e589b5318e99b49dbba34f20d5d0a0f0cbd84000f726f4acdbdfc67ff90f94c039313b922812cd767e037ae5cf4b7314a0ef794c2ac7319874a6218dc65f6e0
+"path-scurry@npm:^4.1.9":
+  version: 4.1.9
+  resolution: "path-scurry@npm:4.1.9"
+  checksum: 10c1/fe9ac1d4ea3017be2605c834aa363368c7c818884059389c19b51929532959c152f89cc77a9a08813588f02f711281254a1acae6827e4fa8f9f35be64859198e
   languageName: node
   linkType: hard
 
@@ -17287,7 +17287,7 @@ __metadata:
     commons: "workspace:*"
     eslint: "npm:10.17.0"
     eslint-plugin-react-hooks: "npm:7.1.1"
-    glob: "npm:15.0.21"
+    glob: "npm:15.0.22"
     html-ui: "workspace:*"
     lodash: "npm:4.18.1"
     prop-types: "npm:15.8.1"
