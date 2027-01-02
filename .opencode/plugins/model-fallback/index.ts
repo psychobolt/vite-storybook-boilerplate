@@ -23,6 +23,9 @@ export default {
         sessionID,
         model: { providerID, id }
       });
+      console.error(
+        `[model-fallback] ${error.type}: ${models[index]} -> ${models[index + 1]}`
+      );
       event.decision = { retry: true, delay: 0 };
     });
   }
