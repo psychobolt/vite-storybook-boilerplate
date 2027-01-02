@@ -3,8 +3,8 @@
 	"extends": ["//"],
 	"tasks": {
 		"build": {
-			"env": ["DEPLOY_TARGET"],
-			"outputs": [".svelte-kit/**", ".vercel/**", ".wrangler/deploy/**"]
+			"env": ["DEPLOY_TARGET", "CLOUDFLARE_PREVIEW_BUILD"],
+			"outputs": [".svelte-kit/**", ".vercel/**", ".cloudflare/output/**", ".cloudflare/types/**"]
 		},
 		"start": {
 			"cache": false,
