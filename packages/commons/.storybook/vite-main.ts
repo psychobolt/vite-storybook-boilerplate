@@ -100,10 +100,19 @@ type Core = Pick<StorybookConfig, 'core'>['core'];
 type CoreConfig = Omit<NonNullable<Exclude<Core, Function>>, 'builder'>;
 type Refs = ExtractPlainObject<StorybookConfig['refs']>;
 
+const storySort = (a: unknown, b: unknown): number =>
+  (
+    globalThis as unknown as Record<
+      string,
+      (story1: unknown, story2: unknown) => number
+    >
+  )['storybook-multilevel-sort:storySort'](a, b);
+
 export type StorybookViteCommonConfig = Omit<StorybookConfig, 'core'> &
   Required<Pick<StorybookConfig, 'addons'>> & {
     core?: CoreConfig | Exclude<Core, CoreConfig>;
-  } & Required<StorybookConfigVite>;
+  } & StorybookConfigVite &
+  Required<Pick<StorybookConfigVite, 'viteFinal'>>;
 
 export default {
   stories: [...stories, `../${mainDir}/**/*.mdx`],
@@ -120,6 +129,7 @@ export default {
     ...existingIndexers,
     storybookVariantsIndexer()
   ],
+  storySorts: [storySort],
   build: {
     test: {
       disableAutoDocs: true

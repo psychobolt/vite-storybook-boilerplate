@@ -1,6 +1,6 @@
 import { Markdown as _Markdown } from '@storybook/addon-docs/blocks';
 import { useStorybookApi } from 'storybook/manager-api';
-import { convert, ThemeProvider, themes } from 'storybook/theming';
+import { convert, ThemeProvider, themes } from 'storybook/theming/emotion';
 
 export interface Props {
   children: string;
